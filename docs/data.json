@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:45:34Z",
+  "updated": "2026-11-28T22:25:11Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-11-28",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "250227d2fc40"
+    },
     {
       "date": "2026-11-27",
       "family": "engine",
@@ -812,19 +822,45 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "96c374198739"
-    },
-    {
-      "date": "2026-09-29",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Introducing GPT-6.1 Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "944dd949d12a"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-11-28",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Midjourney unveils its first-ever spa in San Francisco's Union Square",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjdFSkVoTWt3dmFRc1pvNjlmaDh0NFpRYV94dHc5RE5nVDNNWTdoOHZLUFF3NFl0d1Y1MllTejdBOEREUUw5NzFjWENKMXgwOVM4UThZNkhzWVQ0a0tydkZLWUhVNHplU3dUcUlob1g0a0pPTlgtRnZuYV9JQkFzSUxGaElSdEplc3doT1EtV2ZCRGtVVTNiTWhhMTl4eVNlbGczNjFnYWJ6Tlc2S2dCeE1QLWkxWjVJY0E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "d4957ebc8c44"
+    },
+    {
+      "date": "2026-11-28",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Pokémon Officially Releases Pikachu’s Adorable New Farm-Themed Collection",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw3NXhFYklfOFVGUDFLa2l1THMwSGhrSG1fZDZJMzdqalFuR3dlV3ZGSlN0ME5jX1U5OVNFN2tFVWdMOHNscTFNaHQzTUdhai12anBDTEkzcGgtZHk5WTdoeGlETXkyeVBObFNnMTk0bHVSaDI5RUtxcDgyV0thVGI5YlliaUtuWHMydXdGOFZDLV9VQ1JZdjZSbW1uNDlRSmtJMElhbmVEQQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "3c94ad78d534"
+    },
+    {
+      "date": "2026-11-28",
+      "company": "Getty Images",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Teen Planning to Murder Child, Parade Dead Body Around to Scare Others, Then Kill Herself Released... Twice",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1pYZTN6SDA4RUIxMlhFellySXN6MnV0NnMtaWphdy1FRlpkUmRjV1NVbnRReXFKZnhUR2pLTUdIdEdHNEdDVFdhYS01bFJsVHoxN1BhN1N0Zno0QWxRelNYZmZ4MzZjT1NhQTBBQjN0UU53cWlLX2pOV0p1Zy1yenNsX2kwVk1zdUtUZUhSQXcteU54UTVCN0FtNVJsS2hGeDdpUzhiaGJhbTd4MkVNM0dWeWR5UQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "146300a602c6"
+    },
     {
       "date": "2026-11-27",
       "company": "ElevenLabs",
@@ -1064,6 +1100,18 @@
       "source": "Google News",
       "curated": false,
       "id": "191ddaa3e54d"
+    },
+    {
+      "date": "2026-11-26",
+      "company": "Runway",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Press Release: Korean Air introduces digital sleep testing for crew health",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOTRnNmpPaHNZbEc3bTBQSjBzY1ZueXZYanpRS25aTzlZajloWVBJY0dqZzJ4c3VRNTh3QUxCb0UwVTM3cXJ6dFNWVlBfT1hHTmpsNUhEUmJxS0ZLdnozUjRPWlBjR0VyNWgwNFBuQm8tT0hEMW9tUUFJMUU2dGd2OTdzMk12U2tqdU4xOFBRNjlrTUZQZjJzekE1QUdBTF93cVFfdjVyLXNRekVPUGhDSWlPOVZ6UQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8993e20f19ab"
     },
     {
       "date": "2026-11-25",
@@ -1496,57 +1544,20 @@
       "source": "Google News",
       "curated": false,
       "id": "3daecd5d8273"
-    },
-    {
-      "date": "2026-11-22",
-      "company": "Runway",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Runway Growth Finance CFO Carmela Thomson buys $6,670 in stock By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUhuYy1iUEZBNzhqVEtvVHp0RDRDcGJ1NXFieUhSdzNDTW9Ldkx3MkFjSUZNN1Y0OUJwdm94SVcyaUZ5ZUxwVVBmeTZHUWtMbTFyVDBvRWphaDJwMEFVdXhXOWtXUGRZWEJCblFXWEVyYks2VzJkWnpXMVpXeXlwcTg0Z0VyR1g4bkpSMklHaTc1eG5sWUdlVkl0Ync1bV8wX1pndVhWWS13emJ1dTdKU25CQUJ3NU4wQmk2VW1n?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "db960dc2f704"
-    },
-    {
-      "date": "2026-11-22",
-      "company": "Getty Images",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "NYC 9/11 toxin portal gets 11 million visits in two months as Mamdani orders more documents released",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQUZhV2phNC1vczYyOWZjS00zTlMyX2hPSnhjMG5IWEVkOERQaUVvWjVTSGRnWVdNNkc2akxPMEtjXzY3Q3NqTE1WY2hyU2R1YW1zYUhGanRyT2NreGNjYTF6Z2l2dlRvNWlXMlVvemJLWS03anhJa3hyeDBfU05ZUTdUS09yV0dGLXhDRl9OeTNXckJLNUwzRER5R1BDQ0xsQTItckdYNXhvc0VBRld2QVNSRDRqazlDbE8tTkxDdnp1V0lNVTF1SQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1395f2d68b56"
-    },
-    {
-      "date": "2026-11-21",
-      "company": "Getty Images",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Zoox launches its first robotaxi rides in L.A. County",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVpseUpWdjdRQjZ4YUUtaUNRdzB3ell5ck9zNHZWYVAxc3BKdVFMS1l0WkcyVXY4Q0d5a1M1dUJZYllxNkNTalppWVBNQURLN284ZVNraW9RU0ZNWnlQVFBGc3BpaVR1N3VjOWNDdGRTZ2ZYRVdtTXJteUlqTUthLXhOMVNwXzNKay1YNkR0aDNYYzFEVGZXY2szeDVEWjJhSXFr?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "04f56838034f"
-    },
-    {
-      "date": "2026-11-21",
-      "company": "Getty Images",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "‘Grand Theft Auto VI’ includes unreleased song by late singer D’Angelo",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkpVaDU5Y1ZreXY5YWF0WVdjUnVNQ2Y5Z1FBTndMTGR4MktkZWxSSTVpckNFbkdldm5QTHEzLVNFSWZsLUx6dU5iOVFoVm9wWXpxSTZNWHdfRGM5ajJKRndWWFljTEpBUVZOeVdzYjEyY0dqOEpsZnJqUlNIQ2lxbk5hSVhjdEtuRnZlWE1yXzUzVXdTQmFLQ2cxOHRab0o1dWJieEFPY0lRbkdkRlZlWXFXV3hncGVheUZB?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "5eb339a717bd"
     }
   ],
   "items": [
+    {
+      "id": "a24be0f5201f",
+      "title": "Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "source": "Search Engine Journal",
+      "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-11-28T13:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
     {
       "id": "50e1bddbad1f",
       "title": "52% of AI SEO agencies are absent from frontier model memory: 7-model study and open dataset",
@@ -4285,17 +4296,6 @@
       "published": "2026-11-13T14:40:00Z",
       "coverage": 1,
       "impact": 1.0
-    },
-    {
-      "id": "1ec8e9a0b7bf",
-      "title": "Search News Buzz Video Recap: Google November Core Update Is Here, ChatGPT Business Hub Gives Us Clicks, Yahoo Pivot Search & Google Ads Invalid Traffic",
-      "url": "https://www.seroundtable.com/video-11-13-2026-42523.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has begun the rollout of the November 2026 core update. Google also had search ranking volatility on November 8th and 9th. Google released a major update to Google Search with Gemini 4 Hydrogen days after Gemini 4 Carbon came out...",
-      "category": "Algorithms",
-      "published": "2026-11-13T13:01:00Z",
-      "coverage": 2,
-      "impact": 10.0
     }
   ]
 }
