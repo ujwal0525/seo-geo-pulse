@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:57:51Z",
+  "updated": "2026-11-29T16:46:30Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-11-29",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "3084bc5d6e4f"
+    },
     {
       "date": "2026-11-28",
       "family": "engine",
@@ -812,16 +822,6 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "19da8391e82a"
-    },
-    {
-      "date": "2026-10-01",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "ChatGPT Adds Virtually Try On Clothing & Accessories",
-      "url": "https://www.seroundtable.com/chatgpt-virtually-try-on-42215.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "8ddd5b1c5c4e"
     }
   ],
   "competitors": [
@@ -1547,6 +1547,17 @@
     }
   ],
   "items": [
+    {
+      "id": "0be78085b2d9",
+      "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released new search ranking documentation, including new information on AI ranking and linking, and more. The big question every…",
+      "category": "Algorithms",
+      "published": "2026-11-29T13:59:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
     {
       "id": "0ce0965bd31d",
       "title": "Inside Gemini's Thinking: Brands Considered but Not Recommended",
@@ -4283,17 +4294,6 @@
       "summary": "Target frequency campaigns can pair non-skippable ads with Shorts and in-feed ads, an updated help page says. Here's what changed and where the limits are. The post Google Says Target Frequency Can Mix Non-Skippable Ads & Shorts appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-11-13T18:26:51Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "24e50f33e2d2",
-      "title": "72% Of Worker’s Say Their AI Skills Are Untested – Here’s How PPC Managers Prove Theirs via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/72-of-workers-say-their-ai-skills-are-untested-heres-how-ppc-managers-prove-theirs/596205/",
-      "source": "Search Engine Journal",
-      "summary": "Turn Google Ads automation decisions into proof of your AI skills, with a practical record of overrides, checks, and campaign results. The post 72% Of Worker’s Say Their AI Skills Are Untested – Here’s How PPC Managers Prove Theirs appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-13T18:00:02Z",
       "coverage": 1,
       "impact": 4.0
     }
