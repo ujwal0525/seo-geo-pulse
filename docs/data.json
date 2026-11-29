@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:25:11Z",
+  "updated": "2026-11-29T05:57:51Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -32,6 +32,16 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "250227d2fc40"
+    },
+    {
+      "date": "2026-11-28",
+      "family": "engine",
+      "platform": "Google",
+      "title": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "6cc5f6915ce7"
     },
     {
       "date": "2026-11-27",
@@ -812,19 +822,21 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "8ddd5b1c5c4e"
-    },
-    {
-      "date": "2026-09-29",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google Rolls Out AI Mode Info Monitoring To All Users Globally via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-ai-mode-info-monitoring-global-rollout/591312/",
-      "source": "Search Engine Journal",
-      "curated": false,
-      "id": "96c374198739"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-11-29",
+      "company": "Affinity",
+      "front": "Creative",
+      "move": "Funding",
+      "detail": "$32M",
+      "title": "Kushner's Affinity discloses $32M defence contractor stake after late filing",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUU5sU1ItRkNpRC1HYzVkSXVlenVzX1dlS2NsX3ZkaHdxOFctdVlsTTRzWkZrNk04Y2pObzd5YmdUdGhxUG12NWMzZFZMaGVOQ0R4UlZHSmpLcGh5Skw0MGJUZ1VFdzdjZFU0SHhuME85RTVaTXBFV2RJb1dRUWU2VHh4UWJVYkx4ajFIQzcxN1BJc1gwR0t5YUx5SVJrb0N6ZDhQQnRJaHFmSHJoNVE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "cb211fde1b6e"
+    },
     {
       "date": "2026-11-28",
       "company": "Midjourney",
@@ -1532,27 +1544,26 @@
       "source": "Google News",
       "curated": false,
       "id": "7b6b015e12b2"
-    },
-    {
-      "date": "2026-11-22",
-      "company": "Runway",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Runway releases Praxis-1 open-weight world action model for robotics",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEpZX1pxNkZOQ29DdXdKcnl2dS04Um1lNHQ0QXZncWpWOUxPUkxIbHRBcjF2WE9UTlBVUmZUZy1MZUg0WmN0b2dFY184WHh3ZmxPWGpzZjFRemFiR21NODFaWER3OTJRWGd0VXg2MVdnanlkdXR0TkJ6QzNRRV93N3E4SWFjY19HRlNXcGtGcWwya1JKekkyV0RlNFMwU1hWWDdiOE01RTlyNmpxeW9NbkR4LV9IU2NJUHp4bnRjZ0xJaTA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "3daecd5d8273"
     }
   ],
   "items": [
     {
+      "id": "0ce0965bd31d",
+      "title": "Inside Gemini's Thinking: Brands Considered but Not Recommended",
+      "url": "https://dejan.ai/blog/gemini-thought-summary-brand-omissions/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Across 65,816 Gemini 4 Hydrogen API calls for 301 tracked brands, the final answer omits at least one brand named in the thought summary in 64.7% of calls (48.3% in memory, 83.4% with Google Search).",
+      "category": "GEO",
+      "published": "2026-11-29T03:15:12Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
       "id": "a24be0f5201f",
-      "title": "Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse via @sejournal, @MattGSouthern",
+      "title": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
       "source": "Search Engine Journal",
-      "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse appeared first on Search Engine Journal .",
+      "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse appeared first on Search Engine Journal .",
       "category": "Algorithms",
       "published": "2026-11-28T13:00:00Z",
       "coverage": 1,
@@ -3605,6 +3616,17 @@
       "impact": 5.0
     },
     {
+      "id": "81c6cee61a4b",
+      "title": "ChatGPT Business Hub now shows mentions and clicks",
+      "url": "https://www.semrush.com/blog/chatgpt-business-hub/",
+      "source": "Semrush Blog",
+      "summary": "ChatGPT Business Hub lets you claim your listing and track mentions and clicks, but your brand name alone doesn’t count as a mention.",
+      "category": "GEO",
+      "published": "2026-11-17T12:56:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
       "id": "c6a8fc899436",
       "title": "FBI: SEO Poisoning Led To $28 Million In Ransomware Payments",
       "url": "https://www.seroundtable.com/fbi-says-seo-poisoning-led-to-28-million-in-ransomware-payments-42546.html",
@@ -4274,28 +4296,6 @@
       "published": "2026-11-13T18:00:02Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "5bf4951adbe9",
-      "title": "Introducing ChatGPT Wallet",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "source": "OpenAI",
-      "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "category": "GEO",
-      "published": "2026-11-13T15:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "10a0170d9062",
-      "title": "What is a pillar page & how to create one (+ examples)",
-      "url": "https://www.semrush.com/blog/pillar-page/",
-      "source": "Semrush Blog",
-      "summary": "Pillar pages can build your authority and increase visibility. Here’s why they matter and how to create them.",
-      "category": "SEO",
-      "published": "2026-11-13T14:40:00Z",
-      "coverage": 1,
-      "impact": 1.0
     }
   ]
 }
