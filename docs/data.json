@@ -1,10 +1,11 @@
 {
-  "updated": "2026-11-30T01:50:12Z",
+  "updated": "2026-11-30T14:57:45Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
     "Andrea Volpini (WordLift)",
     "Dan Petrovic (DEJAN)",
+    "Glenn Gabe (GSQi)",
     "Google (Search)",
     "Google Search Central",
     "Growth Memo",
@@ -23,6 +24,26 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-11-30",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Twas The Core Before Core – Google’s November 2026 Broad Core Update – Analysis, Findings, and Case Studies",
+      "url": "https://www.gsqi.com/marketing-blog/twas-the-core-before-core-google-november-2026-core-update-analysis-case-studies/",
+      "source": "Glenn Gabe (GSQi)",
+      "curated": false,
+      "id": "d5e44fe2ed2a"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
+      "url": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "85b3da51030b"
+    },
     {
       "date": "2026-11-29",
       "family": "engine",
@@ -802,29 +823,33 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "690e40aa93b6"
-    },
-    {
-      "date": "2026-10-01",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Phase Two Of The Google September 2026 Spam Update Hits On 9/30",
-      "url": "https://www.seroundtable.com/google-september-2026-spam-update-two-42209.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "d00af600e752"
-    },
-    {
-      "date": "2026-10-01",
-      "family": "engine",
-      "platform": "Google",
-      "title": "October 2026 Google Webmaster Report",
-      "url": "https://www.seroundtable.com/october-2026-google-webmaster-report-42185.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "19da8391e82a"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-11-30",
+      "company": "Runway",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "runway growth finance co-CEO buys $46,000 in common stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHNhd200dXIxTTRNelA4WmMxUGg4MndyWE9wMFRqeHJKMlpkc09TdWRLejVWQzFpRVd3eFhXbVF4X2w1WkN0QU9CYlR3Qnh2MUNmdnktSkpDTU83YzRpWF9GZDVkdnRuLXJ4dkxWbG51QXpfY0M1NkNhUGFFSFQxT3pNNjYwUHBKY0FweXJaR3VzSF80TEowM09KS0ZuMnB6bHY3OGMyU1hJaWF6R0huOE5sWDVUZw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "f48e039a3cf7"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "DocuSign",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "AWS launches legal AI workspace: Early partners include Thomson Reuters, Harvey, Legora, DocuSign, Clio, and NetDocuments",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUEJMN3ZMSENLNWt3Nk44bUNzWmdsaEdBejAtWjFqTEJpY0VUWUNjX1pBOXlSa1U3R054SUppWWpoaFBqMi1yRzBNckE5ZDlxVlZnT3k4S2xqYVYyVGdWaUljNzc0dzZuNGE0eml3WUYweDhyNkZpRU1kUWJZTWtHVzRhYU95X1Z6eG1mSk1HZmFyalFzZG1USmtTZzYyOFJXV1NjT3hhSXdzdkEzZUZRVlh1SnZLNGZ5eXpsNlV5OFRwTDBQbUNrT0gtc2JUQWxJWXVMN21peG1LY0dp?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "ebd813177293"
+    },
     {
       "date": "2026-11-29",
       "company": "Affinity",
@@ -836,6 +861,18 @@
       "source": "Google News",
       "curated": false,
       "id": "cb211fde1b6e"
+    },
+    {
+      "date": "2026-11-29",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$33 billion",
+      "title": "ElevenLabs weighs raising new funding at a valuation of up to $33 billion",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Gby1VWWxjbE1JbzJjV3J2dkFLM1dhOGNlSXJsd3c5ZHdYemo3ZGRvRm1IZXVsZWRHZkNTWTQ2OA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1a0606d5ca61"
     },
     {
       "date": "2026-11-28",
@@ -1508,45 +1545,174 @@
       "source": "Google News",
       "curated": false,
       "id": "4633aaac6d4f"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "PUMA Unveils New HYROX Racing Shoe: HYBRID RCN HYROX NITRO ELITE",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwVTBheG9JbkF6aG9NQ1p3bUxEUlY1RVU1bnRZMzVjWGowRTJZSWEwelhUU05ycnBkNXVTU0tNb0lFbXhTN2hJY0pwcWc4NE9iNHpzLWhEbTllNFZwNEpXY2t6cUI?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "418e9966dcbd"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBac3N1TFhlNEVGYjlael9Uejk3NXBPMzBNVFR5X3NGcEJKM3pEcS1RZ0RIMGdVZk5ySFBwdFJWci1QSnhjamVQZmdCMm9rV1Frd0c3c1I3eWlVSjNHVGZjbzR6WG5BTTFoZEUxeXFpYVFkVHdlYVoxOEoyMnlIQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "586920cd11d2"
-    },
-    {
-      "date": "2026-11-22",
-      "company": "Runway",
-      "front": "GenAI Media",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Athletes honor community advocate, team up with Ainsley's Angels at annual Ron Smith Memorial Run the Runway",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTE45Q0hYaWY2VUlDdFBhMEpJclJXeEFsVk1OSF9tSlhGcWxmNWZxTTY1bjc2SE9sN2ZLNGE0UnY5b2xaaUtZWmdOdXROYlk4S1Zwc3Z4eUV0NGstX3VPeWdmSG1CSnU2RFlsOE9RV25Rc1FHUkdUYjhzTlJlRWxLa0x4RVJ0X2tYSjYzNjlURDFaeE5wZWhaVmRXQjEyRDZzNVJrRnc3aUVUQU9pbk1mWHYxRnVqdzdFOVdyODlaUDEwRFRXZ1Izbmxid3Z2QQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "7b6b015e12b2"
     }
   ],
   "items": [
+    {
+      "id": "180e75e69e7b",
+      "title": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027",
+      "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Search is going to transform into a \"personal knowledge agent\" according to internal documents from October from Liz Reid, Google's head of Search. Liz Reid reportedly \"shared a document with some employees mapping out how the company plans to evolve its most important…",
+      "category": "SEO",
+      "published": "2026-11-30T13:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "bc066595af86",
+      "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027",
+      "url": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
+      "source": "Search Engine Journal",
+      "summary": "AI shopping agents research, compare and shortlist products, and are starting to buy. Seven steps prepare your website for agent traffic and purchases in 2027. The post AI Shopping Agents Are Starting To Buy: What Websites Need For 2027 appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-11-30T13:00:48Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "cdf473846762",
+      "title": "Reddit Continues To Decline In Google & Stock Price",
+      "url": "https://www.seroundtable.com/reddit-continues-to-decline-42637.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Reddit continues to decline in Google Search results, ranking for fewer and fewer queries and receiving fewer visits from Google Search. As a reminder, Reddit's CEO, Steve Huffman, admitted this in its earnings call earlier this month and is adapting to other means to drive…",
+      "category": "SEO",
+      "published": "2026-11-30T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "00823919a454",
+      "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
+      "url": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has been placing follow-up questions in AI Mode for a long time and has even tested the ability to select responses from predefined answers. Now, Google is testing the ability to select responses to questions, like a multiple-choice questionnaire.",
+      "category": "GEO",
+      "published": "2026-11-30T12:41:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "d89c8f6b14dd",
+      "title": "Google Ads Refreshes Performance Max Asset Group Section",
+      "url": "https://www.seroundtable.com/google-ads-refreshes-performance-max-asset-group-42632.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads has refreshed and redesigned the Performance Max Asset Group section. This is not live for all accounts yet but it seems to be rolling out slowly to advertisers now.",
+      "category": "SEO",
+      "published": "2026-11-30T12:31:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "9a1090b853ab",
+      "title": "Twas The Core Before Core – Google’s November 2026 Broad Core Update – Analysis, Findings, and Case Studies",
+      "url": "https://www.gsqi.com/marketing-blog/twas-the-core-before-core-google-november-2026-core-update-analysis-case-studies/",
+      "source": "Glenn Gabe (GSQi)",
+      "summary": "“Twas the night before Christmas and all through the house, not a creature was stirring, not even Reddit…” :) Google has been busy in 2026, to say the least. And although Google has been rolling spam updates like crazy based on all the spamming going on to game AI Search, we…",
+      "category": "Algorithms",
+      "published": "2026-11-30T12:26:38Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "c1ee4503375d",
+      "title": "Report: Googlebot Can Render Up To 249 Files Per Page",
+      "url": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html",
+      "source": "Search Engine Roundtable",
+      "summary": "A new report says that Google Search and Googlebot can render up to 249 files per page and not go beyond that. Franz Enzenhofer wrote, \"Google loads at most 249 page resources per render: stylesheets, scripts, images, fonts and API calls,\" but HTML is not counted with this limit.",
+      "category": "SEO",
+      "published": "2026-11-30T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "b990e20d686a",
+      "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
+      "url": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Last week, Google changed the home page search box AI Mode button behavior to toggle back and forth from Google Search to AI Mode interfaces. It reminds me of the Yahoo Pivot Search concept and interface that Yahoo announced earlier this month.",
+      "category": "GEO",
+      "published": "2026-11-30T12:11:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "738263a5dae7",
+      "title": "Google Tests New Loading Interfaces For AI Overviews & AI Mode",
+      "url": "https://www.seroundtable.com/google-loading-interfaces-ai-42636.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is testing a number of new loading interfaces and animations for the AI Overviews and AI Mode responses. This way you can stay entertained while the AI-generated response takes time to show up in the Google Search results.",
+      "category": "GEO",
+      "published": "2026-11-30T12:05:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "641db4ea37ea",
+      "title": "Reddit strategy for AI visibility: What's changed for 2027?",
+      "url": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/",
+      "source": "Semrush Blog",
+      "summary": "Build a Reddit strategy for AI visibility on current data. Find the Reddit threads AI platforms cite, decide where to participate, and measure the impact.",
+      "category": "SEO",
+      "published": "2026-11-30T10:55:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "34d49005728d",
+      "title": "DIY SEO: 6 steps anyone can follow to get results",
+      "url": "https://www.semrush.com/blog/diy-seo/",
+      "source": "Semrush Blog",
+      "summary": "You can DIY your SEO with a mix of free + paid tools by following Semrush’s 6-step framework.",
+      "category": "SEO",
+      "published": "2026-11-30T10:39:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "6792bfd5a83b",
+      "title": "What can you do with a free Semrush account?",
+      "url": "https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/",
+      "source": "Semrush Blog",
+      "summary": "With a free Semrush account, you can research keywords, analyze competitors, and track rankings. See what‘s included and where the limits apply.",
+      "category": "SEO",
+      "published": "2026-11-30T10:21:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "1a55abebd4d6",
+      "title": "gemini-embedding-2 reaches its 3,072-dimension BEIR SciFact plateau at 768d, and float16 cuts storage in half with zero loss",
+      "url": "https://dejan.ai/blog/gemini-embedding-2-matryoshka-halfvec-benchmark/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "BEIR SciFact retrieval benchmark (5,183 documents, 300 human-labeled queries) for gemini-embedding-2 from 64 to 3,072 dimensions in float32 and float16, paired with measured PostgreSQL pgvector HNSW storage costs.",
+      "category": "GEO",
+      "published": "2026-11-30T10:02:13Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "45adadb7a922",
+      "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/",
+      "source": "Search Engine Journal",
+      "summary": "Google's new documentation explains how AI Search ranks web pages and offers insights into SEO best practices for it. The post Google’s New Documentation Shows How AI Search Ranks Web Pages appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-11-30T09:20:31Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "cb3adddd4b23",
+      "title": "Google Search Hanukkah Menorah Is Live For 2026",
+      "url": "https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Search has once again added an easter egg for Hanukkah/Chanuakh this year. I believe it is almost the same easter egg as in the past few years, and it is live again this year. Hanukkah starts this coming Friday night, December 4th.",
+      "category": "SEO",
+      "published": "2026-11-30T01:45:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "d236c89afdf9",
       "title": "Click Data Coming To Google Search Console Generative Al Report",
@@ -4129,171 +4295,6 @@
       "summary": "Over the past year, we introduced several updates to the Search Console Performance report to help you better slice and understand your traffic, including the branded queries filter, web multimodal search reporting, and multi-country and multi-device filtering.",
       "category": "SEO",
       "published": "2026-11-16T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "e3915f7e4cf0",
-      "title": "The King’s Trust and OpenAI launch £1m partnership",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "source": "OpenAI",
-      "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-      "category": "SEO",
-      "published": "2026-11-16T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "3899b6e8ee3c",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "source": "OpenAI",
-      "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "category": "GEO",
-      "published": "2026-11-16T00:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "87d7014c15ee",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "source": "OpenAI",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "category": "GEO",
-      "published": "2026-11-15T22:00:01Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "4b0fc5b701ff",
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "source": "OpenAI",
-      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "category": "SEO",
-      "published": "2026-11-15T22:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "604f1c744039",
-      "title": "Higher Spend Came With Pricier Clicks For 14 B2B Google Advertisers via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/b2b-google-ads-keywords-cost-more-agency-data/597426/",
-      "source": "Search Engine Journal",
-      "summary": "One agency's data on 14 B2B advertisers finds the same non-brand Google Ads keywords cost more per click, even after controlling for their own spending. The post Higher Spend Came With Pricier Clicks For 14 B2B Google Advertisers appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-15T11:30:33Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "6930fb6cbd9f",
-      "title": "YouTube’s Clips Tool Turns Podcast Episodes Into Shorts via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/youtube-studio-clips-podcast-episodes-shorts/597408/",
-      "source": "Search Engine Journal",
-      "summary": "YouTube expanded its Studio video clips tool to Shorts, letting creators turn segments of long-form videos, like podcast episodes, into vertical Shorts. The post YouTube’s Clips Tool Turns Podcast Episodes Into Shorts appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-15T10:00:48Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "5699ac805c11",
-      "title": "Core Update, ChatGPT Business Hub & AI Mode’s New Model – SEO Pulse via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/seo-pulse-core-update-chatgpt-business-hub-ai-modes-new-model/597135/",
-      "source": "Search Engine Journal",
-      "summary": "A core update rolls out, AI search gets a new default model, ChatGPT shares mention and click counts, and sites plan for less search traffic. The post Core Update, ChatGPT Business Hub & AI Mode’s New Model – SEO Pulse appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-14T13:00:00Z",
-      "coverage": 2,
-      "impact": 9.0
-    },
-    {
-      "id": "5bdab1c81e5a",
-      "title": "United Requires Permission For AI Agents, Keeps Search Indexing Open via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/united-ai-agents-permission-search-indexing/597418/",
-      "source": "Search Engine Journal",
-      "summary": "An airline's updated terms let search engines index public pages but require written permission for AI agents and bar AI grounding on its data. The post United Requires Permission For AI Agents, Keeps Search Indexing Open appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-14T10:00:14Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c9da56a30462",
-      "title": "Meta’s Muse Now Sends Most AI Agent Requests One Security Firm Sees via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/meta-muse-ai-agent-requests-human-security/597388/",
-      "source": "Search Engine Journal",
-      "summary": "Two companies' AI agents made most of the requests observed in one month, and most went to product and search pages rather than checkout. The post Meta’s Muse Now Sends Most AI Agent Requests One Security Firm Sees appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-14T08:00:52Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "0efadebe8a29",
-      "title": "The evidence on the Jensen Huang leak points to a chip-export fight",
-      "url": "https://dejan.ai/blog/huang/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "I investigated the Jensen Huang scandal because its timing looked arranged. US officials had held intelligence on his relationship with Alice Huang (no relation), a former Megaspeed executive, for about a year . Some of them suspect her of working for Chinese intelligence. The…",
-      "category": "SEO",
-      "published": "2026-11-14T01:09:27Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "881c78fa24e1",
-      "title": "Google Explains How To Find Search Traffic In Analytics & Logs via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-search-traffic-analytics-logs/597382/",
-      "source": "Search Engine Journal",
-      "summary": "A Google Search help page lists the referrer values Search traffic sends, why some visits arrive with none, and why counts differ from Search Console. The post Google Explains How To Find Search Traffic In Analytics & Logs appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-14T00:02:10Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "c9151c810e55",
-      "title": "AI Bot Management: Why SEOs Need More Than Block Lists via @sejournal, @chrisgreenseo",
-      "url": "https://www.searchenginejournal.com/ai-bot-management-why-seos-need-more-than-block-lists/597148/",
-      "source": "Search Engine Journal",
-      "summary": "Blocking an AI training crawler isn’t the same as blocking a retrieval bot. Here’s why SEO needs deliberate bot policies, not block lists. The post AI Bot Management: Why SEOs Need More Than Block Lists appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-13T20:00:48Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "a89892b53da1",
-      "title": "AI Sentiment and Accuracy: The Metric Your Visibility Dashboard Is Missing (and How to Calibrate for It)",
-      "url": "https://neilpatel.com/blog/ai-sentiment-and-accuracy/",
-      "source": "Neil Patel",
-      "summary": "Key Takeaways Every AI visibility report answers one question: are you showing up, and how often? Rank tracking, citation counts, and visibility measured at scale all count appearances. None of them tell you what the answer said about you. That blind spot is where AI sentiment…",
-      "category": "GEO",
-      "published": "2026-11-13T20:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "9c3f11c84376",
-      "title": "Google Tests Dropping AI Mode From Search Bar & Ask Anything",
-      "url": "https://www.seroundtable.com/google-dropping-ai-mode-again-42534.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is testing removing AI Mode from the search tab bar within Google Search and also removing the Ask anything follow-up box within the AI Overviews in Google Search. This follows our reports of Google removing the AI Mode buttons from the Google homepage.",
-      "category": "GEO",
-      "published": "2026-11-13T19:45:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "f896199eaa81",
-      "title": "Microsoft 365 Outage Impact On Microsoft Advertising",
-      "url": "https://www.seroundtable.com/microsoft-365-outages-microsoft-ads-42533.html",
-      "source": "Search Engine Roundtable",
-      "summary": "As you know, Microsoft had a major Microsoft 365 outage yesterday and into today, affecting many businesses and users. But it didn't seem to directly affect Microsoft Advertising or ads in Bing Search.",
-      "category": "SEO",
-      "published": "2026-11-13T19:29:00Z",
       "coverage": 1,
       "impact": 5.0
     }
