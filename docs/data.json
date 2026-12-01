@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:57:45Z",
+  "updated": "2026-12-01T06:30:48Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -7,7 +7,6 @@
     "Dan Petrovic (DEJAN)",
     "Glenn Gabe (GSQi)",
     "Google (Search)",
-    "Google Search Central",
     "Growth Memo",
     "Marie Haynes",
     "Moz Blog",
@@ -43,6 +42,16 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "85b3da51030b"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "engine",
+      "platform": "Google",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google (Search)",
+      "curated": false,
+      "id": "8aaabb1c34fb"
     },
     {
       "date": "2026-11-29",
@@ -813,19 +822,33 @@
       "source": "OpenAI",
       "curated": false,
       "id": "0f5edf8920b4"
-    },
-    {
-      "date": "2026-10-02",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google Tests URL Tracking Parameters To AI Overviews & AI Mode",
-      "url": "https://www.seroundtable.com/google-ai-overview-link-tracking-parameters-42219.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "690e40aa93b6"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-01",
+      "company": "Canva",
+      "front": "Creative",
+      "move": "Funding",
+      "detail": "$8 billion",
+      "title": "A broker survey drops Canva’s valuation by another $8 billion, 21% below local VCs",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSk8yTFJxTllwaVRDZVlwdEJFdXBsbElOZXRTWmxQSGw0MVVETnFFc2xLWkc5UXdHMEdBVGJEdWNQbUhYTEpBbVRHWmtzSXJPZzgxcVJYazlkOGZPS2dmc0xvMjNOM2ExMjZkUFZnaTBSTjU5b2xPV1RFbmVBV1ZhaU1oY2VLYW1ENHNMY0k5YmlUQXh2b0xOVng4VzNZMVdZWFowb051emNIUWwyZElaN0FEUjNIejlFc25wd19rcUo?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "4e30e69dacaf"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "ByteDance Releases Seed Audio 1.5 for Video-Referenced Audio Production",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iemhqQll1cmJDTWhnTnJSMlJpOGJvTXczUE5aWnJOT05KclNnNlMxMFdWNFlRcFRCRC1mU0ZmdXdOLV9GMU44Vndzc2syN0FTam1DekFFdVZTNjdGUjZZc1lwN3loSTJnTmNZa3IzQ2xYeW5uTk9XcXlVazdyblk?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6217ef49ea32"
+    },
     {
       "date": "2026-11-30",
       "company": "Runway",
@@ -849,6 +872,54 @@
       "source": "Google News",
       "curated": false,
       "id": "ebd813177293"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "Freepik",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "DCB Bank introduces specialised finance product for medical professionals, up to Rs 7.5 Cr",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXzFnSGJfQm03M1g3dklTMjVRbmQyVjRNZjFhaVh1Vi0zWTcwRWVpSkhxcjV0SW1qa0c5UXEtSTJoVENXdUEtOXZjMXExWTFac2JYVG10TDF5YUcwTVo5eEtrQXNzaVhYS2EyWEp6UXVsYk9VLVdWanQzdDFoRmoza2xDemJIQU1aV2psaTd0WUlNQUNEdE9HWGFCSlBRVlRUOUdrVGtCbkZDR1NVb3JRMzlRdmRrNUNSVF93aGhOSlFkN1pLQTBJaGF3QnhHRlhQM3BKc04zQ0c?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "052d94f96bf5"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "Shutterstock",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "AI Data Platform unveiled by Shutterstock to expand data licensing reach",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSi1yZExlR0ttNmN5aWhlYzNVUnhqeFZ4cmZNMEVuTUhadVRLbk04S19LdmFmdTlYU2tIQUJfaXZlakNjc3dpNTJmcE5INHNfNVZYX1VxQUNMSTh0dmdZY29NRXhHOTRqWC0wUEtLYWVFYzI2b1llMUIta2lsbExOazhxZ3E2SGR5eFhv?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "917a22c999f9"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "CapCut plugin launches in ChatGPT for AI-driven video creation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PUDI0bFNaVUxHdjExeUtFZkk0ODl3Yjh4OU04RTJYN3RGWUNfbGF5RXVvMmtkeW9SaEYxYTN6TW4yRmVoMm1LVmJQaURNb3ZqUWk4X3IwbHdNQWIxRDdpN3ZUSEwteFRYWjBQemRDVlJMT1BmTzBMRTk2eUM?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6d4d6d51d3a6"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "CapCut Launches ChatGPT Plugin for Conversational Video Editing",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iZFM3endJRFVwaDFYMUp1S2M4UGdWRmFBT3FFSFZQLXpIaGh0MXdMYlJLN0VwaVhpMFhTM2VYU01oM3R5M0haa2xGdzFsdkFHQjRyYy1pdlFZWGM?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b5f47286e6ef"
     },
     {
       "date": "2026-11-29",
@@ -957,6 +1028,18 @@
       "source": "Google News",
       "curated": false,
       "id": "d212a5c915e7"
+    },
+    {
+      "date": "2026-11-27",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Meta partners with Midjourney to bring AI image tech to future products",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJXMkdZMHVTMHFKOEVvREpFQ1VvUEx2YlpaMzhpM1R1R01oZDRiNkdzRVFmLWJsa0REeW9fRGdCSHJCUUlxOVh6eWY0Y2d1NEVIWEo4b1J3cXhDU182bFRXNnh1UkZHaGltWG9pbW8wUFRHMDM4MGJuSC1fTTF0OTM4cnR6RnlpUTVINWJrMXZfQ3c?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "74069f267ca0"
     },
     {
       "date": "2026-11-26",
@@ -1161,6 +1244,18 @@
       "source": "Google News",
       "curated": false,
       "id": "8993e20f19ab"
+    },
+    {
+      "date": "2026-11-26",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Figma AI Releases MotionGraphicsBench Benchmark",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzJiU2wwaVJfNmtMbVZQRnZLbUpnanVyUUppM2J6MmtOQWNFQjd1TGwzVzBma2J3NGtfYm1SY0NMWXdhSkhxYy1Ybm1EMWJ4LWlDWmppQzZOVU5WY2tjNnlNcGtIUnFqTFFLd3hjVWhVS1RnT0RIWGQzRVRKZWo4ZHEwanBOX2V1U3Nz?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "24144d86a8c8"
     },
     {
       "date": "2026-11-25",
@@ -1449,105 +1544,141 @@
       "source": "Google News",
       "curated": false,
       "id": "1f239dde17cf"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Jio Happy New Year 2.0 plans launched with unlimited 4G + 5G data starting ₹3,999 per year",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fVUxULXZtTHJTcVFWaWJTeXNuNjE0Z1JvZi1OSEh0cnAwaDVPOHg2NDdnUWNMWjBjSFFOVl9kVkk1RUVMSmU2Uk9YbXRJWl9MR1FJdUUxTEw2WHhERjllSVdxWWs3V2tNTmEw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "81faf37ed1b5"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Freepik",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$300 Million",
-      "title": "Adani Airport Holdings Raises $300 Million In Fresh Funding As Infrastructure Expansion Continues Across India",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa3JKZjhrUG1SYTVBQjFqbnFkclJDZUpNZzFOVFk2X1BIRTFmZTh1VmlIQmUtYVFzdlh2blhKV2NoTldlTzhQbzZtbnh2TkVKQXFtSzNZcEVnMVQtVE5YTWZIbHN4WXoydTlnaGs1MTVxZkVMbExIV21YZzJvc296VnVLT0NkWVlhTzNZZ1pyR2lFVUlCYTlVT2lPckNFRVNsOHhobnIzMWlJT2duSW95ZnR5ZTRoZWgwMWJ0b2Jwb21aTTRlRWlMMkdKeDEwM1pwQVHSAeIBQVVfeXFMUC1pNmlPTmk3RE1EaVlmeFF0T3lpTFh5UkhHS2UxV0RJeFBpWURpUzk1d09lSVFvd1NiWWVIQWRwakppRDVoTWxPd2U1VWNuRmhJbTlSSk5sN2RHZk1TeWcwTnlSLUJzN3VZVWwyNHhUQTkxVl9LdWl4VUVMZVluT1Y3anRSVHd2dWFhcWt2MmF2WjNYMExmSmVnZlpZaHJoc3NoaEtrZHMwcHBZcnhwWWZ4TVBObDRkNGFJRUJWYU1fcHJweWZZMDYyMVBXOHdKVk5uMWR4aW5JZDhBaldUMFlBZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "2eb1250d94f4"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Higgsfield launches playable game ads built with AI",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1YUdvQXpOeURsV3NxNkFiTTQ4ZnlpTExjVWlBUFFPSDByNVJoeDlpRF9LNmQ3dWc4em1ZWDZETm1tSjRBUHJQVFN5MDk1bk5nN1YxN3RaempibTFpX0NlRGszOVJER2psUXV0LXNRS2VWeG41YUo1NGNJb3BLSTg?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "016171af10eb"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Pika",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Pokémon Center Unveils PIKA PIKA Fresh Farm, With a Sitrus Berry Tray, Wailmer Watering Can, and 28 Clever New Goods",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kMkJCdTVodXRIcVZ5U0VHMHNlSXFtaDE4d3h4bHVhMmZRVUptQjdKRjhaUndWaTlwYXByNVhQd21jXzRPalFNV1k0SGZic3BX?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "00215b65331b"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "ElevenLabs Buys Japanese Voice AI Startup for USD 100M",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQVZGdjRlUFVVbC1xTkNDNzBobHJzeUdZeVRhS3NXaTMycWxET0ZhdVkxeVVnblExMHlrSjRTZ3JoWkNHT3hnZEt0Uzh0amRrd0VuX25pUmhKSDdMWUVEOVhRWnJNSFl5RlhLYzJIVTk0d1RyQ3c?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b6c5067e3975"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kling AI Launches Kling Image 4.0 with Photographic Realism and Native 8K Generation",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZzgySHU1eUhCaEVOOVlLTWJZeWdnbTFxUkRjalNHeXhadVdUaFVHcmtUd1o4cDRxMFg0emt4RU4yY0dkQjJnVTdVd2phOEpxMVZZUnRBSkxqSUNqc1M4ZEw4bmdUN2pQM01JS21xYTVNcnhLV0xpTHRjUkg1WjIwTVNxcjJRTGJ6alg3TE95Y2VNSWMtM09qOEdrVzNKNjBMQWJwclQ5OHZoWVBDN2NWTm1xNWZhWHhjOVFOUkhLZmVCTmJDajl6c2Z1SW9ZNFVzLU5TbE0tc2hocUg5YjlPeGt5SkN6VU1lX0Y1UXVRVWlXYm1LRHhKaUdlLUN1NUQ5T21CcHU1RDQ3UC05eWJMMlUyVkE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "a20dedde58e6"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Getty Images",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "D'Angelo's 'GTA VI' Song 'Kamikaze' Released as Brother Teases Future Posthumous Songs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGFRZFF1NVNZNG0xWVdXRXY4WEd2NlMxdC1UTFZnOFlnM2lHczY4LWtkOW1rWnB2X0s2U3BOaVlNY3V3LUVaRGZhaUNDYmkyVUNqSUtRd3h3aWY5a2pidlc1aUp5U2RWWTNpSEtLdW82T1pWTGR4RkhPVHRDNlZkZ0N3X0I1LUhCZGF3eGlMaFR3ZndjVXN6dHdhMTcyUXFRblE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "2bf643202ba9"
-    },
-    {
-      "date": "2026-11-23",
-      "company": "Affinity",
-      "front": "Creative",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Affinity celebrates £450m revenue for retail partners with Q4 promotion",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWZDekx3eWN3em9SNE9qQk5pdzJBeFVZTm9vbDBTNDJpZW5KM1hSOXdBNElHTE5pTXRsQ3poQVZWVzNzbDlHY1dLMEpDVVV5OGVDU0JjN2tTbGxIRGNXODhZLS1JTkhDa19Sd2ZtN1VjZDFRanNlZnBaZWVST2p4b2t2XzhabjQ3WHBYeGk4ZkVGQ1c0TFhWckFHdzdxSDV2MkxnZld6UE9URFJOQjJiU2tKdVJJTXJEVEE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "4633aaac6d4f"
     }
   ],
   "items": [
+    {
+      "id": "676eef4d0c15",
+      "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
+      "url": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/",
+      "source": "Search Engine Journal",
+      "summary": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more. The post Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-01T06:00:14Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "3344bf4244c1",
+      "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
+      "source": "Search Engine Journal",
+      "summary": "Check whether higher click prices or slipping ad positions are driving up your Google Ads costs before you move your budget. The post Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-11-30T20:00:19Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "2cead4608cab",
+      "title": "Study: How Review Profiles Shape Brand Trust in AI Search",
+      "url": "https://www.seerinteractive.com/insights/review-profiles-brand-trust-study",
+      "source": "Seer Interactive",
+      "summary": "This blog is part two of our series on how review profiles influence AI search. Read part one here .",
+      "category": "GEO",
+      "published": "2026-11-30T19:10:51Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "5426dbf2153e",
+      "title": "What this year’s Black Friday trends say about how people shop",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "source": "Google (Search)",
+      "summary": "Hero graphic",
+      "category": "SEO",
+      "published": "2026-11-30T19:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "30c26bfd536d",
+      "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
+      "source": "Search Engine Journal",
+      "summary": "An internal Google Search roadmap describes an AI-driven Discover feed that could catch people up on events even when no one has written about them. The post Google Wants Discover To Cover Topics No One Has Written About appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-11-30T18:57:17Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "496fa860936e",
+      "title": "The impact of blocking AI training bots",
+      "url": "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training",
+      "source": "Growth Memo",
+      "summary": "New AirOps data shows that blocking AI training bots does indeed hurt AI visibilit",
+      "category": "SEO",
+      "published": "2026-11-30T18:34:19Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "791668ed8598",
+      "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/",
+      "source": "Search Engine Journal",
+      "summary": "Google will turn on landing page image extraction by default for new Performance Max campaigns, even when the account-level Dynamic images setting is off. The post Google To Turn On PMax Image Extraction By Default Starting Dec. 4 appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-11-30T17:30:50Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "43312adfb394",
+      "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
+      "source": "Search Engine Journal",
+      "summary": "SearchPilot found that Google AI impressions moved in 10 page tests where organic traffic showed no clear change. The post Google AI Impressions Moved With No Clear Traffic Change In 10 Tests appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-11-30T16:48:02Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "e1c1a9360852",
+      "title": "Introducing Brand Brain",
+      "url": "https://dejan.ai/blog/introducing-brand-brain/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Brand Brain is a per-property semantic knowledge base in DEJAN APP that indexes website pages, documents, and internal notes using semantic chunking, 768-dimensional halfvec embeddings, and hybrid PostgreSQL search.",
+      "category": "SEO",
+      "published": "2026-11-30T15:49:17Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "2e495f7bad49",
+      "title": "How To Build The Context Layer That Makes AI Content Non-Commodity",
+      "url": "https://www.searchenginejournal.com/how-to-build-the-context-layer-that-makes-ai-content-non-commodity/595011/",
+      "source": "Search Engine Journal",
+      "summary": "Build an AI content workflow that turns expert insights, client results, and brand positions into articles competitors can't replicate. The post How To Build The Context Layer That Makes AI Content Non-Commodity appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-11-30T15:00:51Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "edc6d3799d60",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google (Search)",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "category": "SEO",
+      "published": "2026-11-30T15:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "d121f33b0a71",
+      "title": "Daily Search Forum Recap: November 30, 2026",
+      "url": "https://www.seroundtable.com/recap-11-30-2026-42642.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "category": "SEO",
+      "published": "2026-11-30T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "180e75e69e7b",
       "title": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027",
@@ -1703,6 +1834,17 @@
       "impact": 4.0
     },
     {
+      "id": "56ed04547c65",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "category": "SEO",
+      "published": "2026-11-30T08:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "cb3adddd4b23",
       "title": "Google Search Hanukkah Menorah Is Live For 2026",
       "url": "https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html",
@@ -1712,6 +1854,28 @@
       "published": "2026-11-30T01:45:00Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "42e75c4eeacc",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "category": "SEO",
+      "published": "2026-11-30T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "e1c113cf7eac",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "category": "SEO",
+      "published": "2026-11-30T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
     },
     {
       "id": "d236c89afdf9",
@@ -1835,17 +1999,6 @@
       "impact": 5.0
     },
     {
-      "id": "18a4faca6bba",
-      "title": "Daily Search Forum Recap: November 27, 2026",
-      "url": "https://www.seroundtable.com/recap-11-27-2026-42630.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-11-27T15:00:00Z",
-      "coverage": 2,
-      "impact": 6.0
-    },
-    {
       "id": "ed1f5424115b",
       "title": "Search News Buzz Video Recap: Google November Core Update, December Core Preannounced, Search Ranking Hub, Google StarSearch & Search Ad News",
       "url": "https://www.seroundtable.com/video-11-2273-2026-42627.html",
@@ -1853,8 +2006,8 @@
       "summary": "This week, we covered the completion of the Google November 2026 core update and then were hit by a surprise, preannounced Google December 2026 core update; no, it is not live yet. Google launched a new search ranking hub....",
       "category": "Algorithms",
       "published": "2026-11-27T13:01:00Z",
-      "coverage": 1,
-      "impact": 8.0
+      "coverage": 2,
+      "impact": 10.0
     },
     {
       "id": "015651e51085",
@@ -2499,7 +2652,7 @@
       "title": "How Black Friday Changes AI Shopping Answers",
       "url": "https://ipullrank.com/black-friday-ai-search-shopping",
       "source": "iPullRank (Rank Report)",
-      "summary": "//.study_co_authors Talya Camacho BI Analyst Linkedin Michael Tandoh SEO ENGINEER Linkedin Cate Dombrowski ASSOCIATE BI ANALYST Linkedin We used Profound to track 416 shopping prompts across up to eight AI platforms, with nearly two years of data for ChatGPT. We looked at which…",
+      "summary": "//.study_co_authors Talya Camacho BI Analyst Linkedin Cate Dombrowski ASSOCIATE BI ANALYST Linkedin We used Profound to track 416 shopping prompts across up to eight AI platforms, with nearly two years of data for ChatGPT. We looked at which sources AI linked to, which brands it…",
       "category": "GEO",
       "published": "2026-11-24T12:00:00Z",
       "coverage": 1,
@@ -3811,8 +3964,8 @@
       "summary": "ChatGPT Business Hub lets you claim your listing and track mentions and clicks, but your brand name alone doesn’t count as a mention.",
       "category": "GEO",
       "published": "2026-11-17T12:56:00Z",
-      "coverage": 1,
-      "impact": 4.0
+      "coverage": 2,
+      "impact": 6.0
     },
     {
       "id": "c6a8fc899436",
@@ -4143,160 +4296,6 @@
       "published": "2026-11-16T12:51:00Z",
       "coverage": 1,
       "impact": 7.0
-    },
-    {
-      "id": "6a4a639bc20b",
-      "title": "ChatGPT Tests Web Results, See More & Other Search Results Formats",
-      "url": "https://www.seroundtable.com/chatgpt-search-result-tests-42537.html",
-      "source": "Search Engine Roundtable",
-      "summary": "OpenAI is testing variations of web only search results in ChatGPT, plus a see more result button for the AI answer and other variations in its chat interface.",
-      "category": "GEO",
-      "published": "2026-11-16T12:41:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "c74e71a5c627",
-      "title": "What is citation core? A guide to AI search visibility",
-      "url": "https://www.semrush.com/blog/citation-core/",
-      "source": "Semrush Blog",
-      "summary": "Citation core is the small group of sites AI platforms repeatedly cite. Learn how to find these sites.",
-      "category": "GEO",
-      "published": "2026-11-16T12:38:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "5d31a55ceca6",
-      "title": "OpenAI ChatGPT Business Agent - First Look",
-      "url": "https://www.seroundtable.com/openai-chatgpt-business-agent-42536.html",
-      "source": "Search Engine Roundtable",
-      "summary": "As you know, OpenAI launched the ChatGPT Business Hub last week and with that was the ChatGPT Agent builder. I don't have access yet, but some are starting to see this feature roll out in the ChatGPT interface and the ChatGPT Business Hub.",
-      "category": "GEO",
-      "published": "2026-11-16T12:31:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "1971de55efac",
-      "title": "Google AI Mode Start Temporary Thread",
-      "url": "https://www.seroundtable.com/google-ai-mode-temporary-thread-42539.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is testing the option to start a temporary thread within AI Mode. This has been a feature in the Gemini interface for over a year now, but it might now be coming to Google AI Mode.",
-      "category": "GEO",
-      "published": "2026-11-16T12:21:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "dbba9f07e2d8",
-      "title": "Bing Tests Web Mode Tab To Show Only Web Page Results",
-      "url": "https://www.seroundtable.com/bing-web-mode-42535.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft is testing a \"Web Mode\" tab in Bing Search to show only web pages in the search results. This seems to work like the Google Web filter that launched in May 2024 after the internet wanted out of the AI Overview results. Now, Bing is doing the same thing but instead of…",
-      "category": "GEO",
-      "published": "2026-11-16T12:11:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "f891bd93f3d2",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "source": "OpenAI",
-      "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-      "category": "GEO",
-      "published": "2026-11-16T12:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "630697436d11",
-      "title": "8 AI Rank Tracking Tools to Try in 2027 (Cost per Prompt, Key Features)",
-      "url": "https://ahrefs.com/blog/ai-rank-tracking/",
-      "source": "Ahrefs Blog",
-      "summary": "But not all tools track visibility the same way, and their pricing can be difficult to compare. In this guide, I’ll compare eight AI rank tracking tools by price and features. I’ll also share findings from my own research into … Read more ›",
-      "category": "SEO",
-      "published": "2026-11-16T11:49:51Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "300303e45274",
-      "title": "AI Search Meta Analysis - Q4 2026",
-      "url": "https://www.growth-memo.com/p/ai-search-meta-analysis-q4-2026",
-      "source": "Growth Memo",
-      "summary": "A dense review of progress in our understanding of AI Search.",
-      "category": "GEO",
-      "published": "2026-11-16T10:00:32Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "f054a54f8228",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "source": "OpenAI",
-      "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-      "category": "GEO",
-      "published": "2026-11-16T09:30:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "91e58e2ea930",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "source": "OpenAI",
-      "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-      "category": "GEO",
-      "published": "2026-11-16T09:00:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "ebd9eb949639",
-      "title": "Our first phase of embedded assessments",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "source": "OpenAI",
-      "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-      "category": "SEO",
-      "published": "2026-11-16T08:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "b0ded74e06b0",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "source": "OpenAI",
-      "summary": "",
-      "category": "SEO",
-      "published": "2026-11-16T06:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "cfcc7acb02e9",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "source": "OpenAI",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "category": "GEO",
-      "published": "2026-11-16T06:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "3ed5a9cadc6a",
-      "title": "New filtering and reporting capabilities in the Search Analytics API",
-      "url": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update",
-      "source": "Google Search Central",
-      "summary": "Over the past year, we introduced several updates to the Search Console Performance report to help you better slice and understand your traffic, including the branded queries filter, web multimodal search reporting, and multi-country and multi-device filtering.",
-      "category": "SEO",
-      "published": "2026-11-16T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
