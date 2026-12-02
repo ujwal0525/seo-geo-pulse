@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:30:48Z",
+  "updated": "2026-12-02T05:28:29Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -7,6 +7,7 @@
     "Dan Petrovic (DEJAN)",
     "Glenn Gabe (GSQi)",
     "Google (Search)",
+    "Google Search Central",
     "Growth Memo",
     "Marie Haynes",
     "Moz Blog",
@@ -23,6 +24,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-01",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
+      "url": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "679c7c773b4e"
+    },
     {
       "date": "2026-11-30",
       "family": "engine",
@@ -812,16 +823,6 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "5cb08505b967"
-    },
-    {
-      "date": "2026-10-05",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Building advertising for the way people use AI",
-      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "0f5edf8920b4"
     }
   ],
   "competitors": [
@@ -848,6 +849,78 @@
       "source": "Google News",
       "curated": false,
       "id": "6217ef49ea32"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Runway",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Ahead of the Curve: The 6 Most Important Fashion Buys of 2027",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43aDBWcGdnSzJCTmgwd0VLUkZKMGRjR2VONllySV9vR3hvZ0YxWHQ4cE5jaDJLMHJjS3NXT1dwODA5dWQ3UHd1UEZLWXhYSmxTb3ltYl9TdjZQSFotRWdqRHgxb3VGS0s3UlJkekJZNA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1ea8c41959f4"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Shutterstock",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$900m",
+      "title": "Israeli startups raised over $900m in November - Globes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWx6bjczMU1vdW9ZVFN4ZnZYSEt3c2p5OVRFTVprVXpSYXFEQUF0WEdSRldiVmhGQTd5RjF1dnFIMVZVX0Jyd29jQzRNaTVlM1JWRTE2Z3hqR1BKTHRsVUFzQ3RRS2RaS3QwVnBES256dXU2aG9BYm9vUXBXOVFBcnZBU0VEbkdQaWpRdmloMm5uNlBZWEE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "43e64afd1ed2"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Canva",
+      "front": "Creative",
+      "move": "Funding",
+      "detail": "$13.3M",
+      "title": "Ex-Canva trio raise $13.3M seed for AI pricing startup Wield",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2pza0Exc2R0NDdRM3pJQ1p0YmhMX1ZndHR6YTFpTFJFRFlJTllYZ1N6aHJENHlVOVVJRmpYRWktM2dJUElCVGw2WkpYMHZqbU9ZRTY4UHl6bm1lbWNEVmVHbG11T1A4MlowT202Z0F6QTdlNWI1c2QwdEhoUEx1U0U1cGNwR2QyMzZicnVGeU1XemIxTGVEaw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "4657f04396e0"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Candera Launches Figma Plugin to Streamline Embedded HMI Development",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV25jNFlEOUFlWGxmLWl4TTVSOVIwcDM3ejZPTkZ4dXM0aUNOMmhXLTU4TGFNLW81QlB3dTRLT0Q4eGI0UWIyNlA4a2hJa1J4U0UyVVlaTEF5R1R5X2t6d0txRHJWRVNLRzg5R2J1Vmd4OWIxdkdqeUZhNklTcDk2ZWlRdVF3dGFuTDhwOU9LSUxSSkI5S29aMFVjaVZPWEVtNTVXS0VBTUFwVnFwd2s1WUw0OHFrWUl3R09hWEVkNk0tbUZEbWZxdVpYdnFUUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b06b98d81fcd"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "CapCut launches ChatGPT plugin for AI-powered video editing",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUENXQ0hfbVZCR2UzdWNES1NFY3hzSXA5bEFGcWhhdjF2TXdvQnlqbUFUOF95al9Td1hMUkotdXZ3LUxnZkFhMEwxX0VHVVI2dFptSlZnS2pOTzZxbk0zU3A2aGN6a3docmZJSWxJSm95NF9sRVV1dThJUk5Pa1A0MS1Od3FJeEYxSGU1U1BPYnU5UQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "e3cfd67d9a83"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Nitro",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "AWS launches seventh generation Nitro card",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1g2SkFpUm5yOWhRc0ROSTR4T3dGYnpXMjcyMDc1OGxLNXBjRWtFMXF1ZkxqMlNZc1hKaFJmSDB1OXJzR056b0lfeEx4RjljZ2h4ckxDOW1JUE1BTnlWeGFJQnl6NC1ZQ2l6NkI4WkQ5SklYZ3h3TE03bTl2cG1hSzY3UlphUG5rcnIxWTBIaw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "23007c3ca322"
     },
     {
       "date": "2026-11-30",
@@ -911,15 +984,15 @@
     },
     {
       "date": "2026-11-30",
-      "company": "CapCut",
-      "front": "Creative",
-      "move": "Launch",
+      "company": "Runway",
+      "front": "GenAI Media",
+      "move": "M&A",
       "detail": "",
-      "title": "CapCut Launches ChatGPT Plugin for Conversational Video Editing",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iZFM3endJRFVwaDFYMUp1S2M4UGdWRmFBT3FFSFZQLXpIaGh0MXdMYlJLN0VwaVhpMFhTM2VYU01oM3R5M0haa2xGdzFsdkFHQjRyYy1pdlFZWGM?oc=5",
+      "title": "NANO Nuclear Energy (NNE): Cash Runway Buys Time for Reactor Milestones",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzQ3cm1fd3YzVFNaOV80SW11VnRQS1FOQWZyMGl6U2h1NTlmcTR4czM3Nl9hSGZXelNMamU5c0otRWxFaXVkMncxd0F1dXI3UGhyNVQtbURuQkxOTERzZGI2OVpQLUtIYlQtYWtRSHo5emFRT0hwTXA0aWxHdm9PQlRXN2FOVnJ4NXVWNnBPUGFMMjZvazVHWDlZdFF2YW_SAZ8BQVVfeXFMUE80N3JtX3d2M1RTWjlfNEltdVZ0UEtRTkFmcjBpelNodTU5ZnE0eHMzNzZfYUhmV3pTTGplOXNKLUVsRWl1ZDJ3MXdBdXVyN1BocjVULW1EbkJMTkxEc2RiNjlaUC1LSGJULWFrUUh6OXphUU9IcE1wNGlsR3ZvT0JUVzdhTlZyeDV1VjZwT1BhTDI2b2s1R1g5WXRRdmFv?oc=5",
       "source": "Google News",
       "curated": false,
-      "id": "b5f47286e6ef"
+      "id": "1862e38aced7"
     },
     {
       "date": "2026-11-29",
@@ -1354,6 +1427,18 @@
       "id": "e319208a535e"
     },
     {
+      "date": "2026-11-25",
+      "company": "Getty Images",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "DoD rolls out new system to improve classified information handling",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1laWjRzQ2ZUc0NpeXZvY2VmSU40ejhjc3pkSE1FV3RKanhmUmhyUnhXYWV2UlBZM29SX08tc201WHZ3R1N3N05LbWFEV2hnM3ppQWRZakI4ZkkxeFg4QjJ2WTFmQXRqTEEwOU9jM3dMYWk0alpjc2UzSjZZWE02XzdXd2tvUEJOcjBIajdKM0JvNmwzVE9SRUQyUWJFYy1MbE9MSzFDWmk4U296RUlGTXVvak9Xb2NUbHFxVWVZMk5iZw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "7ed1785b5ac5"
+    },
+    {
       "date": "2026-11-24",
       "company": "Shutterstock",
       "front": "GenAI Media",
@@ -1460,93 +1545,328 @@
       "source": "Google News",
       "curated": false,
       "id": "792e30282e72"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Foxit",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "Menxtt Technology NG Unveils Affordable ICT Solutions, Black Friday Deals in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV3lvZkxKa3JoMHpNUGtsT1dmd0xYMERpUGQyYW5YMXdPb3VKcThjTFI0RmNjZGtlN2xtVUJYVVVXakdaYU5BdGphcVFUTXA4aFRWV0JBRlVoRG9za2NBdFJPY1NHTUdJYVdsSFd6NXhJTmdTTXJXY2o2VDU2VHR1bVE3OHJHTUZvWm9BR2IxZkhFSmxhM0V2V1VXc1BELXd5aEl1ajhfLVkxLXFUT0RRT1pxdkZLLWthT09aRk45WTFkSVk0NnExSGtxUlRjMkR0blhtQUlR?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "4b000a28ed99"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Freepik",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "GSK India launches antibody-drug conjugate BLENREP for multiple myeloma",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUs1SURpN19pc3h5YkpxaGk3QjBRRGoyQmNHa2RLYzRhNElZMUFxZEF5aWdHcUZDMjYzcGFrV3NzZnJfTDZfVUhTQ3hqTXF3MnBUZ3VYN05OMkZHZWVybEF3ckFpWjNPbldobXh1Q2pYOE9HUV9WWFo0VkdKaUJvMzdfWEwxVmV3WGZ1c0xzM2psa0NBa3ZDRURuV0FNSERfT2loME9LSDVOOFJjTXJaM0plLWIyTXZWNmxmSUVpNFBlYVBXcXlJaGtzWdIBywFBVV95cUxQNUs1SURpN19pc3h5YkpxaGk3QjBRRGoyQmNHa2RLYzRhNElZMUFxZEF5aWdHcUZDMjYzcGFrV3NzZnJfTDZfVUhTQ3hqTXF3MnBUZ3VYN05OMkZHZWVybEF3ckFpWjNPbldobXh1Q2pYOE9HUV9WWFo0VkdKaUJvMzdfWEwxVmV3WGZ1c0xzM2psa0NBa3ZDRURuV0FNSERfT2loME9LSDVOOFJjTXJaM0plLWIyTXZWNmxmSUVpNFBlYVBXcXlJaGtzWQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "38bc5fac9f2a"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "Puma launches hi-vis Premier League winter ball",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJ2SHpoeklYRHNXVV9BSWN5UGpLbzlmQzAtY1d5Y3pudHVlR2FDZk9FZk93MTNoMUdNdUM3WG90MWVTc1gtT1FiY1c3a21xSE9vOHcxS3lfR1hfdVJKQUs3Wm41QU1iVy1GYWxMYl8tUm84eDBudVRlOUJxLXpIZTlIa1ozdnM1VlRUS3otWHdBRkVvd3phTWEzbw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "93f8dbcfc58e"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "PUMA's Ultimate HYROX Shoe Launches This Holiday Season",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUVVQVF6UjAwQ0lUdnFXdy1XZmZ4NWxwUWk1bU5KWFJ4eTBqazUxbk9YTlZmYUVpOEZza0lXMnZpcHhzLUpmSGVLTkQxRHp4LVpJZ0Z5dF9QdzZfazNSZmNlM1Y0cTJ3T0NqM0RVSGtYRUNIVGZFUndWVUJyWWZPNC1tTmxjeHE2NVBZ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b1452f0b7242"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "PUMA Hybrid RCN HYROX Nitro Elite “Camo” Releases December 5",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFJBRjlaeEVlUTdMRFdqT0ZTMl9idXVOeUJjcmVwVkhlYmpXR3VLQjh3QVVVUXl5SW9zZ2dDNzlEVVV3NUxleWRzU3ltOW9rZ1ZtcWhSNmRmVERsMmlfWHh6VkFNaDIyZm1KTjk3cEwwVjNJemhmOVY3bkwyN1MzRlF3?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "812dc6817ada"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "UPDF",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "OWC Deputy Coordinator Launches Nationwide Tour To Assess Government Wealth Creation Programmes",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTDFmWGdrcjgyZGt5QnEyZ2p0UDIycHp4UDFmUjZTak9WcjFVVmoxbjg2Q2hhUzZFUzU5ejZVMTF1ZGtBTk9SMnNFVDRZN0V6c21RZEJUb2hUaXZDelVXQWttcjFxby1IWklPQkpIbXA5bGdOR0xFdTAtTWxqYW1KaENuOW1GUi0wcnl3N1BZa1dMVGZnMWREOE9DWmszVWxuRlpHdHhxVUxFSFl2UzIzWHIzaWF2bnA2RGRoTzlFN0hrT3dNem05ckhMSHZyM2lzWGNUdEYyZXVjbmM2WGfSAeMBQVVfeXFMT3M1bDNEWUVrWmhnUjdQMlVUd2RfdVVKei1HNl8weU9TcmJlOGtGenFUZ1ppOFJLUm5GRmsyWlBsSjVEc0g5WkNJcmN2ZVpwTVNIOFlMZXdtbkZiQkE0V3B0QVZPWEdTUmFSZGR6X2lrNmFMQ3BLYmhDZFBlb1NUeXM5NG00U1l2LWZMSjB0dkJqZHZXc19RM1ctQ0RXenVDY3gxdE1ybDhCMGRrTjMyMk1VdlpLUlExWVk5WjRTMVNjTmZhV0JkcjM1LV9NQlNvYkJURHVNYnBzN3BZUVJyLWdISU0?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "9e9b4114906d"
-    },
-    {
-      "date": "2026-11-24",
-      "company": "Shutterstock",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Should CrowdStrike-Zscaler merger alarm Israel’s cyber firms? - Globes",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR205NTNkTWhueDF4eU1LRl9wNTZRb2tYNldUUkZKYUlFMHNWeWF5Vk16YV8wRDJuajZOZGZaMGhDNUV1Ukx5S0pyQmktT08yay1DNzVjeDhFd0hHWXZ2eUZqNnh4ekpiZWZPS2ZsZG5HOUhwTXg4MlNmam9IVEl2VWVPZV9qUDUwbmdUS2k1TnZtMVZrUWhLWm5GVWRGVjdHWjZKT192VHRGLWVucTJkRktLN1ktTG91al80?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1f239dde17cf"
     }
   ],
   "items": [
+    {
+      "id": "79585eff7abe",
+      "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
+      "source": "Search Engine Journal",
+      "summary": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-01T21:12:15Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "ca95132422b0",
+      "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev",
+      "url": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
+      "source": "Search Engine Journal",
+      "summary": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices. The post Complete Crawler List For AI User-Agents (Nov 2026) appeared first on Search Engine Journal…",
+      "category": "SEO",
+      "published": "2026-12-01T20:00:22Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "197e27e82129",
+      "title": "Digital PR Is Not Link Building – 6 Habits To Drop",
+      "url": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
+      "source": "Search Engine Journal",
+      "summary": "Earn stronger digital PR coverage by replacing link-building habits with relevant pitches, timely stories, and goals that go beyond backlink counts. The post Digital PR Is Not Link Building – 6 Habits To Drop appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-01T18:00:32Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "81443eefbf65",
+      "title": "Investigating Odd Ranking Position Drops in GSC (Nov 28, 2026)",
+      "url": "https://www.mariehaynes.com/google-search-console-average-position-drops-november-2026/",
+      "source": "Marie Haynes",
+      "summary": "Noticed a sudden drop in Google Search Console average ranking position starting Nov 28 with no drop in clicks? Here is what I found when I filtered by country and device. The post Investigating Odd Ranking Position Drops in GSC (Nov 28, 2026) appeared first on Marie Haynes .",
+      "category": "SEO",
+      "published": "2026-12-01T17:19:18Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "721fa6a0d32f",
+      "title": "Four edit types won 31 of 32 rounds across 441 blind-ranked page edits",
+      "url": "https://dejan.ai/blog/what-gemini-rewards-and-rejects-in-441-blind-ranked-page-edits/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Across 11 grounded Solo optimization tournaments (32 rounds, 441 candidate edits, 160 blind ranking passes by gemini-4-hydrogen), four buying-guide edit types won 31 of 32 rounds while FAQ sections, schema, promo framing, and H1 reframes won zero.",
+      "category": "SEO",
+      "published": "2026-12-01T16:37:26Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "574d73863e27",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "category": "SEO",
+      "published": "2026-12-01T16:30:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "9472a7685762",
+      "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
+      "url": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
+      "source": "Search Engine Journal",
+      "summary": "AI agents can optimize your website, but without clear business objectives, they may perfectly \"optimize\" while delivering results that do nothing for your business. The post Be Careful What You Prompt For: The Risks Of AI-Driven SEO appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-01T15:00:58Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "a59a90b16682",
+      "title": "Daily Search Forum Recap: December 1, 2026",
+      "url": "https://www.seroundtable.com/recap-12-01-2026-42653.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. It's here, we got the Google AI Mode, AI Overview click data in Google Search Console, with query groups...",
+      "category": "GEO",
+      "published": "2026-12-01T15:00:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "1d8a8812c075",
+      "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
+      "source": "Search Engine Journal",
+      "summary": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand. The post Google Merges Preferred Sources & Discover Follows Into Favorites appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-01T13:45:25Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "97f4f86b0460",
+      "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+      "source": "Search Engine Journal",
+      "summary": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Breaks Out AI Overview & AI Mode Clicks In Search Console appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-01T13:30:18Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "8999ce0f78b7",
+      "title": "Build your audience and measure performance with new Search updates",
+      "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "source": "Google (Search)",
+      "summary": "Illustrations of the insights button in the UI",
+      "category": "SEO",
+      "published": "2026-12-01T13:30:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "8ff6f31c7870",
+      "title": "Google Search Console Generative Al Click, Query & Impression Share Data",
+      "url": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
+      "source": "Search Engine Roundtable",
+      "summary": "I told you it was coming and it is now here, Google Search Console has not only just given us click data for the Search Console Generative AI features report, we are also getting query groups, and AI impression share data. And yes, this is also for the cross-property dashboard…",
+      "category": "SEO",
+      "published": "2026-12-01T13:30:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "29f8ee95b5c7",
+      "title": "Google Search Console Cross Property Dashboard For Web, Social & Video",
+      "url": "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is rolling out a new cross property dashboard that combines your web properties with your social and video content properties into one. This will let you \"measure AI Search performance across web, social, and video platforms\" in one place, Google wrote.",
+      "category": "SEO",
+      "published": "2026-12-01T13:30:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "fc838fe0846f",
+      "title": "Google Search Profiles Goes Global With Insights",
+      "url": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
+      "source": "Search Engine Roundtable",
+      "summary": "We know Google rolled out Google Search Profiles globally over a week ago, but it has now officially announced it. Along with that, Google also released Search Profiles insights and analytics data to all users.",
+      "category": "SEO",
+      "published": "2026-12-01T13:30:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "75c76729b8df",
+      "title": "Google Favorites Combines Preferred Sources & Follow Features",
+      "url": "https://www.seroundtable.com/google-favorites-combines-preferred-sources-and-follow-42647.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has now replaced the preferred sources feature within Google Search and the follow feature within Google Discover with a single feature named Favorites. Favorites is now how you follow a publisher or creator across Google Search, Top Stories, AI Mode, Google Discover, etc.",
+      "category": "GEO",
+      "published": "2026-12-01T13:30:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "7d6f3be50651",
+      "title": "Introducing the SaaS Citation Index: 5,000 buying prompts, tracked weekly",
+      "url": "https://foundationinc.co/lab/vol-320/",
+      "source": "Ross Simmonds (Foundation)",
+      "summary": "Welcome back to What Matters This Week. In this edition, we’re sharing the first findings from the SaaS Citation Index! It’s our new quarterly study of what AI cites when B2B buyers shop for software. Writesonic ran the prompts and our team did the analysis. The SaaS Citation…",
+      "category": "GEO",
+      "published": "2026-12-01T13:21:41Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "2267482111b9",
+      "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
+      "url": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
+      "source": "Search Engine Journal",
+      "summary": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying. The post Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-01T13:00:23Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "92655108e83b",
+      "title": "Google Search Console Sends Out Google Publisher Pulse Survey",
+      "url": "https://www.seroundtable.com/google-publisher-pulse-survey-42646.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has sent out a \"Google Publisher Pulse Survey\" through Google Search Console that asks all sorts of questions, including AI-focused questions and AI agentic questions.",
+      "category": "SEO",
+      "published": "2026-12-01T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "67ab7f5cd5a8",
+      "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
+      "url": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google AI Mode now lets searchers checkout and buy products within Search for users not just in the United States but also in Australia and India. Google launched UCP, Universal Commerce Protocol, powered checkout in AI Mode earlier this year and now it is available to more…",
+      "category": "GEO",
+      "published": "2026-12-01T12:41:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "d2d04cf43b8a",
+      "title": "Google Search History Setting Lets You Opt Out Of AI Training",
+      "url": "https://www.seroundtable.com/ai-training-google-search-history-42645.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google added a new search setting to let you opt out of AI training for Google Search History. The setting I believe is named \"Allow review of saved media to help improve Google Al.\" It says, \"Allow review of your media to train Google's generative Al models so they work even…",
+      "category": "SEO",
+      "published": "2026-12-01T12:31:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "17b7c77d7b72",
+      "title": "New Google Ads Featured Actions",
+      "url": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads published a new help document on something they call \"featured actions.\" It says, \"Featured actions show a communication bar on your website when visitors arrive from your search ad.\"",
+      "category": "SEO",
+      "published": "2026-12-01T12:27:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f9c66cec7173",
+      "title": "Google Ads Documents Agency & Third-Party Partner Verification Requirement",
+      "url": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads posted a new document named Agency and Third-party partner verification requirement. This document explains how and why Google reviews and verifies that participating partners are agencies or third-party partners that manage Google Ads accounts for their customers.",
+      "category": "SEO",
+      "published": "2026-12-01T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "4f649c1b01c6",
+      "title": "Google Discover With Older Content Again",
+      "url": "https://www.seroundtable.com/google-discover-older-content-42643.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Discover historically has shown older content in the feed, but according to Google Discover expert Damien Andell Google hasn't shown weeks old content in the feed \"for a while\" but that has recently changed. He wrote on X, \"It's been a while, but for the past few days the…",
+      "category": "SEO",
+      "published": "2026-12-01T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "b2146be00ded",
+      "title": "AI Search Needs a Total Addressable Market, So I Built One Using Prompt and Search Volumes",
+      "url": "https://ipullrank.com/ai-search-addressable-market",
+      "source": "iPullRank (Rank Report)",
+      "summary": "ChatGPT has about 1.2 billion weekly users. Google’s AI Mode has passed a billion monthly users, and AI Overviews reach around 2.5 billion. Graphite’s State of Gen AI, published recently, puts the top six assistants at 76 billion sessions a month worldwide, up 37 percent year…",
+      "category": "GEO",
+      "published": "2026-12-01T12:00:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "ff8d997e35ec",
+      "title": "Can search engines detect AI content? (And do they care?)",
+      "url": "https://www.semrush.com/blog/can-search-engines-detect-ai-content/",
+      "source": "Semrush Blog",
+      "summary": "Can search engines detect AI content? Pages that read as AI-written held just 10% of No. 1 spots in our study.",
+      "category": "SEO",
+      "published": "2026-12-01T11:20:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "3195022967a1",
+      "title": "ChatGPT ads: How to run them and control your costs",
+      "url": "https://www.semrush.com/blog/run-ads-on-chatgpt/",
+      "source": "Semrush Blog",
+      "summary": "Learn how to run ChatGPT ads. Set up Ads Manager, launch your first campaign, control costs, and measure results against paid search.",
+      "category": "GEO",
+      "published": "2026-12-01T11:07:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "496d7c996a65",
+      "title": "Google Seasonal Holidays 2026 Doodle",
+      "url": "https://www.seroundtable.com/google-seasonal-holidays-2026-doodle-42651.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has posted its \"Seasonal Holidays\" Doodle or logo for the 2026 year. Google does this every year and currently, for day one at least, the Doodle does not link anywhere. Google wrote, \"This annual Doodle celebrates the Seasonal Holidays!\"",
+      "category": "SEO",
+      "published": "2026-12-01T11:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "c0fb1bdd1a7c",
+      "title": "What is content engineering? A step-by-step guide",
+      "url": "https://www.semrush.com/blog/content-engineering/",
+      "source": "Semrush Blog",
+      "summary": "Content engineering is building repeatable systems for content production. Build yours with Claude Code.",
+      "category": "SEO",
+      "published": "2026-12-01T10:51:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "7c9b7ee12ee0",
+      "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
+      "url": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
+      "source": "Search Engine Journal",
+      "summary": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET. The post Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-01T08:45:01Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
     {
       "id": "676eef4d0c15",
       "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
@@ -1557,6 +1877,28 @@
       "published": "2026-12-01T06:00:14Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "7ef9041b56ff",
+      "title": "How to be heard within the AI search conversation",
+      "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+      "source": "Google Search Central",
+      "summary": "As the way people are searching changes, we know website owners, businesses, creators and others are wondering what new things they should be doing to succeed in Google Search and its AI features. Our generative AI search features (such as AI Overviews and AI Mode) are built on…",
+      "category": "GEO",
+      "published": "2026-12-01T00:00:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "65132cbee14b",
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "source": "Google Search Central",
+      "summary": "With AI in Search, people are bringing more nuanced and specific questions to Google, while increasingly seeking out content across a range of media formats and from sources they trust. To help publishers, brands, and creators get discovered, we have been building new reporting…",
+      "category": "SEO",
+      "published": "2026-12-01T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
     },
     {
       "id": "3344bf4244c1",
@@ -1667,17 +2009,6 @@
       "published": "2026-11-30T15:00:00Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "d121f33b0a71",
-      "title": "Daily Search Forum Recap: November 30, 2026",
-      "url": "https://www.seroundtable.com/recap-11-30-2026-42642.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-11-30T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "180e75e69e7b",
@@ -1876,17 +2207,6 @@
       "published": "2026-11-30T00:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "d236c89afdf9",
-      "title": "Click Data Coming To Google Search Console Generative Al Report",
-      "url": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
-      "source": "Search Engine Roundtable",
-      "summary": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source. Google will likely roll this out slowly, I'd guess via NDA, to a number of Search Console users and then expand access to this data…",
-      "category": "SEO",
-      "published": "2026-11-29T19:10:00Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "0be78085b2d9",
@@ -3977,325 +4297,6 @@
       "published": "2026-11-17T12:51:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "f6b0c387d8ca",
-      "title": "Google November 2026 core update: What marketers should know",
-      "url": "https://www.semrush.com/blog/google-core-update-november-2026/",
-      "source": "Semrush Blog",
-      "summary": "Google‘s November 2026 core update could run into Black Friday week, so track your rankings now and hold off on big site changes.",
-      "category": "Algorithms",
-      "published": "2026-11-17T12:48:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "2cb26da7f302",
-      "title": "Google: A Site Move Doesn't Improve A Site's Overall Quality",
-      "url": "https://www.seroundtable.com/google-site-move-quality-42545.html",
-      "source": "Search Engine Roundtable",
-      "summary": "John Mueller from Google said that simply moving a site to a new domain does not improve a site's overall quality. He wrote this on Bluesky, \"A site move doesn't improve the site's overall quality.\" I mean, this is pretty obvious, but sometimes I like to cover the obvious.",
-      "category": "SEO",
-      "published": "2026-11-17T12:41:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "27f97dfd5e78",
-      "title": "How to use AI for content creation (step-by-step workflow)",
-      "url": "https://www.semrush.com/blog/how-to-use-ai-for-content-creation/",
-      "source": "Semrush Blog",
-      "summary": "How to use AI for content creation, based on the Semrush blog team‘s own process. Includes the research skill we use, ready to copy into Claude.",
-      "category": "SEO",
-      "published": "2026-11-17T12:38:00Z",
-      "coverage": 1,
-      "impact": 1.0
-    },
-    {
-      "id": "792a179db8a1",
-      "title": "Google On Why Serving A 200 Status Code When Your Site Is Down Is Bad",
-      "url": "https://www.seroundtable.com/google-200-status-code-site-down-42542.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google's John Mueller posted two reasons why it would be bad to serve a 200 status code to Googlebot when your site or web pages are down. He said that if your site is down and the page says an error message, that message will be shown in the Google Search results and also, if…",
-      "category": "SEO",
-      "published": "2026-11-17T12:31:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "4a5ad28dbc54",
-      "title": "Google Local Services Ads Historical Reports Can Now Be Downloaded",
-      "url": "https://www.seroundtable.com/google-local-services-ads-historical-reports-available-for-download-42560.html",
-      "source": "Search Engine Roundtable",
-      "summary": "You can now download your historical Google Local Services Ads reports on the redirection page of Google Local Services Ads. Previously, Google said the download feature was coming and now Google said it is finally here.",
-      "category": "SEO",
-      "published": "2026-11-17T12:21:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "82cc08552b46",
-      "title": "New Google Ads Search Journey Awareness Help Document",
-      "url": "https://www.seroundtable.com/google-ads-search-journey-awareness-doc-42551.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Ads posted a new help document named About Search Journey Awareness. Journey-Aware Bidding is not new, but I believe this help document is new. Google explained, \"Search Journey Awareness is an improvement to Google Ads Smart Bidding.\"",
-      "category": "SEO",
-      "published": "2026-11-17T12:15:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3396af12863f",
-      "title": "Google Ads Brand Guidelines New Add Visual Guidelines",
-      "url": "https://www.seroundtable.com/google-ads-brand-guidelines-add-visual-guidelines-42538.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Ads added a new option under the brand guidelines for Performance Max campaigns to add visual guidelines. This says, \"Now you can add style references and preferences to help steer how images are created and enhanced for your ads.\"",
-      "category": "SEO",
-      "published": "2026-11-17T12:11:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "6ea20cd48cbf",
-      "title": "New Google Search Help Document On How To Allow Google-Agent Traffic",
-      "url": "https://www.seroundtable.com/google-agent-bot-42559.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google released a new help document on how to allow Google-Agent to have access to your website. \"Google-Agent is the name used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request,\" the document says.",
-      "category": "SEO",
-      "published": "2026-11-17T12:05:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "947f65b85906",
-      "title": "Google Tests Sign In Protections After First Search To Block Scrapers",
-      "url": "https://www.seroundtable.com/google-sign-in-protections-after-first-search-42557.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has been testing numerous ways to block scrapers and third-party tools from crawling its search results page. The latest effort seems to require a user to sign in immediately after the first search. But Rajan Patel from Google said on X that he will look into this but \"I…",
-      "category": "SEO",
-      "published": "2026-11-17T11:00:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "d5a00b328719",
-      "title": "Google Adds Branded & Multimodal Data To Search Console API via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-branded-multimodal-search-console-api/597693/",
-      "source": "Search Engine Journal",
-      "summary": "The Search Analytics API now supports branded query classification, multimodal search data, and filters for several countries or devices in one request. The post Google Adds Branded & Multimodal Data To Search Console API appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-17T08:00:55Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c6c361c53bc4",
-      "title": "Introducing ChatGPT for Sales",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "source": "OpenAI",
-      "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-      "category": "GEO",
-      "published": "2026-11-17T08:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "e876bab141da",
-      "title": "22 Black Friday Marketing Strategies to Maximize Your Profits",
-      "url": "https://moz.com/blog/black-friday-marketing-strategies",
-      "source": "Moz Blog",
-      "summary": "Discover effective Black Friday marketing strategies to boost your profits. Learn actionable tips to stand out and succeed this shopping season.",
-      "category": "SEO",
-      "published": "2026-11-17T08:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "78943ccb2392",
-      "title": "We Analyzed 118,00 ChatGPT Prompts from 12,000+ Users to Answer: How Do Americans Use AI Tools in 2026?",
-      "url": "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/",
-      "source": "SparkToro",
-      "summary": "For the last 4 years, the practice of AI visibility optimization has been in the dark about how many AI assistant conversations are relevant to digital marketers. Today, thanks to the panel of data provided by Verso, who makes opt-in, anonymized connections to OpenAI, we’re…",
-      "category": "GEO",
-      "published": "2026-11-17T07:21:09Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "0adad73091be",
-      "title": "Google’s Ask Maps Starts Finding Appointments & Calling Businesses via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-ask-maps-appointments-business-calls/597678/",
-      "source": "Search Engine Journal",
-      "summary": "Ask Maps is starting to find appointments online and call local businesses for customers. Here's what Business Profile says about Google's automated calls. The post Google’s Ask Maps Starts Finding Appointments & Calling Businesses appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-17T01:13:51Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "590cb0b9c5dd",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "source": "OpenAI",
-      "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-      "category": "SEO",
-      "published": "2026-11-17T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "0604bc2b50fc",
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "source": "OpenAI",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "category": "GEO",
-      "published": "2026-11-17T00:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "58da9c66b145",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "source": "OpenAI",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "category": "SEO",
-      "published": "2026-11-17T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "84a0e87c59a9",
-      "title": "Google Business Profiles Now Lets You Add Facebook Messenger Number",
-      "url": "https://www.seroundtable.com/google-business-profiles-facebook-messenger-42549.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Business Profiles added an option to add your Facebook Messenger account to your Google listing. Google recently sent out emails about this, where they added it automatically for you, but now it lets you manually add it when you edit your profile.",
-      "category": "SEO",
-      "published": "2026-11-16T21:12:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3417376d4348",
-      "title": "OpenAI Launches a New ChatGPT Dashboard. Here’s What It Doesn’t Tell You",
-      "url": "https://foundationinc.co/lab/vol-318",
-      "source": "Ross Simmonds (Foundation)",
-      "summary": "Welcome back to What Matters This Week. In this edition, OpenAI finally handed brands a mirror. But it’s a small one, and it only shows what points back to your own site. Reddit shipped something big the same day, so stick around after the main story. OpenAI Launches a New…",
-      "category": "GEO",
-      "published": "2026-11-16T21:03:10Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "bce9d1120d87",
-      "title": "CMS Market Share Trends: Top Content Management Systems (Nov 2026) via @sejournal, @theshelleywalsh",
-      "url": "https://www.searchenginejournal.com/cms-market-share-trends-top-content-management-systems-nov-2026/596729/",
-      "source": "Search Engine Journal",
-      "summary": "The CMS market is fragmenting, and platform choice now carries direct implications for scalability, SEO, and revenue growth. The post CMS Market Share Trends: Top Content Management Systems (Nov 2026) appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-16T20:00:27Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "0a598da8dd31",
-      "title": "GEO vs SEO vs AEO vs LLMO: What’s The Difference?",
-      "url": "https://neilpatel.com/blog/geo-vs-aeo/",
-      "source": "Neil Patel",
-      "summary": "Key Takeaways If you’ve been doing SEO for a while, you’ve probably noticed a shift. SEO is no longer the only factor to consider in search visibility. According to Ahrefs research, Google’s AI Overviews are associated with a 58 percent lower click-through rate for top-ranking…",
-      "category": "GEO",
-      "published": "2026-11-16T20:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "f26f2a4dfd6b",
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "source": "OpenAI",
-      "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "category": "GEO",
-      "published": "2026-11-16T17:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "b1c71d07875a",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "source": "OpenAI",
-      "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-      "category": "SEO",
-      "published": "2026-11-16T17:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "84e7f9a5f059",
-      "title": "When The WordPress Plugin Update Is The Security Risk: Why SEOs Should Pay Attention via @sejournal, @cshel",
-      "url": "https://www.searchenginejournal.com/when-the-wordpress-plugin-update-is-the-security-risk-why-seos-should-pay-attention/595622/",
-      "source": "Search Engine Journal",
-      "summary": "Compromised WordPress plugins can introduce security threats and SEO problems. Recent supply-chain attacks reveal why software updates, vendor trust, and verification deserve closer scrutiny. The post When The WordPress Plugin Update Is The Security Risk: Why SEOs Should Pay…",
-      "category": "SEO",
-      "published": "2026-11-16T15:00:34Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "50dc8a6cffc4",
-      "title": "Google Search Analytics API Adds Branded Queries, Multimodal & Country/Devices Filters",
-      "url": "https://www.seroundtable.com/google-search-analytics-api-addition-42544.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has released new filters and reporting features to the Search Analytics API including filter by branded queries, web multimodal and multi-country and multi-device filters. All these options have been in the Google Search Console web user interface for a while and are now…",
-      "category": "SEO",
-      "published": "2026-11-16T14:40:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "2a5a8080043f",
-      "title": "4 ways Search can help with your holiday plans",
-      "url": "https://blog.google/products-and-platforms/products/search/holiday-prep-search-2026/",
-      "source": "Google (Search)",
-      "summary": "Illustration showing holiday items like presents and candy canes, with search for how to build a gingerbread house",
-      "category": "SEO",
-      "published": "2026-11-16T14:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "4f9c2b95bebc",
-      "title": "ChatGPT Ads Vs. Google Search Ads: What Early Data Shows via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/chatgpt-ads-vs-google-search-ads-early-data/597125/",
-      "source": "Search Engine Journal",
-      "summary": "Early ChatGPT Ads data shows competition for ad budgets, while performance comparisons depend on click prices, attribution and outcomes. The post ChatGPT Ads Vs. Google Search Ads: What Early Data Shows appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-16T13:00:58Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "0b7d6e00a2da",
-      "title": "Google November 2026 Core Update Ranking Flux - What We're Seeing",
-      "url": "https://www.seroundtable.com/google-november-2026-core-update-ranking-volatility-42543.html",
-      "source": "Search Engine Roundtable",
-      "summary": "The Google November 2026 Core Update started to roll out last Tuesday, November 10th, at around 1 pm ET, and honestly, the chatter around this update has been more muted than most. I suspect that has to do with the third-party Google tracking tools that are struggling to monitor…",
-      "category": "Algorithms",
-      "published": "2026-11-16T12:55:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "05bcd0b550b7",
-      "title": "Google AI Mode Drops Gemini Label & Rolls Out Gemini 4 Carbon To Pro Subs",
-      "url": "https://www.seroundtable.com/google-ai-mode-drops-gemini-label-42540.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google no longer shows the Gemini model used in AI Mode in the AI Mode interface header. Plus, Google has rolled out Gemini 4 Carbon to Pro subscribers in AI Mode; it was previously only available to Ultra subscribers. These were confirmed by Rajan Patel of Google after being…",
-      "category": "GEO",
-      "published": "2026-11-16T12:51:00Z",
-      "coverage": 1,
-      "impact": 7.0
     }
   ]
 }
