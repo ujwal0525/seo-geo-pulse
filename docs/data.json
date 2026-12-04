@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:35:07Z",
+  "updated": "2026-12-04T16:41:52Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -873,6 +873,30 @@
       "id": "be0baa961afc"
     },
     {
+      "date": "2026-12-04",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "FLUX 3.1 Image, an AI-powered image generation tool, has been released, offering low cost, high speed, and performance exceeding Google's Nano Banana 2.1.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jaUFZQVRoZXJ6UU9zT2pYU0c3N1NmZWJNSmdPSnRiTjVZV1RTLXcxd1VscFB5ZVdPVU5WZ1lsNEdvczR1RGJGTFBvNjU1TDJCWG44UTFZcy1nQkdUdGZwVlpjM3RDcF85?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "c0cbf989e252"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "DocuSign",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "DocuSign Releases Q3 2027 Financial Results",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEpZdWRYZ2llbUM3M083eWkyOF9WV0tuTFdrbWpZVFFKVjNFZTc0aTRFbDJ4VTVHSmVfSXBzdHRVT3pLVUxzY3Jsa2tlZWF5NmotcE83LWF5aTYwV3AyWExoaHNGQkVMc1lpNDRkWkpnYWg2V1hyNG1haUlxWnM1enF5b9IBgwFBVV95cUxOTEpZdWRYZ2llbUM3M083eWkyOF9WV0tuTFdrbWpZVFFKVjNFZTc0aTRFbDJ4VTVHSmVfSXBzdHRVT3pLVUxzY3Jsa2tlZWF5NmotcE83LWF5aTYwV3AyWExoaHNGQkVMc1lpNDRkWkpnYWg2V1hyNG1haUlxWnM1enF5bw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1ac4621d662d"
+    },
+    {
       "date": "2026-12-03",
       "company": "Midjourney",
       "front": "GenAI Media",
@@ -991,6 +1015,18 @@
       "source": "Google News",
       "curated": false,
       "id": "26ed6771e971"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Reallusion releases iClone 8.77 with Voice Performer",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3dBVU9jR05PaHJHWEFpeWNnR1ZhY2hUbjUtUklZNUFfQ1R5RnAtUzVnakNFbUFTb18xMWtzaVZuUEppRFZWUXFCQnZmcDliQ1BlWGRVQmh5UFU1ZGhsWmpvQlhIaXdaM0xDZTBYX21KZ1RwMi1feEZBMjY5VWhRWjEzT2NaVXJZMld0Z0RXOW9pVDEwNUFsV2RlZ3BGSGRTQk9QeU1qNA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "70d62c990b16"
     },
     {
       "date": "2026-12-02",
@@ -1123,6 +1159,18 @@
       "source": "Google News",
       "curated": false,
       "id": "b1f8b2dd20ce"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "Nitro",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "AMD Zen 6 leak unveils new overclocking features – PBO Nitro and more",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU9iVDBvVEs0Q0hSaXZWbXh3NDB0QVZXTGZVRktSMU9SbzZ0aV9VUEc5Ykg4Y2JnZy0tTzV6YnVUMVF1dkdZeG5pZkoyNlVaM3Z3QU5EbzRjUWplZHdsUzB2dF9DSGdTeVJzd3FfSHhmYUNUdHdIS0N2emFuN2VFWU1HWERWX1JzdjhoVkw0NE5zSk9IbHFPTTI0a2ZGMkFnYzdNMXd2X0p0MnlIVGFHZw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "387825871b91"
     },
     {
       "date": "2026-12-01",
@@ -1495,57 +1543,185 @@
       "source": "Google News",
       "curated": false,
       "id": "74069f267ca0"
-    },
-    {
-      "date": "2026-11-27",
-      "company": "Runway",
-      "front": "GenAI Media",
-      "move": "Partnership",
-      "detail": "",
-      "title": "City of Richardson Renews Startup Runway Partnership at The IQ®HQ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV00ta2Y4VGZIVkl1N1ZaenF5Q1pjeFRuR2tnZHdJcTVRcGRfZWhuT1VHMGFfWDJGX3RGbGhTOUVYeEUyV0F2RHNzOERmZ0c1ZGVfaGVrem01dGE2ZEJfdzMwVndSbDJObHR2ckZCbUFjVkZiNnRqenctZi1ZQUxzd2pVMGh4MzBRWmlMa3RzbG52X2RxS1NGcQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "c0f36e93e845"
-    },
-    {
-      "date": "2026-11-26",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$33B",
-      "title": "Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYkhhVHR1a1Jha0dHX2dwbm9CWjBwc3pmWjc1U1Raa2pIU3lxWW8xMW1oQjB1a0NTTkN3WmtUb3F2UHRNaXYyNTdlaTBYcHplaUVvendoMGZsUUZFSW1wUkxpekdOR21GcmZncVdZWVpOc3NlUlkxZFVfQ1hRaFFlYnV4aDhsZ2UtZEVRSnlRbFhrQzNqMnV0Y254eVN2QmdZcTc0b3lmcjBydnA0SGJCemRR?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "5eece0bb094d"
-    },
-    {
-      "date": "2026-11-26",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$33 Billion",
-      "title": "ElevenLabs Weighs $33 Billion Valuation: 47 Times Reported Revenue Versus 37 in September",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSC0yak9Ha3NhM2RCVG5jUkVsWVVBTWFnN2RkQWZQQWo3bzFwVDc4SzZiTUlvX3ZRR2xXSDRVM2JWcllvQzhkS05YUmMwYWFzWnhxek5LM2hJYnppcVprNVhKYndhVDY1TjlVOTFoNWo4ZEVaVGxzOXNYNkpxd1lzREdhYzZhLUdNYll0Z0ZMOWRJRnFCSlNOUmtQZzQ3Y2JnaUZaZWttc3dpMW5nSFUtYTBJLXdkWGo3Q3ZBYzI4SFZDcmRRS1NjZ01WSzZVVzBUY0RKbGJR?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1738fbad8e2d"
-    },
-    {
-      "date": "2026-11-26",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$33b",
-      "title": "ElevenLabs eyes $33b valuation in early funding talks: sources",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejRLaUw0QzBKajQ1bDEzZTl3MXJRdnI0U2RfQm5kanRZRTFKcHJmS1ZWdmxkRUllYnpjNVUwaHhmSEZSUmdjbkRPMEk5TmtCUEVHdC0tYVBZWnlqTGoyOWVPbkhwMkxjZk5LcDBNc0dMdGJ4REtsc2RMWUN0bExvR3lpSTFTY2VVbXRhRG1FbDVhdFk?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "f0e7a662977c"
     }
   ],
   "items": [
+    {
+      "id": "9d2088865661",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "category": "GEO",
+      "published": "2026-12-04T16:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "ad0f4dd205f9",
+      "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+      "source": "Search Engine Journal",
+      "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post Google Brings Search’s AI Slop Signals To Discover appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-04T15:20:38Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "eb75bc72c5f9",
+      "title": "New Google AI Mode Navigational Site Feature",
+      "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI…",
+      "category": "GEO",
+      "published": "2026-12-04T15:15:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "5e66ceed35a5",
+      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+      "source": "Search Engine Journal",
+      "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-04T15:00:45Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "c8d1fd07cd7b",
+      "title": "Daily Search Forum Recap: December 4, 2026",
+      "url": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Search Central Live was today in Zurich...",
+      "category": "SEO",
+      "published": "2026-12-04T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "4726d2c95e4e",
+      "title": "Google Updates Favorites Button Docs With More Customizations & Info",
+      "url": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google just posted an update to the new Favorites documentation, offering more customization and updated JavaScript code (though you can still use the old code if you want). A reminder: Google combined Preferred Sources and the Follow feature into a single Google Favorites…",
+      "category": "SEO",
+      "published": "2026-12-04T13:17:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "26dcc6009ce7",
+      "title": "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
+      "url": "https://www.seroundtable.com/video-12-04-2026-42677.html",
+      "source": "Search Engine Roundtable",
+      "summary": "This week we covered how we actually got AI Search click data from Google Search Console, including query grouping and impression share, and the click-through rate isn't necessarily bad. Google Search Console also added cross-property dashboards...",
+      "category": "GEO",
+      "published": "2026-12-04T13:01:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "4e8e24f5ebf3",
+      "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
+      "source": "Search Engine Journal",
+      "summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. The post Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-04T13:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "b871682759ad",
+      "title": "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
+      "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+      "source": "Search Engine Roundtable",
+      "summary": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial…",
+      "category": "GEO",
+      "published": "2026-12-04T12:51:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "812b8125b94e",
+      "title": "Google Merchant Center Can Generate Your Shipping Policy Using AI",
+      "url": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping policy by asking you a few questions, and it already understands your website and your products.",
+      "category": "SEO",
+      "published": "2026-12-04T12:41:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "6942e6350434",
+      "title": "Microsoft To Fix Bing AI Mode Ad Targeting Issues",
+      "url": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Aishwarya Nagarajan Hayenga, the PM Director at Microsoft AI, confirmed Microsoft Advertising is working to improve the ad targeting it shows in Bing AI Mode. The other day, I showed an example of me asking AI Mode in Bing about SEO tips, and then I asked a follow-up question to…",
+      "category": "GEO",
+      "published": "2026-12-04T12:31:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "164e710dc8a7",
+      "title": "Bing Tests Expanding Local Pack Maps",
+      "url": "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Microsoft is testing expanding the local pack map in Bing search when you click on the expanding arrows. Bing normally takes you into the Bing Maps interface when you click on that icon, but here, Bing is testing dynamically expanding the map interface directly within Bing…",
+      "category": "SEO",
+      "published": "2026-12-04T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "fbecdc61c4d2",
+      "title": "Google AI Mode Thumbs Up Emoji Reactions On Queries",
+      "url": "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is testing adding a thumbs-up reaction to your questions on queries within AI Mode. I believe other AI chatbots do this, like Muse from Meta/Facebook. I don't see this from Google on all queries on AI Mode but some are.",
+      "category": "GEO",
+      "published": "2026-12-04T12:11:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "873dd8f549d2",
+      "title": "Special episode: Shopify’s VP Product on how AI agents change e-commerce",
+      "url": "https://www.growth-memo.com/p/special-episode-shopifys-vp-product",
+      "source": "Growth Memo",
+      "summary": "Shopify's growth lead says AI shopping is growing fast, although still small. It already rewards specific products and brands shoppers haven't heard of yet.",
+      "category": "SEO",
+      "published": "2026-12-04T11:45:41Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "db15b4f4bee8",
+      "title": "Posts On Google Search Central Live 2026 Event",
+      "url": "https://www.seroundtable.com/google-search-central-live-2026-42683.html",
+      "source": "Search Engine Roundtable",
+      "summary": "I was not able to make the Google Search Central Live 2026 event in person but there are plenty of SEOs and marketers there who are sharing content from the event. The event is currently underway, it is one day event, today, December 4th, and here are some of the posts I found…",
+      "category": "SEO",
+      "published": "2026-12-04T11:12:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "37334e20d2ba",
+      "title": "How to Be an Effective SEO Mentor — Whiteboard Friday",
+      "url": "https://moz.com/blog/how-to-be-an-effective-mentor-whiteboard-friday",
+      "source": "Moz Blog",
+      "summary": "When you're set up for success, being a mentor can be a rewarding experience for you and your mentee. Miracle’s in-depth framework presented in this week’s Whiteboard Friday covers considerations like building trust, setting boundaries, and the qualities that make a great mentor.",
+      "category": "SEO",
+      "published": "2026-12-04T08:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
     {
       "id": "37ac16161a0b",
       "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
@@ -1675,17 +1851,6 @@
       "summary": "Search Console, ChatGPT’s Business Hub, and Bing Webmaster Tools Ai visibility first-party count – why the three will never agree. The post Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-03T15:00:20Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "36c9cae5bfd3",
-      "title": "Daily Search Forum Recap: December 3, 2026",
-      "url": "https://www.seroundtable.com/recap-12-03-2026-42674.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-12-03T15:00:00Z",
       "coverage": 1,
       "impact": 4.0
     },
@@ -1939,8 +2104,8 @@
       "summary": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate",
       "category": "GEO",
       "published": "2026-12-02T17:00:00Z",
-      "coverage": 2,
-      "impact": 8.0
+      "coverage": 1,
+      "impact": 6.0
     },
     {
       "id": "7dbf302ae762",
@@ -4130,171 +4295,6 @@
       "published": "2026-11-20T12:51:00Z",
       "coverage": 1,
       "impact": 7.0
-    },
-    {
-      "id": "77e789faf476",
-      "title": "ChatGPT Card Design",
-      "url": "https://www.seroundtable.com/card-design-on-chatgpt-42576.html",
-      "source": "Search Engine Roundtable",
-      "summary": "OpenAI may be testing a new card-like design in the ChatGPT interface that previews the different functionality available to users in ChatGPT.",
-      "category": "GEO",
-      "published": "2026-11-20T12:41:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "1667e423fc9e",
-      "title": "Google Expands & Clarifies Sexual Content Advertising Policy Examples",
-      "url": "https://www.seroundtable.com/google-expands-sexual-content-advertising-policy-42548.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has again updated its sexual content policy for Google Ads, like it did just last month. This time it added more detailed examples of both prohibited and permitted content across nudity, partial nudity, sexual merchandise, and sexual entertainment.",
-      "category": "SEO",
-      "published": "2026-11-20T12:31:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "bb1caffda10a",
-      "title": "Bing & Microsoft Ads - Made With AI Label",
-      "url": "https://www.seroundtable.com/bing-ads-made-with-ai-label-42579.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft is now showing a new label on some of its ads across Microsoft Advertising and Bing Search named \"Made with AI.\" The label is appended to the image on the ad, at the corner of the image, and says \"Made with AI.\"",
-      "category": "SEO",
-      "published": "2026-11-20T12:21:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "ff8ba2ddcda9",
-      "title": "The .seo Top-Level Domain (TLD) May Be Coming Soon",
-      "url": "https://www.seroundtable.com/seo-tld-42582.html",
-      "source": "Search Engine Roundtable",
-      "summary": "A new top-level domain (TLD) or generic domain extension for .seo may be coming soon. It was applied for by XYZ under ICANN's new gTLD round and then confirmed on the final list following String Confirmation Day in October 2026. It is not yet generally available for standard…",
-      "category": "SEO",
-      "published": "2026-11-20T12:11:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "3ea993db7e3c",
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "category": "SEO",
-      "published": "2026-11-20T10:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "9d7c46d0239b",
-      "title": "Create High-Impact Content Using Backward Design — Whiteboard Friday",
-      "url": "https://moz.com/blog/high-impact-content-using-backward-design-whiteboard-friday",
-      "source": "Moz Blog",
-      "summary": "Join Purna in this week’s episode of Whiteboard Friday as she reveals how to create high-impact content using backward design, a strategic approach that prioritizes measurement to achieve better marketing results.",
-      "category": "SEO",
-      "published": "2026-11-20T08:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "d15c45643214",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "category": "GEO",
-      "published": "2026-11-20T00:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "f4784c304003",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "category": "GEO",
-      "published": "2026-11-20T00:00:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "8e2970692479",
-      "title": "21 Alternative Search Engines You Can Use Instead of Google via @sejournal, @lorenbaker",
-      "url": "https://www.searchenginejournal.com/21-alternative-search-engines-you-can-use-instead-of-google/596605/",
-      "source": "Search Engine Journal",
-      "summary": "Compare 21 Google alternatives for everyday search, private search, AI answers, specialist research, and regional results. The post 21 Alternative Search Engines You Can Use Instead of Google appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-19T20:00:05Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "22f8ed6fec8f",
-      "title": "Google Search Officially Rolls Out Collapsible Sidebar",
-      "url": "https://www.seroundtable.com/google-search-rolls-out-ai-mode-sidebar-42580.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is now officially rolling out what it calls the \"collapsible sidebar\" within Google Search. We spotted this a few weeks ago and we called it then the AI Mode sidebar in Google Search. Robby Stein from Google said \"New on the Google desktop homepage globally: we're rolling…",
-      "category": "GEO",
-      "published": "2026-11-19T19:38:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "54c030d83f8e",
-      "title": "Google’s Next Update Won’t Touch The Index, And Nobody Will Announce It via @sejournal, @DuaneForrester",
-      "url": "https://www.searchenginejournal.com/googles-next-update-wont-touch-the-index-and-nobody-will-announce-it/597481/",
-      "source": "Search Engine Journal",
-      "summary": "Stop matching traffic drops to update dates. Sample what AI assistants say about your company on a schedule and track which facts drift. The post Google’s Next Update Won’t Touch The Index, And Nobody Will Announce It appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-19T18:00:31Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "2df2d2c5f27c",
-      "title": "Your WordPress Sitemap Isn’t Broken – Chrome 158 Has Dropped XSLT via @sejournal, @TaylorDanRW",
-      "url": "https://www.searchenginejournal.com/your-wordpress-sitemap-isnt-broken-chrome-158-has-dropped-xslt/597549/",
-      "source": "Search Engine Journal",
-      "summary": "Chrome dropping XSLT makes WordPress sitemaps display as raw XML. Skip the unnecessary fixes and use Google Search Console to verify crawlers still read them. The post Your WordPress Sitemap Isn’t Broken – Chrome 158 Has Dropped XSLT appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-19T15:00:06Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c2561052d251",
-      "title": "WordPress 7.1.5 Security Release Fixes 18 Vulnerabilities via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/wordpress-7-1-5-security-release-fixes-18-vulnerabilities/598080/",
-      "source": "Search Engine Journal",
-      "summary": "WordPress 7.1.5 fixes 18 vulnerabilities and adds two security improvements, including an unauthenticated flaw that could lead to RCE. The post WordPress 7.1.5 Security Release Fixes 18 Vulnerabilities appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-19T14:40:05Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "844acc68f1da",
-      "title": "WordPress 7.2 Arrives Dec. 8 – Last-Minute Changes Still Being Made via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/wordpress-7-2-seo-ai-changes/597616/",
-      "source": "Search Engine Journal",
-      "summary": "WordPress 7.2 plans a default-on random post redirect with no settings toggle. Here's what changes, what can wait, and what's still undecided before release. The post WordPress 7.2 Arrives Dec. 8 – Last-Minute Changes Still Being Made appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-19T13:00:50Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "1f4fa49b750a",
-      "title": "Google Search What People Are Saying AI-Generated Emojis",
-      "url": "https://www.seroundtable.com/google-ai-generated-emojis-42569.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google seems to be placing emojis in the AI-generated \"What people are saying\" box in Google Search. Google does show emojis in its search results, but these emojis are not coming from the website it is referencing, but rather from Google Search and its AI-generated descriptions.",
-      "category": "GEO",
-      "published": "2026-11-19T12:51:00Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
