@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:59:54Z",
+  "updated": "2026-12-05T22:38:00Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1547,6 +1547,28 @@
   ],
   "items": [
     {
+      "id": "b4769013b0bd",
+      "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+      "source": "Search Engine Journal",
+      "summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data & How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-05T13:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "category": "SEO",
+      "published": "2026-12-05T09:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "abee88b0c0c5",
       "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
       "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
@@ -2310,7 +2332,7 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "category": "SEO",
       "published": "2026-12-02T08:00:00Z",
       "coverage": 1,
@@ -4273,28 +4295,6 @@
       "published": "2026-11-20T18:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "0e1e633638a8",
-      "title": "Google Told CMOs To Stop ‘Top 10’ Listicles. Here’s Its Example via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-told-cmos-to-stop-top-10-listicles/598310/",
-      "source": "Search Engine Journal",
-      "summary": "Google's marketing account told CMOs to replace generic tips posts with content grounded in first-hand expertise. The post Google Told CMOs To Stop ‘Top 10’ Listicles. Here’s Its Example appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-20T16:17:43Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "398619583320",
-      "title": "A Charity Rescue Dog Outscored Amazon’s Christmas Ad – PPC Accounts Need A Story Before Cyber Week via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/a-charity-rescue-dog-outscored-amazons-christmas-ad-ppc-accounts-need-a-story-before-cyber-week/597789/",
-      "source": "Search Engine Journal",
-      "summary": "Give holiday Google Ads a stronger story, using DAIVID's ranking of 75 Christmas ads where Dogs Trust outscored Amazon. The post A Charity Rescue Dog Outscored Amazon’s Christmas Ad – PPC Accounts Need A Story Before Cyber Week appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-20T15:00:09Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
