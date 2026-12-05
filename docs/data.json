@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:41:52Z",
+  "updated": "2026-12-05T02:18:20Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -825,6 +825,30 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-05",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs releases a language model that refines 128 tokens at once",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUTNZVl9fVEg5NmozYndBUWNJVWxONVVtaVlIcjZxc3VwMUZmVDdiQzF6aVJ0WjJVVDJVQm80ZWJya19MM25oWnl6ZTdxTThYUWUybWlGYWFxZjhrcUNDQVZwZUNnOGRTZXVjOXVQN1hoUU1XOU41d25mVk9MOHd2S1FFS1B2ZE43WXNTaHA0QUFEVTVfMV9wNGpyaGZrSmFVbU9rckd4ZG16azFlWGc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "0adff1cc6cea"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "NixOS 26.11 Zokor Is Released",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tbS1UR0FTTWJGMmV4NUQ2U0liRWkzUktWMUkxSU9DRHZheUJLcEp3dGgtQVZKZkx0UjUyazU3VUhhanEzdV9La2lWb2VkWFE3dk9vQmcxWXNyT3ZHdlR1VU9TTGFsMkxSdEZmOFF2NEI?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6b9dd9c68575"
+    },
+    {
       "date": "2026-12-04",
       "company": "Black Forest Labs",
       "front": "GenAI Media",
@@ -895,6 +919,30 @@
       "source": "Google News",
       "curated": false,
       "id": "1ac4621d662d"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ISHR Academy module on the African Commission is now available in French!",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUE5FdS1fYWhxSEc2d2ZLcmVxWWxsZkQyOVp3THp3QzNhRElNYzN2NllBTC1hX2xmNzNsU1E3b01aM3FTc3FBMjJQY05kaXotOGJzbWhQb1AxNnZjYUJuVXhCUHVLaGgxQWtBS2tLTUhneTlldi13eWlQcFcxQjNPS3V4X3dackRVeEdoVFVDRUdMSkJwSXAwRnlrYmQ3OXhfWldNa0dOVQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "84ff3079d7a1"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUVESzYzLXdXaXByX095Ni1XSWZrRnFfYTdXYmt1RHFKQUVLcnJlMER2WEhUaW9DX0RpNUtPU2ZDZnc0NFRTR2hwS0tidF9yZVA4Y0xQSTBXVlAySVRLdzE4SXFFbkhCQlR2RFNIYV8tSUVQV3k4WVdkTWczNzV0QU9fQlVKQk50MzY1RWVlOHlUYzQ4QXRXMk5uWkltU2dUSkdXaE10RDlLVFpYUjgyWmFoWjZqdGdFVXJOcg?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "2d35a025f941"
     },
     {
       "date": "2026-12-03",
@@ -1027,6 +1075,18 @@
       "source": "Google News",
       "curated": false,
       "id": "70d62c990b16"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Funding",
+      "detail": "$80M",
+      "title": "Outset lands $80M Series C as customers Dropbox, Figma, HubSpot invest",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzc3WEstRHVBMG51eVRWNlZLMVJQa1A1UkhWQmpUb19LcFZxcHhUcTN5ejFKYzZnMHVKUFFpYUYyMDNQX2wweWpmRFlXYVNRLWdGQnktTTN6SzJYODhwNHhfbk0zRzd6RG1KN1FNcUNQM29CLW1Vdk8wYnl2ZXdPZUVFeWNTLW5zOGFGYmtDVXg2Q1AwNmI3VEpsWkQwOGRzWWJN?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6dad2071feb7"
     },
     {
       "date": "2026-12-02",
@@ -1341,6 +1401,18 @@
       "id": "301020b3f8b7"
     },
     {
+      "date": "2026-12-01",
+      "company": "Framer",
+      "front": "Creative",
+      "move": "Funding",
+      "detail": "$60M · $600M",
+      "title": "KERNEL Funding: $60M Series B at a $600M Valuation Led by Lightspeed",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Md2hCYjB1V04waURXZ0N4WV9BT1ZWVk8zSkFfME1pTXBzUV9NTUxqYlBIa2FlTUY3SlBUcTBJMDM1TXZwbXlySXhPMEVmVlNadGxDWDBBUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "cce6469abb80"
+    },
+    {
       "date": "2026-11-30",
       "company": "Runway",
       "front": "GenAI Media",
@@ -1425,6 +1497,18 @@
       "id": "1ee81c2cd839"
     },
     {
+      "date": "2026-11-30",
+      "company": "Freepik",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Zydus to acquire Sintetica strengthening global presence in differentiated sterile injectables",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOamVxNTJZSlEzYUVjU2FXWGNZSEVmUXRXYVZjMmRmTkJKUDd6MGtUM01PUFlMSDRlYVJGLUZ6RjRiLUUzSTRkSThwMG5DN3h6TVFPYkhPdWpHdVE3MFN5OVQxSHhnZkR2Y3JiejA4a1dpWmhzZTRWT1RnUi1jSTRYQzNORWZVdTBUbUdlV0M4bDN0VHA1QUtlZnMwYWk1UEMyck1KVzNfdmFnMHc2cTZkTWlDMTNLVF9SSF83WEVITFR5VmdSdFE5bnVHQ2pGR2NSbF80Y1RDUTFFWlg5T2Fr?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a689011c809e"
+    },
+    {
       "date": "2026-11-29",
       "company": "Affinity",
       "front": "Creative",
@@ -1459,93 +1543,53 @@
       "source": "Google News",
       "curated": false,
       "id": "d4957ebc8c44"
-    },
-    {
-      "date": "2026-11-28",
-      "company": "Pika",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Pokémon Officially Releases Pikachu’s Adorable New Farm-Themed Collection",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw3NXhFYklfOFVGUDFLa2l1THMwSGhrSG1fZDZJMzdqalFuR3dlV3ZGSlN0ME5jX1U5OVNFN2tFVWdMOHNscTFNaHQzTUdhai12anBDTEkzcGgtZHk5WTdoeGlETXkyeVBObFNnMTk0bHVSaDI5RUtxcDgyV0thVGI5YlliaUtuWHMydXdGOFZDLV9VQ1JZdjZSbW1uNDlRSmtJMElhbmVEQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "3c94ad78d534"
-    },
-    {
-      "date": "2026-11-28",
-      "company": "Getty Images",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Teen Planning to Murder Child, Parade Dead Body Around to Scare Others, Then Kill Herself Released... Twice",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1pYZTN6SDA4RUIxMlhFellySXN6MnV0NnMtaWphdy1FRlpkUmRjV1NVbnRReXFKZnhUR2pLTUdIdEdHNEdDVFdhYS01bFJsVHoxN1BhN1N0Zno0QWxRelNYZmZ4MzZjT1NhQTBBQjN0UU53cWlLX2pOV0p1Zy1yenNsX2kwVk1zdUtUZUhSQXcteU54UTVCN0FtNVJsS2hGeDdpUzhiaGJhbTd4MkVNM0dWeWR5UQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "146300a602c6"
-    },
-    {
-      "date": "2026-11-27",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$33 Billion",
-      "title": "ElevenLabs Targets $33 Billion Valuation in Fresh Funding Round: Report",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjBKYlVDdklhbjM1VVIzWmloci1PRDdWUkhFUG00dERuY1A3WDBiQUl2VEUxVkhoX0FyMFJiNDVXY1k5OW5UU2RzanRPeDVKZ0ljeEhBazZucE50dmNvR3lPanQ3LWZhNktpSkVnM3BmdGNIeUJsRGtEd25wb2laQ04xQXhXNzNYUmZNLS1PZElUM0lxa3VYakgxS0JRSFdNa18zTzh3MmRTOVk?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1ade2bfe6e91"
-    },
-    {
-      "date": "2026-11-27",
-      "company": "Shutterstock",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Egypt’s Namaa Holding Launches Asset Management Arm With EGP 5.5 Billion Portfolio",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnhlcEZQNVVONk4xVUhBek5Sc0JVNE1QSXZhZ01xYWJjd0JyRkg5VnMzRlhoNkU4Wk9mV3ZhZlc4M3N5czlPS0FNaHl6bWpfdEJPU0lUclRGQ0xxOXo2a3g1ZUNYNnlVeEtxQVFhVzNrVGljVVNTemxKLXRUMFZhVFR3dkJRVXV4NV90b1pqOEZiQl9jdjE2a1VabjB2LWlqS3FKU0xVUmdNSjB2eEE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "5e7cc784c41d"
-    },
-    {
-      "date": "2026-11-27",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kuaishou’s Kling launches 8K image model as revenue goes quiet",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSlE1ZGtLT0FjemtJZHZ3NVJEbW1NRGpJQ3hpeXRwZl9VWGFsdkRNU205SjE5YkpCQkpTQVFOSVEtNEJyMGw5aXpSeS1aQTZ2Vzg1VVozTHR0dmJSY2J4UHFncG1JbFhwUTZBRTNob3ZVSWtsTXhwWXAwMk1xRTBLd1RXNDNzSVhwRTE2TFJYVjZvSHBqVE5XSTJOWHM2SmM?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d3bbe33330e3"
-    },
-    {
-      "date": "2026-11-27",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$33bn",
-      "title": "London-founded ElevenLabs reportedly seeks $33bn valuation in early funding talks",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzJCcklIMVE5UWl6RFpsQk4wMEZpcC01OXBwMkpVZ1k3N1U4VFBfRTZVdXFDTWFsYVRxUUpEbzJmRHNPSXRXWmtQWlJYSE9VZjJvM2t1RGVEa1ExNFJjcTJfektFdGdnd0t4dmxweXpsbDBhVWNiMXo4QzhiZ1RJME1uVzZ3bnhDY2E5UU5saVNwM25tZEt3UlR5a2V6dFlhRkJlQjc4VTdSQUVoSk5F?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d212a5c915e7"
-    },
-    {
-      "date": "2026-11-27",
-      "company": "Midjourney",
-      "front": "GenAI Media",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Meta partners with Midjourney to bring AI image tech to future products",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJXMkdZMHVTMHFKOEVvREpFQ1VvUEx2YlpaMzhpM1R1R01oZDRiNkdzRVFmLWJsa0REeW9fRGdCSHJCUUlxOVh6eWY0Y2d1NEVIWEo4b1J3cXhDU182bFRXNnh1UkZHaGltWG9pbW8wUFRHMDM4MGJuSC1fTTF0OTM4cnR6RnlpUTVINWJrMXZfQ3c?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "74069f267ca0"
     }
   ],
   "items": [
+    {
+      "id": "abee88b0c0c5",
+      "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+      "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+      "source": "Search Engine Journal",
+      "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-04T20:00:06Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "d4b1bb9d007a",
+      "title": "The 4 Metrics Missing from Your AI Visibility Report",
+      "url": "https://www.seerinteractive.com/insights/missing-metrics-ai-visibility",
+      "source": "Seer Interactive",
+      "summary": "What you'll learn from this post:",
+      "category": "SEO",
+      "published": "2026-12-04T18:38:19Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "c53a9356cd16",
+      "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+      "source": "Search Engine Journal",
+      "summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google’s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-04T18:00:00Z",
+      "coverage": 2,
+      "impact": 10.0
+    },
+    {
+      "id": "c57230a3ef18",
+      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+      "source": "Search Engine Journal",
+      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-04T17:08:08Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "9d2088865661",
       "title": "Expanding AI access for California’s public servants",
@@ -1778,6 +1822,17 @@
       "impact": 3.0
     },
     {
+      "id": "6c7d117aaa8b",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "category": "SEO",
+      "published": "2026-12-04T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "089898cd2822",
       "title": "Reddit Ads for B2B: When They Beat LinkedIn, and When They Don’t",
       "url": "https://foundationinc.co/lab/reddit-ads-vs-linkedin-ads/",
@@ -1875,17 +1930,6 @@
       "published": "2026-12-03T14:41:00Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "092736d0d80d",
-      "title": "Google’s Generative AI Click reports in GSC: What you can do with this information",
-      "url": "https://www.mariehaynes.com/gsc-generative-ai-reports/",
-      "source": "Marie Haynes",
-      "summary": "Google Search Console now shows clicks and CTR for AI Overviews and AI Mode. Here is what I uncovered by analyzing my own mariehaynes.com data with Antigravity and Marie's Brain, including why nearly 1 in 5 of my Google clicks now come from AI features. The post Google’s…",
-      "category": "GEO",
-      "published": "2026-12-03T14:19:52Z",
-      "coverage": 1,
-      "impact": 7.0
     },
     {
       "id": "cf4c73d79350",
@@ -4251,50 +4295,6 @@
       "published": "2026-11-20T15:00:09Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "66c2aa3d8c57",
-      "title": "Ecommerce SEO: 8 steps to grow visibility in search and AI",
-      "url": "https://www.semrush.com/blog/ecommerce-seo/",
-      "source": "Semrush Blog",
-      "summary": "Learn how to get your online store found in search engines and AI platforms with these 8 ecommerce SEO steps.",
-      "category": "SEO",
-      "published": "2026-11-20T14:59:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "100c800b4a67",
-      "title": "Search News Buzz Video Recap: Google November Core Update Status, FBI Alert On SEO Poisoning, Bing & ChatGPT Web Only Links, Microsoft Ads Bid Upgrade",
-      "url": "https://www.seroundtable.com/video-11-20-2026-42577.html",
-      "source": "Search Engine Roundtable",
-      "summary": "This week, we covered an update on the Google November 2026 core update. The FBI issued an alert on SEO poisoning and how it infected many with malware. Google Search Console's Search Analytics API added...",
-      "category": "GEO",
-      "published": "2026-11-20T13:01:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "15c4dda949b8",
-      "title": "AI Citations: What To Check Before Reacting To A Lost One via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/ai-citations-what-to-check-before-reacting-to-a-lost-one/598166/",
-      "source": "Search Engine Journal",
-      "summary": "Most AI citations that disappear later come back. Here are four things to check about a lost citation before you decide to change a page. The post AI Citations: What To Check Before Reacting To A Lost One appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-20T13:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "b90b43546757",
-      "title": "Google, ChatGPT & Others AI Engines Provide Coupon Codes",
-      "url": "https://www.seroundtable.com/google-chatgpt-coupon-codes-42581.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Tis the season for holiday shopping and everyone wants to get a good deal, so you head over to your favorite search or AI engine and ask about coupon codes or promo codes available from that merchant. Google provides them in AI Overviews, ChatGPT provides them in its answers, so…",
-      "category": "GEO",
-      "published": "2026-11-20T12:51:00Z",
-      "coverage": 1,
-      "impact": 7.0
     }
   ]
 }
