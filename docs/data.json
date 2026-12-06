@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:15:24Z",
+  "updated": "2026-12-06T16:52:24Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -825,6 +825,18 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-06",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs releases FLUNG 8B, its first flow-based LLM",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVNzbHB6RmEzRU00NDlCRk5Idm1DOFROclM2dXRKYmFqVWpabnhRNTBUTEFycE5aSDRfN1cxZUxuWHRXOUVzOXhOZFRHaU01OXl1dWppdVcxZ1MyOGowMFY1VDFaVUtOV0RHQTlKUnE0SU1qQVQ0YkE2emhNcUYzeEtORHZ0TnZoVkRUbUt1M1Q?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "05e79ea8705d"
+    },
+    {
       "date": "2026-12-05",
       "company": "Black Forest Labs",
       "front": "GenAI Media",
@@ -854,11 +866,11 @@
       "front": "GenAI Media",
       "move": "Launch",
       "detail": "",
-      "title": "Black Forest Labs releases FLUNG 8B, its first text model",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa3JKRk56VnRaUkZROTZPY3NqeUtubmwtUUxibmljSVdZcnhEVUxOeE52T2t4Qi1UbWRyclVkZVBzREJoMHR1LVlKeVVsWl9GMzBmcExRTU5TVkxwSFdRNzUyTGxCRUJrSTVoakpGcFp2c2ZVTTV5ZjFBdkRCbW9DVlh6QQ?oc=5",
+      "title": "Black Forest Labs launches FLUNG 8B, its first text model",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5",
       "source": "Google News",
       "curated": false,
-      "id": "857aec30e616"
+      "id": "48511944a7b8"
     },
     {
       "date": "2026-12-04",
@@ -1531,21 +1543,20 @@
       "source": "Google News",
       "curated": false,
       "id": "a689011c809e"
-    },
-    {
-      "date": "2026-11-29",
-      "company": "Affinity",
-      "front": "Creative",
-      "move": "Funding",
-      "detail": "$32M",
-      "title": "Kushner's Affinity discloses $32M defence contractor stake after late filing",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUU5sU1ItRkNpRC1HYzVkSXVlenVzX1dlS2NsX3ZkaHdxOFctdVlsTTRzWkZrNk04Y2pObzd5YmdUdGhxUG12NWMzZFZMaGVOQ0R4UlZHSmpLcGh5Skw0MGJUZ1VFdzdjZFU0SHhuME85RTVaTXBFV2RJb1dRUWU2VHh4UWJVYkx4ajFIQzcxN1BJc1gwR0t5YUx5SVJrb0N6ZDhQQnRJaHFmSHJoNVE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "cb211fde1b6e"
     }
   ],
   "items": [
+    {
+      "id": "1513fc83ff94",
+      "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
+      "url": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides…",
+      "category": "SEO",
+      "published": "2026-12-06T15:55:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "b4769013b0bd",
       "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
@@ -4284,17 +4295,6 @@
       "published": "2026-11-20T18:25:58Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "a755b69741ef",
-      "title": "Get your year-end tasks done with new Connected Apps.",
-      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-      "source": "Google (Search)",
-      "summary": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026.",
-      "category": "SEO",
-      "published": "2026-11-20T18:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
