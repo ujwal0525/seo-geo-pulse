@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:46:40Z",
+  "updated": "2026-12-07T14:46:21Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -22,6 +22,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-07",
+      "family": "model",
+      "platform": "OpenAI",
+      "title": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
+      "url": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "f762e07d3e34"
+    },
     {
       "date": "2026-12-04",
       "family": "engine",
@@ -811,19 +821,93 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "69b216f05f69"
-    },
-    {
-      "date": "2026-10-08",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google Completes September 2026 Spam Update After Nearly 14 Days via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-september-2026-spam-update-complete/592283/",
-      "source": "Search Engine Journal",
-      "curated": false,
-      "id": "8938b6983e42"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 Billion",
+      "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0lGQ1lqYVlEMWtkS3NhVlhMX0cwZG9ZX1lxMXJwdWxRYWs2bkpKMnlkUVp3elV0b1ZEMzRvRUIzNUR3R0dlTm92NGNNNElDcDNpbkdWbmlJTzlRcEc0cTBNYy1Qc1FmekNHSVB0akpIeElsTXlzczVWYlE2OUJNem1jNWRIMXFVWkk3MFY3TlZDeW44dlVTMUU4SlVDQUdsVmNjSVoxYzU?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "c00d64e6ea12"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15B · $1.5B",
+      "title": "AI video startup Higgsfield nears $15B valuation as Series B extension tops $1.5B, Bloomberg reports",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkFrOUUxODA3SGdfS1p4eTdONXVNcXpXN3NBbnprWm9COXdFbUlVcnpsNEVBNmdFT3BjdngyeHh5Q1pGREU5YWwtM2hUVEJBSGtGYzUyUEFkMHZYOC1PSjRTTFhRUHhHcHdnTHMwTkZCeWppZDJrU0RXNWNkdmRfSzhQcmo4MlRGczRUNzhKX3ctQ0l5Zksza3RTNmFZN0xwQVlVWFoxZnJpWXExWFRvX1kxbUVXTnlQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "f894a1b0554b"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 billion",
+      "title": "Higgsfield nears $15 billion valuation with Series B extension - Bloomberg By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORk94eTJoVHFscWlaaldRaVNrczFDSkJ6c1d2QzVuVjhNVm9DS0M5dHAtLThPdUhHMlhkT1NNa01SbGpEcVRYOG1oVmhka0x4WGc4d0VIbDNsSURwMWhhSV9aYk9vUS16MXotenBGMUNONzhybkN1bkJMMXpqWHRvemNEM1VPRnhxRXBJTXFoUE5VRjVBSS1FUFVUMlRJMDdwT0UxTGk1RW83SEdkcTc0bktLY09KNWIzX0l6LVNsSzZ6eG41dFdyNGlRUm9Cdw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "af4270989fb7"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 billion",
+      "title": "Higgsfield nears funding extension at about $15 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0t5QUxhQnNjNG10RGZpQnNMYkU1bUxnd1ZNXzNSbmVNcmxBem1sbDZhUVpNTkdlYkdjeVlhNFVJM0gzRjdDRllNYktTTjFJSTlJYlZsN2tTcm95bG5NeGMyTl9KbnhwWnlrWTc0YnVGMFVtQXpkc1hnUkhqd1hKREcxTDQzb25oR0l3UkJHQ2toZjFCZWVJ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8fe2eba38290"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 Billion · $1.5 Billion",
+      "title": "Higgsfield Eyes $15 Billion Valuation after Hitting $1.5 Billion Revenue Run Rate",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3B2S1g2RkZJV0l0VFhiRWxjcmVJSV9WQ2J4dzNpQ0llcFR2dW13ZlREaklTZkdaR3h1ZzBXNkcyVEdHS09IemxmaTRNSmk2QUhGMWtHN29PVzFHeE03UjctZnUyWWJhYnBhbV96eDB4R25CQWd4QnZFRDlBV0wxTGtRbEhZLXlZNHV0RC11S0RsbUdKbWtQNmxrMnN0U25wN2VnRERvTFVJU2ZDY1E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "d969099d25b6"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15bn",
+      "title": "Higgsfield Nears $15bn Valuation in New Funding",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLXBLTlU3dk5NSkVCaTVTSGM2WWhMNnl6TE1rZ05lS0JWbUVYQ2E5RUJEanVIU2g2ZUtuQmRFS2pPY0J3NDdqZGxtRExBV1NxcU85dWNYbk9ROXhyRVVHd2lMMWxOZlZvdkVaaTRISG5jbmFWTkJ3U21TXzViTkF3Uw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1a4a2b9c8cb8"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs Releases FLUNG 8B Language Model",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNam5kcFhPNV80VXdQYmdFb3EzRFhwVGNPWFdUYVp4Z1U3ejVhWWdVc3lfb0VXbklwcUxDcnR1NmxjbDZLeXBsMkxWYXd4TGtnVHdTTVBpQ3AxWk1ncGljSmo0NXBXQ2dJamU4NGxnVHBnSmVDS0NPU1lYd3NiLWlPYmF5a3FHX2s?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "f5dde417334e"
+    },
     {
       "date": "2026-12-06",
       "company": "Black Forest Labs",
@@ -1459,93 +1543,185 @@
       "source": "Google News",
       "curated": false,
       "id": "f48e039a3cf7"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "DocuSign",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "AWS launches legal AI workspace: Early partners include Thomson Reuters, Harvey, Legora, DocuSign, Clio, and NetDocuments",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUEJMN3ZMSENLNWt3Nk44bUNzWmdsaEdBejAtWjFqTEJpY0VUWUNjX1pBOXlSa1U3R054SUppWWpoaFBqMi1yRzBNckE5ZDlxVlZnT3k4S2xqYVYyVGdWaUljNzc0dzZuNGE0eml3WUYweDhyNkZpRU1kUWJZTWtHVzRhYU95X1Z6eG1mSk1HZmFyalFzZG1USmtTZzYyOFJXV1NjT3hhSXdzdkEzZUZRVlh1SnZLNGZ5eXpsNlV5OFRwTDBQbUNrT0gtc2JUQWxJWXVMN21peG1LY0dp?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "ebd813177293"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Freepik",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "DCB Bank introduces specialised finance product for medical professionals, up to Rs 7.5 Cr",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXzFnSGJfQm03M1g3dklTMjVRbmQyVjRNZjFhaVh1Vi0zWTcwRWVpSkhxcjV0SW1qa0c5UXEtSTJoVENXdUEtOXZjMXExWTFac2JYVG10TDF5YUcwTVo5eEtrQXNzaVhYS2EyWEp6UXVsYk9VLVdWanQzdDFoRmoza2xDemJIQU1aV2psaTd0WUlNQUNEdE9HWGFCSlBRVlRUOUdrVGtCbkZDR1NVb3JRMzlRdmRrNUNSVF93aGhOSlFkN1pLQTBJaGF3QnhHRlhQM3BKc04zQ0c?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "052d94f96bf5"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Shutterstock",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "AI Data Platform unveiled by Shutterstock to expand data licensing reach",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSi1yZExlR0ttNmN5aWhlYzNVUnhqeFZ4cmZNMEVuTUhadVRLbk04S19LdmFmdTlYU2tIQUJfaXZlakNjc3dpNTJmcE5INHNfNVZYX1VxQUNMSTh0dmdZY29NRXhHOTRqWC0wUEtLYWVFYzI2b1llMUIta2lsbExOazhxZ3E2SGR5eFhv?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "917a22c999f9"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "CapCut",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "CapCut plugin launches in ChatGPT for AI-driven video creation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PUDI0bFNaVUxHdjExeUtFZkk0ODl3Yjh4OU04RTJYN3RGWUNfbGF5RXVvMmtkeW9SaEYxYTN6TW4yRmVoMm1LVmJQaURNb3ZqUWk4X3IwbHdNQWIxRDdpN3ZUSEwteFRYWjBQemRDVlJMT1BmTzBMRTk2eUM?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "6d4d6d51d3a6"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Runway",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "NANO Nuclear Energy (NNE): Cash Runway Buys Time for Reactor Milestones",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzQ3cm1fd3YzVFNaOV80SW11VnRQS1FOQWZyMGl6U2h1NTlmcTR4czM3Nl9hSGZXelNMamU5c0otRWxFaXVkMncxd0F1dXI3UGhyNVQtbURuQkxOTERzZGI2OVpQLUtIYlQtYWtRSHo5emFRT0hwTXA0aWxHdm9PQlRXN2FOVnJ4NXVWNnBPUGFMMjZvazVHWDlZdFF2YW_SAZ8BQVVfeXFMUE80N3JtX3d2M1RTWjlfNEltdVZ0UEtRTkFmcjBpelNodTU5ZnE0eHMzNzZfYUhmV3pTTGplOXNKLUVsRWl1ZDJ3MXdBdXVyN1BocjVULW1EbkJMTkxEc2RiNjlaUC1LSGJULWFrUUh6OXphUU9IcE1wNGlsR3ZvT0JUVzdhTlZyeDV1VjZwT1BhTDI2b2s1R1g5WXRRdmFv?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1862e38aced7"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Midjourney",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaTliRVFzVHgyeXZScTlMZ19QLWh3SVFEMW4yem1wb19pUlk3aW1TYkY0alA3MWJ0TDFsd29LcHY5TmJjcmQ2UjRYU0g3RWJROTVzbUwtdWNkbFVZQlJ0a2k2VkFhRzJUNy1HYXJPNkFxbTZFdEdMUm00LThCYVRfNmNhc2llWVJSQ0RNcS1LX3VKLXVjbkNZT0tlR2R4NlNSSHkzM2FSZ3AxZlVSZWY3UEUydHl6V19HeWx2UmdoUG1sOG1xVmdhR2M4YkpETm1jRmY2R0NpYmV0M2JFZTJKV19Nd1FmN1F3dzk5aWRNeTVPa25scUdicnBDWGlwUzRja04xYkppcHNwWl9Nc1ZFTTRveEtBbDhr0gGeAkFVX3lxTE9kUVhEQklycEZMSl9Sb1dWTEtQYVd5cWplLXFPZjY5UXFYN0NUOVBxM0FoYUZ6YjIwak1jQURWRFNDQmh3N21NQ0pzek1Hcm9Udl9xNlMtdmI0ajZTVEdBWnI3OHBDMGlJV2JaWTNHalVLdUF0M3psX0g3aUNxYmY1Mm90UGRpNTdwTHlYUVQwaWVUY1NoeHJxZUhQQUNaTHNRUHA3ZmZlYnVPLXp1WHVTUFFFTmNsVnkzQ0tlV0ZHRFFRUENjWW9wLUk0NFBiTUxXaXVMUU5qeGMwU0ttTUJ4R1dEeWllc3FPU2t0eXp6NGpCU1J0b3NHRmRVQnU5VjlaeVE4ZnNxS3JsTDVCOGdjVDN4QVBNX3JFMjhzUVE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1ee81c2cd839"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Freepik",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Zydus to acquire Sintetica strengthening global presence in differentiated sterile injectables",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOamVxNTJZSlEzYUVjU2FXWGNZSEVmUXRXYVZjMmRmTkJKUDd6MGtUM01PUFlMSDRlYVJGLUZ6RjRiLUUzSTRkSThwMG5DN3h6TVFPYkhPdWpHdVE3MFN5OVQxSHhnZkR2Y3JiejA4a1dpWmhzZTRWT1RnUi1jSTRYQzNORWZVdTBUbUdlV0M4bDN0VHA1QUtlZnMwYWk1UEMyck1KVzNfdmFnMHc2cTZkTWlDMTNLVF9SSF83WEVITFR5VmdSdFE5bnVHQ2pGR2NSbF80Y1RDUTFFWlg5T2Fr?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "a689011c809e"
     }
   ],
   "items": [
+    {
+      "id": "fa3e9516e8d3",
+      "title": "Everything we ever wanted to know about AI Clicks on Google",
+      "url": "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+      "source": "Growth Memo",
+      "summary": "A deep dive into Google’s new GSC AI Click report",
+      "category": "SEO",
+      "published": "2026-12-07T13:56:10Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "63ef43a14c1f",
+      "title": "Google now scores its own AI citations. Here’s how to read the number.",
+      "url": "https://foundationinc.co/lab/vol-321/",
+      "source": "Ross Simmonds (Foundation)",
+      "summary": "Welcome back to What Matters This Week. Last week we published the first report from our SaaS Citation Index, real data on who AI cites when B2B buyers shop for software. The next day, Google started reporting the same thing about you. Search Console now shows how often its AI…",
+      "category": "GEO",
+      "published": "2026-12-07T13:47:11Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "a50303aeaf15",
+      "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+      "url": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
+      "source": "Search Engine Journal",
+      "summary": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. The post The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T13:00:26Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "29c69ffd5b02",
+      "title": "Google Discover Combats AI Slop & Eligibility Gate",
+      "url": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
+      "source": "Search Engine Roundtable",
+      "summary": "At the Google Search Central Live event in Zurich this past Friday, Google spoke about its efforts in preventing AI slop from showing up in Google Discover. What caught my eye was a bit different from the rest of the SEO world, in that the slide showed \"To combat AI slop…",
+      "category": "SEO",
+      "published": "2026-12-07T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "59b3b3449039",
+      "title": "Google Ads Are Coming To Gemini Suggests Google Job Posting",
+      "url": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
+      "source": "Search Engine Roundtable",
+      "summary": "For the past year or two, Google has repeatedly said it has no plans to bring ads to Gemini or the Gemini app. Well, that might change, as a new Google job listing says it is looking to bring advertising to the Gemini app.",
+      "category": "GEO",
+      "published": "2026-12-07T12:41:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "8007f3b3bbc4",
+      "title": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
+      "url": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI is testing more visual call-to-action ads with not just a single image but multiple images. Earlier, OpenAI announced \"new call-to-action added to single image ads,\" but now it seems these ChatGPT ads have call-to-actions added to multiple-image ads.",
+      "category": "GEO",
+      "published": "2026-12-07T12:31:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "035ea3a9729e",
+      "title": "Google Ads Excluded Products Filter",
+      "url": "https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products. This should make it a bit faster to go through your products ads within Google Ads.",
+      "category": "SEO",
+      "published": "2026-12-07T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "80b58da2e161",
+      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
+      "url": "https://www.seroundtable.com/google-updates-seo-docs-42696.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google updated four of its search developer help documents this morning including the Troubleshoot Google Search crawling errors, Build and submit a sitemap, Managing multi-regional and multilingual sites, and Manage your sitemaps with a sitemap index file. Here is what changed…",
+      "category": "SEO",
+      "published": "2026-12-07T12:15:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "64dee9df80c0",
+      "title": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
+      "url": "https://www.seroundtable.com/googsrc-ai-uk-42686.html",
+      "source": "Search Engine Roundtable",
+      "summary": "I keep getting messages from SEOs and site owners saying they are seeing googsrc=ai-uk in their logs and in the URL parameters of referrals from Google Search. I covered this in my big December 1 story, but I guess it was missed. When searchers in the United Kingdom click a link…",
+      "category": "SEO",
+      "published": "2026-12-07T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "99470ccefe30",
+      "title": "Google Search Console now reports AI search clicks",
+      "url": "https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/",
+      "source": "Semrush Blog",
+      "summary": "Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you.",
+      "category": "GEO",
+      "published": "2026-12-07T12:03:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "63ed521f30c7",
+      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+      "source": "Search Engine Journal",
+      "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. The post GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-07T11:00:27Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "02a94f250a81",
+      "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
+      "source": "Search Engine Journal",
+      "summary": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Adding Stats & Quotes Barely Moved AI Citations, Study Finds appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-07T09:30:03Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "991f54d09f1d",
+      "title": "Gemini’s Dynamic System Prompt",
+      "url": "https://dejan.ai/blog/gemini-dynamic-system-prompt/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Gemini regulates its thinking budget by injecting plain-text effort level floats directly into its system prompt, shaping reasoning depth through RL training.",
+      "category": "GEO",
+      "published": "2026-12-07T09:24:25Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "741bd817d15e",
+      "title": "Gemini’s \"Thinking\" Summaries Are Not Chain-of-Thought: Measuring Brand Erasure, Inpainting, and Attribute Swaps in AI Search",
+      "url": "https://dejan.ai/blog/gemini-thinking-summaries/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "DEJAN AI research reveals how Gemini thought summaries distort raw telemetry data by dropping evaluated brands, stripping specs, and inpainting false details.",
+      "category": "GEO",
+      "published": "2026-12-07T08:50:40Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "38f6822fdb40",
+      "title": "Google Trends Is Retiring Classic Explore. Here’s What Replaces It via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
+      "source": "Search Engine Journal",
+      "summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps. The post Google Trends Is Retiring Classic Explore. Here’s What Replaces It appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T08:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "ae158c90cd94",
+      "title": "Google AI CTR Beat Regular CTR By Page Type, Except On Homepages via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
+      "source": "Search Engine Journal",
+      "summary": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages. The post Google AI CTR Beat Regular CTR By Page Type, Except On Homepages appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T06:30:48Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "548b4d663bb7",
       "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
@@ -4119,182 +4295,6 @@
       "published": "2026-11-23T12:31:00Z",
       "coverage": 1,
       "impact": 7.0
-    },
-    {
-      "id": "3e3e2b713b95",
-      "title": "Google Ads Purchase Signal Annotations Documentation",
-      "url": "https://www.seroundtable.com/google-ads-purchase-signal-annotations-42587.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has published a new Google Ads help document on purchase signal annotations. That is the feature you sometimes see in the search ads that have labels like \"100+ sold last 30 days.\" These are aimed at highlighting ads with high-demand items by showcasing purchase volume.",
-      "category": "SEO",
-      "published": "2026-11-23T12:21:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "41e1b167a04f",
-      "title": "ChatGPT Product Results May Now Be Influenced By OpenAI Partnerships",
-      "url": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html",
-      "source": "Search Engine Roundtable",
-      "summary": "OpenAI updated its Shopping with ChatGPT Search help documentation to update the line that says \"Product results are selected independently by ChatGPT and are not ads, nor influenced by any OpenAI partnerships.\" It now says, \"Product results are not ads; how products and…",
-      "category": "GEO",
-      "published": "2026-11-23T12:11:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "d896369fa3b4",
-      "title": "Bing Thanksgiving Turkey Trot In Search Results",
-      "url": "https://www.seroundtable.com/bing-thanksgiving-turkey-trot-42596.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft Bing has a cute easter egg when you search for Thanksgiving in the Bing Search results. A turkey crosses the screen as leaves fall from the trees.",
-      "category": "SEO",
-      "published": "2026-11-23T12:05:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "235dfc7c6996",
-      "title": "DenominAItor",
-      "url": "https://www.growth-memo.com/p/denominaitor",
-      "source": "Growth Memo",
-      "summary": "New Hubspot data reveals how mentions and citations relate on the AI engine level.",
-      "category": "GEO",
-      "published": "2026-11-23T11:18:32Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "f8a4e02f4212",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "source": "OpenAI",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "category": "SEO",
-      "published": "2026-11-23T08:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "680b35173b97",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "OpenAI",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "category": "GEO",
-      "published": "2026-11-23T08:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "6f246a1ffb11",
-      "title": "How to Claim, Verify, and Manage Google Business Profiles at Scale",
-      "url": "https://moz.com/blog/manage-and-verify-gbp-at-scale",
-      "source": "Moz Blog",
-      "summary": "Struggling to manage dozens of Google Business Profiles? This guide provides everything you need to know to start using business groups, avoiding common pitfalls, and setting up an efficient system for multi-location businesses.",
-      "category": "SEO",
-      "published": "2026-11-23T08:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "67e3451b42c1",
-      "title": "TreeWalker for Gemini 4: Mapping what Google's AI says about any brand, site, product, or person from memory",
-      "url": "https://dejan.ai/blog/treewalker-gemini-4-probability-distribution-tree/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "TreeWalker maps the probability distribution of descriptions Google's Gemini 4 model generates for any website, brand, product, or person from memory alone.",
-      "category": "GEO",
-      "published": "2026-11-23T04:38:07Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "0351bb0b2dba",
-      "title": "Google StarSearch, AIGC, Zero-History Discovery, Feed Ranking & More",
-      "url": "https://www.seroundtable.com/google-starsearch-42594.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has posted a new job listing for a Senior Software Engineer, Discover Feed Recommendations. And in that job listing, it lists a number of interesting Google Search tidbits, including something called \"StarSearch,\" as well as AIGC, Zero-History Discovery, Feed Ranking, and…",
-      "category": "SEO",
-      "published": "2026-11-23T00:30:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "151087d8b6d7",
-      "title": "You Can Connect ChatGPT Business Hub With ChatGPT Ad Account",
-      "url": "https://www.seroundtable.com/chatgpt-business-hub-ad-account-42592.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Did you know that you can connect your ChatGPT Ads account in your new ChatGPT Business Hub? There is a button at the top of the ChatGPT Business Hub that says, \"Connect an ad account,\" and adds, \"This will let you promote your business and reach more customers across ChatGPT.\"",
-      "category": "GEO",
-      "published": "2026-11-22T23:24:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "77e525fac1ac",
-      "title": "Google Search Profiles Is Rolling Out Globally",
-      "url": "https://www.seroundtable.com/google-search-profiles-global-42591.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google seems to have rolled out Search Profiles globally, this has not yet been announced but now folks outside of the United States, Canada and India can now claim their profile without having to go through VPNs to pretend they are in those countries.",
-      "category": "SEO",
-      "published": "2026-11-22T22:33:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "de5cd1a6d51d",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "category": "GEO",
-      "published": "2026-11-22T00:00:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "fc7650807702",
-      "title": "Keyword Ranking: How to Track and Improve SEO Performance",
-      "url": "https://neilpatel.com/blog/right-keywords-seo/",
-      "source": "Neil Patel",
-      "summary": "Key Takeaways Chances are, you want more website traffic. After all, more traffic means more business revenue, right? Not necessarily. More traffic’s all well and good, but attracting the wrong audience won’t do much for your bottom line. Instead, focus on improving traffic…",
-      "category": "SEO",
-      "published": "2026-11-21T20:00:00Z",
-      "coverage": 1,
-      "impact": 1.0
-    },
-    {
-      "id": "13b61555bdcc",
-      "title": "Google’s Branded API Data, CDN Advice & Ask Maps Calls – SEO Pulse via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/seo-pulse-wordpress-random-redirects-branded-api-data-cdn-advice/598173/",
-      "source": "Search Engine Journal",
-      "summary": "This week's SEO Pulse covers WordPress's random redirect, branded data in Search Console API, Google's CDN guidance, and who controls access for bots and agents. The post Google’s Branded API Data, CDN Advice & Ask Maps Calls – SEO Pulse appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-21T13:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "d477595b955c",
-      "title": "Salesforce CEO Says ‘Goodbye SEO.’ Salesforce’s SEO Guide Disagrees via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/salesforce-ceo-goodbye-seo-salesforce-seo-guide/598343/",
-      "source": "Search Engine Journal",
-      "summary": "Marc Benioff promoted Palmata by saying goodbye to SEO, while Salesforce’s own guide says SEO remains the foundation. The post Salesforce CEO Says ‘Goodbye SEO.’ Salesforce’s SEO Guide Disagrees appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-20T20:20:52Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "47e3bcb3837f",
-      "title": "Why Building Trust Through Real People Stands The Test Of Time In SEO & AI Search via @sejournal, @lilyraynyc",
-      "url": "https://www.searchenginejournal.com/why-building-trust-through-real-people-stands-the-test-of-time-in-seo-ai-search/598110/",
-      "source": "Search Engine Journal",
-      "summary": "Scaled AI content, fake authors, and self-promotional listicles work until they don’t. Here’s why putting real human experts first keeps paying off in search. The post Why Building Trust Through Real People Stands The Test Of Time In SEO & AI Search appeared first on Search…",
-      "category": "GEO",
-      "published": "2026-11-20T20:00:34Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
