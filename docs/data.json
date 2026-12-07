@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:52:24Z",
+  "updated": "2026-12-07T01:46:40Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1546,6 +1546,17 @@
     }
   ],
   "items": [
+    {
+      "id": "548b4d663bb7",
+      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "source": "Search Engine Journal",
+      "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-06T21:33:11Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "1513fc83ff94",
       "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
@@ -4284,17 +4295,6 @@
       "published": "2026-11-20T20:00:34Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "38487d8fe234",
-      "title": "I Ran a Blind Taste Test of Gemini 4 Neon vs. Hydrogen vs. 3.8 Flash on Real SEO Questions (Here Is What Won and What It Costs)",
-      "url": "https://www.mariehaynes.com/gemini-4-neon-vs-hydrogen-vs-3-8-flash-blind-seo-test/",
-      "source": "Marie Haynes",
-      "summary": "Over the last few months, I have been quietly building something I call Marie’s Brain - a private AI co-pilot grounded in my hand-curated Open Knowledge Format (OKF) library of Search and AI research, paired with a client’s actual site context and $500 Diagnostic Report…",
-      "category": "SEO",
-      "published": "2026-11-20T18:25:58Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
