@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-07T14:46:21Z",
+  "updated": "2026-12-08T04:51:13Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
+    "Andrea Volpini (WordLift)",
     "Dan Petrovic (DEJAN)",
     "Glenn Gabe (GSQi)",
     "Google (Search)",
@@ -825,6 +826,18 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-08",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15B",
+      "title": "Higgsfield Nears $15B Valuation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTZmeE1vbnBRUlZIZ3VqZHpGczRMUkxsRUZHeUdIbml0Z3czZ1VFSk50U2I2R0N3LVMtMEM4NXFFRWdKZmU4R1k1aUFjZlEzNzFsdnd4NUZFdG9yOUdFYU5JOXlST3RXNDNrcVRhYVJwWmgwSml2X3hVRU5XcWYzNjFGZUNoVDlkbGl5NWFINTk?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "7508507c81ac"
+    },
+    {
       "date": "2026-12-07",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -835,18 +848,6 @@
       "source": "Google News",
       "curated": false,
       "id": "c00d64e6ea12"
-    },
-    {
-      "date": "2026-12-07",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15B · $1.5B",
-      "title": "AI video startup Higgsfield nears $15B valuation as Series B extension tops $1.5B, Bloomberg reports",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkFrOUUxODA3SGdfS1p4eTdONXVNcXpXN3NBbnprWm9COXdFbUlVcnpsNEVBNmdFT3BjdngyeHh5Q1pGREU5YWwtM2hUVEJBSGtGYzUyUEFkMHZYOC1PSjRTTFhRUHhHcHdnTHMwTkZCeWppZDJrU0RXNWNkdmRfSzhQcmo4MlRGczRUNzhKX3ctQ0l5Zksza3RTNmFZN0xwQVlVWFoxZnJpWXExWFRvX1kxbUVXTnlQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "f894a1b0554b"
     },
     {
       "date": "2026-12-07",
@@ -907,6 +908,102 @@
       "source": "Google News",
       "curated": false,
       "id": "f5dde417334e"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Topaz Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "source": "The Verge",
+      "curated": false,
+      "id": "afce4313168b"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 billion",
+      "title": "AI video startup Higgsfield is nearing a valuation of about $15 billion",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0d2ZKQmFmZlV5eVJoNW1KdlJoMmRGcHFLc1AzNFhhSjE4Uk9jLVBPS3lLb2tvMzZZaGF3VXllb1ZfeG9XR2JUU3FjTWpyeHZUaHV4VDZINmJmMmVqSlMxUGY1SnNUckt6bFl1RmV0bHVFYzhtZVFTRG1R?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "c5df97255c69"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 billion",
+      "title": "Higgsfield, an AI startup with Kazakhstani roots, is set to triple its valuation to $15 billion — Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenkxYU9zQTVHc2JkWUV4bnF4LUVIeUM4U255bWRFSDNIcmhWWFAzd3RWN2NmS1o2Z1Y4enBfcnV2THVEQjE3TGZQM01zWTI3X0pQcldrQmhpaVZndl9tNTFMcVRUQWZieThzYmRqOWQwOVIxclhtdC1WV0tsQ0pEMEZzUnA1bTh0NUVSdjJ0SXhKWFpiNFoxVDcwZm5ndXFUWTVocUFUeGxMdUpEYlhrVXRJdlVRd3VpRDYwSmt0d29Ob2xUM0dtdFA1WjZZbXc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "5346cdac85ef"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 billion",
+      "title": "Higgsfield $15 billion valuation: what is reported",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2wxNkxvX1FUb0RvVWs4ZDRLT0tKcHpJVk54X2hMWUlnYUpseDNneElGZ0hHRkdTY2RQcXFXeDlBelZLYVhMdTN1VFR2OFoxRFlaZEpMMlNjekFka1ZtTTZHSG1JMG9pMjVwRVl3RUdMWHU3aXVqSXpCdkdZSzY2aldZenFGMG9obWxHTzRKbVdIc1U4QzhtdUJXdmU?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1f87193e057d"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15B · $1.5B",
+      "title": "Higgsfield reportedly nears a $15B valuation as its Series B tops $1.5B",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkFrOUUxODA3SGdfS1p4eTdONXVNcXpXN3NBbnprWm9COXdFbUlVcnpsNEVBNmdFT3BjdngyeHh5Q1pGREU5YWwtM2hUVEJBSGtGYzUyUEFkMHZYOC1PSjRTTFhRUHhHcHdnTHMwTkZCeWppZDJrU0RXNWNkdmRfSzhQcmo4MlRGczRUNzhKX3ctQ0l5Zksza3RTNmFZN0xwQVlVWFoxZnJpWXExWFRvX1kxbUVXTnlQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b28d9854acce"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Alibaba Launches HappyWan With 45-Second AI Video",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHZoelZ0UktEWW0tdVhSaTZ6NVpuaTV1RUNnX1BSUmg3a3B1WmJTWTctWXZRci1DNDlCMVRNV3NiVFRwR0plbEFOeDJZbEl0RVZuR3NyWEJYSkVBWWFJR0Q3R2RYaHFUMS1Kd2lSUXA1SDBOcXQ0OHZJU1R6bm1DVDAxaFRyT0FxMVFN?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8f81e0ff79c4"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Cohere Releases Open-Weight Transcribe 2.0 and Nano",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcm5Cd0ZJZmhkYTFQOXlfeVRpa1JIdkp2QXFVVDhsYXVieXFGSG5VMVZYRjhXNmpaY0xMd0tmYVFtNHNycEEzNVBOS05VRUg2cjNhUXJ4alhsR21EbEREWWxuSWdncmw2OXNYckU0SDFuWUxSU2Vkb2dxZTQ0eUJFR0JTSXNKXzFZbXNOS0JR?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "77711f2a5d32"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Warhammer Community unveils new Officio Assassinorum figures Sycorax and Raithe",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtYcmF6WGNQLVlwUGRYdjNMakREamVOVktYUzdZRkVCV0JxRHBJM1c3bWdRLXNqaWdianVUYlNSRDZleHB2cE5iU2lBelFXajMwZG5PMjE2MUFiaVNNYWtBRDhVdnZ5T1E2b3gtOW9rcHlDWnNBd3p5Wk1CdXJZQWRuY3IwVU05UlBDWmV4d0dkYjRhQVk5NWZqeVBrdGdaUmI3Zmo3Q1RDSk1W?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "070c0d6d9a6c"
     },
     {
       "date": "2026-12-06",
@@ -1447,105 +1544,163 @@
       "source": "Google News",
       "curated": false,
       "id": "23007c3ca322"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Stability AI",
-      "front": "GenAI Media",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Who’s suing AI and who’s signing latest: Apple announces raft of Siri AI news partnerships",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "309c8579f495"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKSUZ5cDZpRVNkLWRVUGd4NjY3bGdtYndfMVh6RE9sOU1BT21jb1RLQ2cwQzl3QXJaRTFfUmlVWjMxQTBBTTlPUWRsRnN6Rk9ibjJRYndtOEFSeERtellIYUhfdHV3bk5pM3JPLVZNeGpWdE10Y0F3eXlR?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "23a55afdff7b"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSzBLZlk3UGhzWnBUc3lvdmFhYVdvaGg4YlhPOEJVV29SYXhaRzBhLXpQdU5rOGxpanBIQ2o2bThhREJNSVpLcDRnQm90SHZTeWt1RW5OZVFLcVBNUEZReUFfM0VlWDNpNXN3cjlIcVg1MjQ4VGM5TlEwWGNLU0NCMDJrdnhvUnlWT1ozM1VITDBNdEloeW4zcTBSeTNNUThKMjlUVTYtR3F5U2pUejVtUjRyRnI5NjZsY19wOU1GeVJpX3I0YTdsYU1EY0VNR0ljU3RlZnY0aU13VExkTEpqdE93?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "2cb66091d227"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Synthesia",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "EXEC: Colt CZ’S 9M Results Boosted by Energetics Acquisition, U.S. Sales Stabalize",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX09ZSWJWVVI1Yy1keHd4Z0FSSklENlE4T0dmdWgwNWJ0YndNRW12cy1YZEI2ZENQLWtHWklKamdEaUtmUVRtd3BxY0Ezd001dTVaRm94X1FENkFBSUZBTFZ0Sk5SV1E5aTFyMjBwbkU4cVdsOGlIUzZqc0pyallMR2FvTzNiOE9MS0EyWTMtazVpS3U3ZUkzSGdmbGU?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "29481eb3d0b5"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Topaz Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "List of 41 Acquisitions by Adobe (Dec 2026)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjM2QUZzd1lyWmJaamJkcldUMVBhbUp5MXY4elJrTjdOWThTdlBmRGJvWHREZGZzajBtVW94RUkzTUFxUjhEVVBuTUI0UUszcmxzNE9jUldBVDJRUjBXamFVdGg3X2VoTWZZLVlNM2NoRnk4MkNpdDZpcnJuRDlMbG9PdzVmTGpmbGdLZThud0t4cTJTWXlBcDlVTTVrN1NJdWNF?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "c8bbfba8099b"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Funding",
-      "detail": "$20 million",
-      "title": "Canva alumni grab Vinod Khosla’s attention for $20 million Seed round",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzh3dUtINkFNY2gyV0pXRHoxZzdNZDg2TEI5SGpCWHVVdU1NMktOQndEWl82TkZyZWFMZEJTMGVCcndyVGVKaVYtcXN1MDhlaHZpcmhfQWt4RVd6QTk1RWkwYUJEVUNGaUFNSGhwWTlSZmlBcWNKR2lKRHFYQnRUandiTXVsc2FBMXNkWE5NbjFRdXk0YWFFUC1lZmczUXJnck8tVkNsRThxX2tKUV9adQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "301020b3f8b7"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Framer",
-      "front": "Creative",
-      "move": "Funding",
-      "detail": "$60M · $600M",
-      "title": "KERNEL Funding: $60M Series B at a $600M Valuation Led by Lightspeed",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Md2hCYjB1V04waURXZ0N4WV9BT1ZWVk8zSkFfME1pTXBzUV9NTUxqYlBIa2FlTUY3SlBUcTBJMDM1TXZwbXlySXhPMEVmVlNadGxDWDBBUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "cce6469abb80"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Runway",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "runway growth finance co-CEO buys $46,000 in common stock By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHNhd200dXIxTTRNelA4WmMxUGg4MndyWE9wMFRqeHJKMlpkc09TdWRLejVWQzFpRVd3eFhXbVF4X2w1WkN0QU9CYlR3Qnh2MUNmdnktSkpDTU83YzRpWF9GZDVkdnRuLXJ4dkxWbG51QXpfY0M1NkNhUGFFSFQxT3pNNjYwUHBKY0FweXJaR3VzSF80TEowM09KS0ZuMnB6bHY3OGMyU1hJaWF6R0huOE5sWDVUZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "f48e039a3cf7"
     }
   ],
   "items": [
+    {
+      "id": "4cf766a6bf85",
+      "title": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
+      "source": "Search Engine Journal",
+      "summary": "Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas. The post Google Ads To Pause Shopping Ads In Italy On December 16 appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T20:58:04Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "5c4996c4c36e",
+      "title": "Unified Pricing View In Google Merchant Center",
+      "url": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows \"you to evaluate your overall pricing impact at a glance without having to switch between multiple reports.\"",
+      "category": "SEO",
+      "published": "2026-12-07T20:22:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "46a2426801bf",
+      "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
+      "url": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html",
+      "source": "Search Engine Roundtable",
+      "summary": "John Mueller from Google shared an example notification his team may send a site that is blocking Google, specifically blocking Googlebot with HTTP 403 headers. I believe this would be manually sent but through Google Search Console for some sites that may not know they are…",
+      "category": "SEO",
+      "published": "2026-12-07T20:05:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "7a0b988f89ac",
+      "title": "Forget Google Zero, The Real Threat Is Discover Zero",
+      "url": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
+      "source": "Search Engine Journal",
+      "summary": "Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead. The post Forget Google Zero, The Real Threat Is Discover Zero appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T20:00:30Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "e655ecc215f8",
+      "title": "Over 50% of publishers mentioning Seer are blocking AI bots",
+      "url": "https://www.seerinteractive.com/insights/over-50-of-publishers-mentioning-seer-are-blocking-ai-bots",
+      "source": "Seer Interactive",
+      "summary": "Since this \"AI visibility stuff\" popped off, I've been pushing us to add value, no low quality listicles, no low quality us vs them pages, build real stuff that helps real readers. That paid off in organic social, brand mentions, you name it. Where this started: Sunday I do what…",
+      "category": "SEO",
+      "published": "2026-12-07T19:19:30Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "b1f54d012a91",
+      "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
+      "url": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
+      "source": "Search Engine Journal",
+      "summary": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller. The post More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T18:00:44Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "0f5793c56456",
+      "title": "Google Search Console Precision Improvements In Branded Query Classification",
+      "url": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
+      "source": "Search Engine Roundtable",
+      "summary": "You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to \"precision improvements in branded query classification\" that Google made to the Search Console performance reports. This would appear starting on December…",
+      "category": "SEO",
+      "published": "2026-12-07T17:38:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "684c1f0a74c7",
+      "title": "Google’s AI Cites YouTube Videos in More Than 4 in 10 Answers to B2B Searches. Here’s What It Picks.",
+      "url": "https://foundationinc.co/lab/youtube-ai-search/",
+      "source": "Ross Simmonds (Foundation)",
+      "summary": "Picture a buyer asking Google for the best project management tool for a 50-person agency. The AI Overview names four vendors and cites a nine-minute YouTube review from a channel with a few thousand subscribers. Instead of wading through multiple listicles or product pages, the…",
+      "category": "GEO",
+      "published": "2026-12-07T16:29:51Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "2ff5613ad3cf",
+      "title": "Bing Search Hanukkah Dreidel Game",
+      "url": "https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html",
+      "source": "Search Engine Roundtable",
+      "summary": "If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin. Google has its Menorah for the holiday and you can always ask Google to spin a dreidel but now Bing has it if you just search for Hanukkah.",
+      "category": "SEO",
+      "published": "2026-12-07T16:20:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "5dedea9d401c",
+      "title": "Becoming the Source AI Cites: How Zurich UK Made Its Insurance Expertise Machine-Readable",
+      "url": "https://wordlift.io/blog/en/zurich-uk-knowledge-graph-case-study/",
+      "source": "Andrea Volpini (WordLift)",
+      "summary": "Zurich UK worked with WordLift to build a Knowledge Graph across its customer and adviser websites. In the first weeks after go-live, AI assistants cited Zurich UK pages far more often, and organic search grew above the expected trend. The post Becoming the Source AI Cites: How…",
+      "category": "GEO",
+      "published": "2026-12-07T16:01:38Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f09b13d45b60",
+      "title": "Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?",
+      "url": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html",
+      "source": "Search Engine Roundtable",
+      "summary": "The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action, and has seen its homepage delisted from Google Search and its overall search ranking decline, along with huge traffic losses.",
+      "category": "Algorithms",
+      "published": "2026-12-07T15:52:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "11d589eff37e",
+      "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
+      "url": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
+      "source": "Search Engine Journal",
+      "summary": "Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results. The post Before You Finalize Your 2027 Search Plan, Join Us [Free Event] appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-07T15:41:51Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "ae7a80886489",
+      "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
+      "source": "Search Engine Journal",
+      "summary": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. The post 39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-07T15:00:33Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f5c745046567",
+      "title": "Daily Search Forum Recap: December 7, 2026",
+      "url": "https://www.seroundtable.com/recap-12-07-2026-42698.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Discover is now combating AI slop with alignment with search signals...",
+      "category": "SEO",
+      "published": "2026-12-07T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "fa3e9516e8d3",
       "title": "Everything we ever wanted to know about AI Clicks on Google",
@@ -1724,10 +1879,10 @@
     },
     {
       "id": "548b4d663bb7",
-      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+      "title": "Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals via @sejournal, @brookeosmundson",
       "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
       "source": "Search Engine Journal",
-      "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month appeared first on Search Engine Journal .",
+      "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals appeared first on Search Engine…",
       "category": "SEO",
       "published": "2026-12-06T21:33:11Z",
       "coverage": 1,
@@ -1851,17 +2006,6 @@
       "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-04T15:00:45Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c8d1fd07cd7b",
-      "title": "Daily Search Forum Recap: December 4, 2026",
-      "url": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Search Central Live was today in Zurich...",
-      "category": "SEO",
-      "published": "2026-12-04T15:00:00Z",
       "coverage": 1,
       "impact": 4.0
     },
@@ -4152,149 +4296,6 @@
       "published": "2026-11-23T19:20:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "af13759904dc",
-      "title": "Google Says Back Button Hijacking Policy Covers Social Visits via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-back-button-hijacking-policy-social-visits/598592/",
-      "source": "Search Engine Journal",
-      "summary": "Google says the back button hijacking policy applies to visits from social media and other channels, and that sites can keep using ad platform code. The post Google Says Back Button Hijacking Policy Covers Social Visits appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-23T18:00:23Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "daecb51eaf90",
-      "title": "Google: Connect Apps To Search In Return For Personal Responses",
-      "url": "https://www.seroundtable.com/google-personal-intelligence-push-42603.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Robby Stein, VP of Product, Google Search, posted on the Google blog A more tailored Google Search that's uniquely yours. In short, he said he wants you to \"connect more of your apps to Personal Intelligence\" so that Google AI Mode can provide a \"more tailored Google Search.\"",
-      "category": "GEO",
-      "published": "2026-11-23T17:42:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "39c2da17cef6",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google (Search)",
-      "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-      "category": "SEO",
-      "published": "2026-11-23T17:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "ef73904e0567",
-      "title": "Your website is one layer. AI search cites the whole stack",
-      "url": "https://foundationinc.co/lab/vol-319",
-      "source": "Ross Simmonds (Foundation)",
-      "summary": "Welcome back to What Matters This Week. In this edition, Ross has a new column in Search Engine Journal. It lays out the model we think B2B marketing teams need to run on going forward. The New Organic Growth Stack: Building a Presence Beyond Your Own Site for Search and AI…",
-      "category": "GEO",
-      "published": "2026-11-23T15:27:42Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "3c13d1bc443d",
-      "title": "Google Posts FAQs on Back Button Hijacking Spam",
-      "url": "https://www.seroundtable.com/google-faqs-back-button-hijacking-42601.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has added an FAQs section on the back button hijacking spam policy within the spam policies document. Currently, there are five questions and answers in this document and they include:",
-      "category": "SEO",
-      "published": "2026-11-23T15:08:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "572f9593152c",
-      "title": "The Final Ad Checklist Before BFCM – What To Fix Now & What To Leave via @sejournal, @tonyadam",
-      "url": "https://www.searchenginejournal.com/the-final-ad-checklist-before-bfcm-what-to-fix-now-what-to-leave/597701/",
-      "source": "Search Engine Journal",
-      "summary": "Keep Black Friday ads running with final checks on budgets, purchase tracking, billing, and offers before the holiday rush. The post The Final Ad Checklist Before BFCM – What To Fix Now & What To Leave appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-23T15:00:32Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "ef780afb6780",
-      "title": "Measure SEO and AI visibility together by topic: New in Semrush",
-      "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/",
-      "source": "Semrush Blog",
-      "summary": "Keywords and prompts, measured together. See which topics you own across Google and AI answers, find your gaps, and benchmark competitors.",
-      "category": "SEO",
-      "published": "2026-11-23T14:20:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "b3bd55a0c1b7",
-      "title": "AI citations to social media & UGC grew 52% on Google's AI platforms, fell 44% on ChatGPT",
-      "url": "https://www.semrush.com/blog/ai-citations-social-media-ugc/",
-      "source": "Semrush Blog",
-      "summary": "Social media and UGC content appears to play a role in AI search, but the growth of that role isn’t the same on every AI platform.",
-      "category": "GEO",
-      "published": "2026-11-23T13:42:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "436f43e5b8fa",
-      "title": "Google Publishes Guidance For Google-Agent Crawler via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/google-publishes-guidance-for-google-agent-crawler/598526/",
-      "source": "Search Engine Journal",
-      "summary": "Google explains how website owners and SEOs can identify legitimate Google-Agent requests and prevent security systems from blocking them. The post Google Publishes Guidance For Google-Agent Crawler appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-23T13:12:32Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c331f4e7db22",
-      "title": "35 AI Prompts & Examples For SEO (Updated November 2026) via @sejournal, @theshelleywalsh",
-      "url": "https://www.searchenginejournal.com/ai-prompts-examples-for-seo-2026/596734/",
-      "source": "Search Engine Journal",
-      "summary": "Use these SEO prompts with verified data, native AI tools, and connected sources to get deeper insights from tool data. The post 35 AI Prompts & Examples For SEO (Updated November 2026) appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-23T13:00:17Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "4a0c0f59751d",
-      "title": "Google AI Mode Dive Deeper Is Now Live",
-      "url": "https://www.seroundtable.com/google-ai-mode-dive-deeper-feature-live-42589.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Several weeks ago, Google announced an update to AI Mode named \"Dive deeper.\" Dive deeper makes the \"links that we show at the end of some AI responses more engaging and prominent, with image thumbnails and a more clickable design,\" Google wrote. And now it seems to be live in…",
-      "category": "GEO",
-      "published": "2026-11-23T12:51:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "cef878deb6f1",
-      "title": "Google Search Profiles With LinkedIn Support",
-      "url": "https://www.seroundtable.com/google-search-profiles-linkedin-support-42586.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has made it easier to manage your LinkedIn profile in Google Search Profiles by adding it as an option to the list of social network platforms that you can connect. Previously, Google would automatically add LinkedIn to Search Profiles on its own but now you can try to…",
-      "category": "SEO",
-      "published": "2026-11-23T12:41:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3e56c70d3abb",
-      "title": "Bing Reverting Naming AI Overviews Back To Copilot Search",
-      "url": "https://www.seroundtable.com/bing-ai-overviews-to-copilot-search-42584.html",
-      "source": "Search Engine Roundtable",
-      "summary": "A couple of months ago, Microsoft renamed the Copilot Search answer box in Bing Search to AI Overviews and has been using the AI Overviews in its blog posts and communications since. But now, Bing is also testing reverting that and going back to using Copilot Answers instead of…",
-      "category": "GEO",
-      "published": "2026-11-23T12:31:00Z",
-      "coverage": 1,
-      "impact": 7.0
     }
   ]
 }
