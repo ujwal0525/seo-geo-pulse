@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:04:44Z",
+  "updated": "2026-12-09T10:00:40Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -826,6 +826,18 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-09",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "$1M",
+      "title": "Atlas Cloud Launches $1M AI Giveback on Official Seedance, Kling and Seedream APIs",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXprVlZQMWZNZkxuWlpTVWcybXRyZnVkM0JNNV9fNllKemNfUWR3UmxydFZNZHlVZVAzaWctVDhnbkJySUZDZ2FZa295bkZ5bUcycU92dWdUY1cyZWlRV1N2TGhiSHdBcnJHYU44cy1DX08xSkhLUzBGYUZBd3FQRzVrdXpBTjltUlV3b3E3ZjBYQVYxWnYwa2tGeTZwMm80Z0EzTkRqcXdzd1ZEOEJQbVp6T3lxdGV0OUZlQkRtRQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "27b5ebd84307"
+    },
+    {
       "date": "2026-12-08",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1018,6 +1030,42 @@
       "id": "97f8cc3c743f"
     },
     {
+      "date": "2026-12-08",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 Billion",
+      "title": "Higgsfield Nears $15 Billion Valuation In New Funding Round",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnlpQjFqMWdzUThTUnhIc2lqazYtc3J2ZEJhVk9seWVaa0t2TW5fbm8yTHlCU3pPX0tVX25Qc0RLeld6bFEtdS1pcjN5aVFQWUVsSEFDam5NN1g4aVZ3M3k5UkM5SmhJeWR0LVVwQUNCcWc0N2t2N3VtNVo5OVZGUm9mWTJoRDU5b2FqNm1JdVBXcmdkRk81LQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "24f11ac582cf"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Exclusive: 11 police officers arrested in Operation \"Pika\" are released",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTYwZzlBaUpabnJDeXh1U0haanhXeHNab2hRQ3U4MFp4Sm53SXNzMmMwRGJ1ZDhkaTd3S013T1owaTZtSGZTNGdfUXJZbFdpbTJ4c2JBUDNhSTJJZG1uQUlYczQxNXV6LWZoWUFKOTZrOXVvQi0xdThYVFp0SWpUWFhfUWVhanFSRHJoTXc1NnZjUUVkTG5XN3I4RkQzRHNYNkg3SFNGRmlWNzl1Y1dua19R?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6ac1308bb76d"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Canva",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Canva Launches Cora AI Assistant After Costly AI Rollout Pause: how 9 outlets framed it",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU2xHRTlNQlUwUlJ1Yk9VYU5XUDRfeUJWMU1HS2k0VWpDRXFvQ1ZuczU2b0JEbEhaYmowM29UUGVDTmhQWHJfdWhMeEZ0aFA2X0UtX3IyRXM1eEZGSlpOeGhXYlJTclBhLVRRTFBiMUFnQVhCMV9CbDJmZUp5UW00MVpzQUViSlFHTXIweUsyZmZTalVoS0ZHMEhpWHZIWE01bHR3NjVSSF9XQ3A3T3RYSXprbi1yOERLa2VwT0thcDhjeGd4Wm10Zk5Yb3FZQ2tGN1E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "82d5046168b6"
+    },
+    {
       "date": "2026-12-07",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1064,18 +1112,6 @@
       "source": "Google News",
       "curated": false,
       "id": "d969099d25b6"
-    },
-    {
-      "date": "2026-12-07",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15bn",
-      "title": "Higgsfield Nears $15bn Valuation in New Funding",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLXBLTlU3dk5NSkVCaTVTSGM2WWhMNnl6TE1rZ05lS0JWbUVYQ2E5RUJEanVIU2g2ZUtuQmRFS2pPY0J3NDdqZGxtRExBV1NxcU85dWNYbk9ROXhyRVVHd2lMMWxOZlZvdkVaaTRISG5jbmFWTkJ3U21TXzViTkF3Uw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1a4a2b9c8cb8"
     },
     {
       "date": "2026-12-07",
@@ -1184,6 +1220,18 @@
       "source": "Google News",
       "curated": false,
       "id": "070c0d6d9a6c"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Leonardo AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Omnicom Hones Microseries Skills, Launches TikTok Challenge 12/08/2026",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRUFnLU9GZEd1cFlvUzhVampFMFpfSG4ydGlzZjEyTkRGY1VnNUxzZEdjUUp2bWlzU3F2aVlKcXZUZFlzUWhiOWZyQzF3bEE5NUtZQkVPQldza2lfWG1uQnlGYUJPMWk1OHNFcEpzWEQwX3l5d1BQN0x2Rnh2S2lSTEh5MU5Dd2ZEemwzbkdNMVJ2TnJFbTVNVWRZNTdoLW5wODNKbEUwLVoxTmJTU2NYSEp3NlF0NVZ2bWxhUG1EUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "3ffceca12e6d"
     },
     {
       "date": "2026-12-06",
@@ -1496,57 +1544,97 @@
       "source": "Google News",
       "curated": false,
       "id": "f16fd820a74b"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs and Graswald AI launched TEXT...",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0FtYlhGeTAzdVBDMXNHS0tnMlZuQklHcWpjRkRRQ1FvQllhRFRvMkkxbHBQek5RYUlaY3c1RlFEZXpDVnVnUVhxUVlsck5NcW1FTERmYTJHcU1jbXdQVFZBSldUS3ZJbUxqaXZIUzVOUXAwYnNRcWxVc3VJNXBJRmc1WjZKWjRuWFE1NXdYbW0yUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "af16220218bf"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Graswald AI launches TEXTUR 1 to preserve garment details in AI fashion images",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHZjN0dXT1JrZWRqd3FjOF9OaUltNGlOZGl3b1ZBNWpPcy1WYUR0Z3BWQ2ZuY0hBSUsxOUJ1dkdHczdlbTVmaF9IVG1fS05zMDloOWxKb01mX1VjS1hsNFYtSzV5VTN5c3FrM1VQMWlFT2tBM2lIbEY5dFdfTVhXLXBoU3FFWGRNMWlUekpfVzNCNDYzd0wxWHJXUFJKcDRHSUgyQ2lna05DazRzQ2t4YXBB?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "568bbd9ea814"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Graswald AI Launches TEXTUR 1 Fashion Image Model",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzNLZHFlR2t0VTNaa29INlZ4VEdXMkNFLU1EYjZwZVBrV194N3FVOXFpdzY4ZDdCU0psMS1HQXB4d1MzN0hxUXdtNjFXOUFqa3V6WFV3ekk4REhqREF2S3dhejE4N1l5a0lKRERpM1dTYTNOSlJabS1UWXJCalBvRWVWREtQa3FGd0d3bzEtbmJFdw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "bdf170855654"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Getty Images",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Getty Images Unveils its 2026 Year in Review, Highlighting the Visual Stories That Defined the Year",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0NYYWRQcEdmVm9hbUlFV0pZdkI3OGZnaUQzLTh6cENSNURYQWY1ZVpPZXYyaEhRVkpFMlRZSFBEblYzR2ZpaEVTMWJrQ20zbTBkQWVXR3h2eTJvQkdZbjlyVGFEaklydk9DRHZVMkhoS0tMZndMelJVYi1oX1d5QXlYNFRkN2hkb2lucl94VHBGRkc3cnBVZUFsaUhncTRUY1E?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "de03884a5f41"
     }
   ],
   "items": [
+    {
+      "id": "f1a739f76f3f",
+      "title": "How people searched in new ways in 2026",
+      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+      "source": "Google (Search)",
+      "summary": "Google icons in a blurred green, blue, and pink gradient",
+      "category": "SEO",
+      "published": "2026-12-09T08:01:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "db21ea1ea41c",
+      "title": "Year in Search 2026: Explore this year’s top trending searches.",
+      "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+      "source": "Google (Search)",
+      "summary": "Google's 2026 Year in Search reveals the top trending queries, from global sports moments to viral questions.",
+      "category": "SEO",
+      "published": "2026-12-09T08:01:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "e1b0bf881616",
+      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+      "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+      "source": "Search Engine Journal",
+      "summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. The post AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-09T06:00:43Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "182453001a73",
+      "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+      "source": "Search Engine Journal",
+      "summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time. The post Google Tests Ads For Early Research Questions In Search appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-08T23:05:08Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "98859553e456",
+      "title": "Entity linking and entity resolution APIs, compared",
+      "url": "https://wordlift.io/blog/en/entity-linking-apis-compared/",
+      "source": "Andrea Volpini (WordLift)",
+      "summary": "resolve() vs Google, Dandelion, Entity-Fishing and Wikidata search on VoxEL, five languages: who links the most names right, and where we lose. The post Entity linking and entity resolution APIs, compared appeared first on WordLift Blog .",
+      "category": "SEO",
+      "published": "2026-12-08T21:30:11Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "9f79c0b4d66c",
+      "title": "GEO Requires Marketing Collaboration More Than SEO. Who's Leading That?",
+      "url": "https://www.seerinteractive.com/insights/pm-on-geo-roadmaps",
+      "source": "Seer Interactive",
+      "summary": "TL;DR I bet your GEO roadmaps are stalling and you have to collaborate with more people than ever to create sustainable change. Are you starting to feel more like a project manager than a search engine optimizer?",
+      "category": "GEO",
+      "published": "2026-12-08T20:20:24Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "71ad883af2ef",
+      "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
+      "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is \"reinventing the advertising experience\" within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge & Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, Brainstorm at Fortune…",
+      "category": "SEO",
+      "published": "2026-12-08T20:15:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "e9bb84032a5c",
+      "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
+      "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+      "source": "Search Engine Journal",
+      "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post How Did My 2026 SEO (AEO/GEO) Predictions Age? appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-08T20:00:27Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "8ff7e40b471c",
       "title": "How to Get Cited by ChatGPT (Based on Our Data)",
@@ -1568,6 +1656,17 @@
       "published": "2026-12-08T18:00:40Z",
       "coverage": 1,
       "impact": 3.0
+    },
+    {
+      "id": "32a73805d662",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "category": "SEO",
+      "published": "2026-12-08T18:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
     },
     {
       "id": "b0ff76d9700e",
@@ -4197,105 +4296,6 @@
       "published": "2026-11-24T15:10:30Z",
       "coverage": 1,
       "impact": 8.0
-    },
-    {
-      "id": "685f8327050b",
-      "title": "WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/",
-      "source": "Search Engine Journal",
-      "summary": "WordPress fell to 38.4% of all websites as the share with no detected CMS rose to 33.0%. The post WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-24T15:00:28Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "ef1f2233cb1d",
-      "title": "How Does Google Get Its Information? 7 Ways (2026)",
-      "url": "https://ahrefs.com/blog/how-google-gets-information/",
-      "source": "Ahrefs Blog",
-      "summary": "That’s true, but it’s only part of the answer. Google search gets its information in seven main ways: Below, I’ll show you how each one works, with proof, and what you can do (if anything) to influence it. Back in … Read more ›",
-      "category": "SEO",
-      "published": "2026-11-24T14:28:11Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "b0f59805e7e1",
-      "title": "Google November 2026 Core Update Has Completed Rolling Out - What Happened?",
-      "url": "https://www.seroundtable.com/google-november-2026-core-update-done-42571.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google's November 2026 broad core update has officially completed rolling out. Google updated the Search Status Dashboard to document the rollout completed on November 24, 2026 at 9:03 am ET. The rollout took 14 days, and here is what we have documented about this update so far.",
-      "category": "Algorithms",
-      "published": "2026-11-24T14:10:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "267279c771f8",
-      "title": "PoolDPP-MAP cuts near-duplicate prompts by 89% in app.dejan.ai using Gemini embeddings and Decision 1",
-      "url": "https://dejan.ai/blog/pooldpp-map-diverse-sampling-gemini-embeddings-decision-1/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "Oversampling with PoolDPP-MAP, gemini-embedding-2, and gemini-decision-1 cut near-duplicate prompts from 38 to 4 across three input modes in app.dejan.ai while raising mean quality to 0.9418.",
-      "category": "GEO",
-      "published": "2026-11-24T13:45:07Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "07713995fef3",
-      "title": "Bing’s AI Cites Support Pages, PDFs & Staff Bios – 883,313 Citations Analyzed via @sejournal, @dodgejd",
-      "url": "https://www.searchenginejournal.com/what-bings-ai-actually-cites-883000-citations-analyzed/595708/",
-      "source": "Search Engine Journal",
-      "summary": "An analysis of 883,000 Bing AI citations shows overlooked PDFs, app pages, and support content earn citations and deserve a place in content audits. The post Bing’s AI Cites Support Pages, PDFs & Staff Bios – 883,313 Citations Analyzed appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-24T13:00:08Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "3c6728c1bfd1",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "category": "GEO",
-      "published": "2026-11-24T13:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "23431de6c1da",
-      "title": "Bing AI Generated Answer - Different From AI Overviews/Copilot Search",
-      "url": "https://www.seroundtable.com/bing-ai-generated-answer-42598.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft Bing is testing a new flavor of AI-generated answers that are labeled \"AI-Generated answer\" and seem to be different from the Bing AI Overviews and Copilot Search boxes.",
-      "category": "GEO",
-      "published": "2026-11-24T12:51:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "c0f9edadef93",
-      "title": "Google Business Profiles Appeals Simplified Into A Single Form",
-      "url": "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has updated the appeals form in Google Business Profiles to a single form, replacing the previous multi-step workflow. This makes the process of submitting an appeal faster and simpler.",
-      "category": "SEO",
-      "published": "2026-11-24T12:41:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "58155c5551f5",
-      "title": "Google: People Don't Just Want AI, They Want AI & The Web",
-      "url": "https://www.seroundtable.com/google-people-want-ai-and-web-42602.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Elizabeth Reid, VP of Search at Google, was interviewed again and in this interview, she said that Google sees that \"people don't want purely AI, they want AI and the web.\" She then goes on to explain this with examples of how some websites are easily replaceable with AI, while…",
-      "category": "SEO",
-      "published": "2026-11-24T12:31:00Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
