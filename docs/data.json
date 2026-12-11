@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:18:13Z",
+  "updated": "2026-12-11T10:00:13Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -32,6 +32,26 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "54cbeeb3839d"
+    },
+    {
+      "date": "2026-12-10",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "22b9323d6918"
+    },
+    {
+      "date": "2026-12-10",
+      "family": "model",
+      "platform": "Gemini",
+      "title": "Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "81131fbcf220"
     },
     {
       "date": "2026-12-09",
@@ -802,29 +822,33 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "fa9ea4e0d9ca"
-    },
-    {
-      "date": "2026-10-23",
-      "family": "model",
-      "platform": "Gemini",
-      "title": "Google Universal Cart In Search Is Live, Yep",
-      "url": "https://www.seroundtable.com/google-universal-cart-in-search-is-live-42349.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "f624d7177d2c"
-    },
-    {
-      "date": "2026-10-22",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-      "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "c2e7f4ff24f2"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-11",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "FLUX image lab Black Forest Labs buys mimic, whose robots already work at Audi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTNMTjg4Rnl3LVY1cEt4QmlhUEprRkpCc1pPRl95dVBwOXUtVzdIdzMxcEc0cmJkLXJxMGJxXzBabGdyaEc0MVh5T2F1NDM4M3pPdko0Rk5LenVmQThGV25faEIyQThoQWhuOU1Lc2l6SVNOVzVyVlh0RU1xNmN0TlkyWkFhdElXazZXTXB3MUZJV3R5T2ExQ19jTmpfcDQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "f3df7b5636ef"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs Releases Flung 8B Language Model for Parallel Text",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Wem9tR0g1M0Z4NHJRVVFuVjhEck5pVXRDdnVtZF9Wdi1wTWM2ZjBHM2RyYVV1Z29NMzZKYmMwVHl5RXpreDB4eHl2VF9KaFp5RWV5UXVHV0Y5aDA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "51bc8b8311cd"
+    },
     {
       "date": "2026-12-10",
       "company": "Ideogram",
@@ -1246,6 +1270,114 @@
       "id": "a7ccfa337e61"
     },
     {
+      "date": "2026-12-10",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Midjourney V9 launches with live previews, 4K upscaling and a thinking mode",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aS2RqdHczWW9uNnpLOUtuT1Bxc3EyOE5WUUZrWWJXTXBHRE9ZcDV6aVJjRjhCX0RMZWVn?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "ad6c08e68665"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Runway",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ICE Barbie Debuts Dramatic New Cowgirl Look on Runway",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkpxMDJLZEN6dlRWcHJ6dVE0d0tjMkw4YVM3dWVCTXhDMnpSX0VhVFp6bU9NeWpHMDZoT2V6TUJtNG51dzUzNGFZXzdORHlmWnB6Q0FjWGtqWHJkOXZSazMxTmJJanNYTE5VRTNaQzdVRHN4c25VR1JsUDJseUQ3MUtKLXRWcU9fMDZTUlJEcXo2UFN3eFFWamYtVQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "91b6d6895dae"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Stability AI",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$250 billion",
+      "title": "DeepSeek AI weighs $250 billion IPO valuation for Shanghai listing",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWRwWHp6RGRYdUVnaEQ2WDJxaTlIZnBMVTB2bWRPb2RBMUN3RjFFS3U5NUFRRTVZSnVKaWx5THoxNFoxSjZDTE9iQkJFeHdkYTJkdjFYVzgxUGdqSFNsX2Y0TkpVOF9uMWZJdU96ZzA1QXNINVJ2THhRa0JfTzRxVWM3WFJSaGhXRi16dFRoTW80aGtlbV9mYWF6aVktYndGWG9IS1FQY1otRHPSAacBQVVfeXFMTW5QR3RfNERaTzRILXVyNlR2MnNMenZkYlN2c3dtdmpFZjR0ai1GVm5SUEtsVzd5Q3BESXV4UlRPOHdweFBaN0RjX1JiTmlfcUpsVGVPN0FWbHhVejU1UkJCa0Vud2lxZlB4Rkw3bTBmVGhWT2ZpdTJSUXQwT2hyQmQyMjVicTc2Qk9QbmxqTmtrUDU1cHdLZlRPd3Nya2E5eDNxQlIyR0E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "d824c5c0ee09"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Introducing Black Forest Labs Robotics",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yQWViaFRDU0E0clM0OEY2WGZ1TEdidW14VzVJaUhCZUhMejZhcHhwVm0wdWVwek5mOVVTLUVRaVVST1ZYc0cwMVdLQmxkRk9NMXdYVTNYYlRPcnJMaW9lR2NQRVBlV2pVSXMzWGI5UQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "698975a911f9"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnU1OHVWTjdBNFVMcW1ITUg2ZDJIY0R2Mk8tVjE5S1FwTENoNTRtR1FibVpKNllna01LQkJaYldaT1NmLWMtSnlxTnpnbXRNOTRxbHRtaWpaSXFBVWlobTgwcFNhZGpvcTd2Q0pnT3N5Nk1uaUZmMk1SWksxM3lieTJJQ3RfRjloby05RTRvUk1nVlpJZE1ER1huNnViTXVZbzgtRHptWXBoRGZEbGllcGtvbjRiNGJmN0xIdG0xdHAzUG5vN0VjeHJhWk0?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1df3790555fb"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs launches Flung 8B for text generation",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVBqZkhRTlBKQTZuc0UwWnlFVmVPaWhSd2pLclBlQU9GYllyeXZHVVhZaUg2YnlMS2Uxd2tQcmpkMjNXa1VpNndhOHpPa2hPZ3NoN1ZpUTFpcGtzbmFPcUlSZkphaWZpbHRnb3R4dXIzU05NYmxJWVhqYnNrdEQ0YjRYRGxINDM2aUlVRENOTHhBZw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "33375d38dbd5"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Black Forest Labs Mimic Acquisition: Robotics Plans",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXF0em5oQXFEcHFLWWVtRUFCWXpkaDF1QTFSZE4xRWtoX2JPWUF0Ulk5bHJrdUxlblhFV0tvZHJDTjJCQWd4RV9NVUZBNkJhQjgtS291TE1OV28wTnpWcmdQNzV4MGZZdEpzLW1LU2NUX3ZZampzeVpRUmdMbHlWc3dYWDVvUHI0eHdZZVVFQ1c?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "eaf5cc663085"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs, maker of FLUX, releases FLUNG 8B, a language model that writes and revises 128 tokens at once",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDRGs4QmJzT2YtNGIxMFU5bG9xWFBBaTZ6ZXRQMnlaVkZHQUlJMFEwNUFLdUZnT25jQUVpZDlJRVhoZEZhREl0YWkwUU9meTFhS2hLZEVYaFhZZGg3T0R3Q2JGWXZKV3pPRjlBeVA2SHFOSWVz?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "e442bf10489c"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Kling AI Partners With Evolutionary Films on Animated Feature ‘Minibots,’ Unveils Filmmaker Initiative at Cannes Market",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02OFczSjJoT0VSajE5dzRDSVpSU01CLWR0SGxEbFliNlNPMVlySktzN1RKX2dVMnFnNXVsQ29pY3BXa2V0R2tUVGVNb29rT0JoY0w4?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b3b8441c0d13"
+    },
+    {
       "date": "2026-12-09",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1412,141 +1544,53 @@
       "source": "Google News",
       "curated": false,
       "id": "984a0012aa90"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Shutterstock",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Shutterstock, Inc. Launches New AI Data Platform",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY21mNW1RZ0pqMVVFMzV1S3lSOWY1S2p1X2piMG4zbVNlSlJfb21OcXdwV0ZfRHMzNG5sbU01XzRpQUYybHJxQ2cxY0VNMzFNbTUwdjM3TTE0Mk1QQlBFOGpYeGxWbXRiWnBDbjVsWjhyNmNsczFsZ044eWVvNVNFWUgwYmUxQUlGSGZSSUtQWXNBRkVIVkNPMDg5MEo0bU1M?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "8794e07a79c6"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva Unveils Cora: The Revolutionary AI That Transforms Creative Work",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHJoclBHbC1LZ21EV2pFYl9od2lGa29iUGFHUFdXdnBxdGZ5Z010Rm5GMkx0MXYzOUVaeVdTb3FMdUswVHRuOWEtVGNtM1ZidGRyWHpvdzV2NVVuT0tETG5YeURVY21zY3pPdDdrTlUyUHB5Q1BzamJ2OUp0d0ZXTno4ZnNlYkNwLWFvRzZBV2JZYnpiOE1CZ3YtX2hjdw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "245f668f980a"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva launches Cora, a conversational AI that orchestrates end-to-end visual design projects",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXd5aXY4X3dpRGlaUjVqMGRYdVlQM1BYZFdNcjUxQ1VNLXBUZjRycVBmODREYjZvS3hGY1R2ZU5hNzlCOHl6SHZKaVVaai1GNm9TcGV1RDhsUmJDTkJjaHBkSVZLUi00UlZsNk5NNVJvblcyZHRSeGVJa1o3Y3NFQ0hCUFFELWlsd1hSLTRIcmtoUFBFOFRZUEYzM000ZXFZUW1TMHpZZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "74cc413246d6"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva Launches Cora, a New AI Design Agent That Can Build Entire Projects",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNF9QVWdrVEF6QVdIYXU0TkFrU0hDV19CZlpOX0UydHNRYTRvVktMUzNNNDR6blltbmVUc1pDTXBZaUh0QmQ1TXBDZXRlV2ZVTkRFeERxbXBneE0tS2dxMUhyMDQ2V045eGdwS0hoSzRWck9GN3dHZEh6RmtGQ2gxQ3NhYURtUlVWVlM4WjNMWmlScDlLOEZyTGNRNVhqV29vbFJqcjBpSDRmUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "35c7d819d09d"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva introduces Cora, a new creative assistant that manages projects from start to finish",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CN1VqX0ZJNGlOcDl0cTVrV0FJZXZIdkl2R3N5OGppRVZ6R2ozaUw2WFJ0aVpFa2Z3ajVnVVBjak5XNlBGdlM4OHY3bzdFMG9kaVZRN2stMjZQZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d48bb1cff994"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "CorelDRAW",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Caldera Launches PrimeCenter 5.3 to Help Print Providers Simplify Repeat Production",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkw3dHhKZG5SeV9vWm04QUFzbnplaVk1SWU3TS1kU2JyTURMcWhPU0RrblJXZi11LW94SkxmZmhfTGJ5SGxZTkFNRGIxTmpydW5KNWk4aloyUDRjR3UwZFpvaWNTekgwZm9sWkJoaExvcXhFaG9wcGw0b2w4YTBJOHlNSXRqTHhSb3hHWnhhSzdQR2NuNjczOQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "0754ecdfacae"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15B",
-      "title": "Higgsfield Nears $15B Valuation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTZmeE1vbnBRUlZIZ3VqZHpGczRMUkxsRUZHeUdIbml0Z3czZ1VFSk50U2I2R0N3LVMtMEM4NXFFRWdKZmU4R1k1aUFjZlEzNzFsdnd4NUZFdG9yOUdFYU5JOXlST3RXNDNrcVRhYVJwWmgwSml2X3hVRU5XcWYzNjFGZUNoVDlkbGl5NWFINTk?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "7508507c81ac"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "source": "TechCrunch",
-      "curated": false,
-      "id": "41640f203db3"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva unveils 'breakthrough' new AI assistant – but can it turn the company around after a 'profoundly difficult' year?",
-      "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
-      "source": "Creative Bloq",
-      "curated": false,
-      "id": "f98f127ab867"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Freepik",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Nexo Ventures Seeks Acquisitions of Crypto Companies Facing Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0gySE1uWC1LY0J0amlpdmFZamd1VnAtYTNfbWdVd2FHSVBJVEhBNEoxVjIxMDRsekVGTER0Tmp0MEFRQWxnTmFYYlVUR0FsWG5xV0puNmVvQ1I4dW1fRVF5MVNrbXF0ci1ad2tFRUpHVkxiZ3h4VngzdFYwNHY5aEp5aVpzMWxnZlhNddIBkgFBVV95cUxOM2g1YWZsRVpUbUNlV2NqNG5NeEdiTWx2Rlk4YXY4S1E1WTc3VVhMYVkzYnB3eVFPTVlpQmtmQldZQmIwUW4yZk1SdXVkUEZ5RHV2OXJZS3dDMk1sWFZqZVZHMVM5enRhaWVhbFZYUkI1S2N4QVpZeXJTUXhhSEdRd1JPSENtY3QzSGxLQTdiQ0FHdw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "46ac45ebdd4a"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 Billion",
-      "title": "Higgsfield Valuation Hits $15 Billion, Surpasses Paradigm Amid Shrinking Crypto Startup Window Period",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Pak1uaVVYMHJYM21EaW9wMmlpdDFScTR0MUJxS0xkQjNFUGhfQUpCZkVHVGJnLWE5SDA5TVZHLTE3ZS1saTJ5Zk9hYU1hWVdUVzZJ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "ba5b0352afb2"
     }
   ],
   "items": [
+    {
+      "id": "80f9186dfc6a",
+      "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "source": "Search Engine Journal",
+      "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-11T08:00:31Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "027ce5eb2db1",
+      "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+      "source": "Search Engine Journal",
+      "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base. The post SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-11T06:30:40Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "f6de6a21cfb0",
+      "title": "Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
+      "source": "Search Engine Journal",
+      "summary": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-11T05:05:47Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "064f61eaf91f",
+      "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
+      "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max…",
+      "category": "GEO",
+      "published": "2026-12-10T23:54:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "79cdbef9a146",
       "title": "5 ways to increase your website authority",
@@ -1559,11 +1603,33 @@
       "impact": 2.0
     },
     {
+      "id": "060b0191c5da",
+      "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google announced that the Search Console Generative AI metrics in the performance reports are now available within Google Analytics. \"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics,\"…",
+      "category": "GEO",
+      "published": "2026-12-10T20:10:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "533c5bcc5784",
+      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
+      "url": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
+      "source": "Search Engine Journal",
+      "summary": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search. The post 11 Common Robots.txt Issues And How To Fix Them appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-10T20:00:09Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
       "id": "5e52cbf09790",
-      "title": "Google Lets Gemini In Chrome Apply Saved Skills On Its Own via @sejournal, @MattGSouthern",
+      "title": "Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
       "source": "Search Engine Journal",
-      "summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. The post Google Lets Gemini In Chrome Apply Saved Skills On Its Own appeared first on Search Engine Journal .",
+      "summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. The post Gemini In Chrome Skills Add Reference Files And Automatic Use appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-10T18:00:19Z",
       "coverage": 1,
@@ -1812,6 +1878,17 @@
       "impact": 4.0
     },
     {
+      "id": "869e6acd58c4",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "category": "SEO",
+      "published": "2026-12-10T12:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "b0b1a35cf10c",
       "title": "Everything Old in SEO Is New Again",
       "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
@@ -1821,6 +1898,17 @@
       "published": "2026-12-10T11:02:55Z",
       "coverage": 1,
       "impact": 3.0
+    },
+    {
+      "id": "f21ee4ef23ad",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "category": "GEO",
+      "published": "2026-12-10T08:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
     },
     {
       "id": "b7be902792c8",
@@ -4208,94 +4296,6 @@
       "published": "2026-11-27T19:57:15Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "83b645b47633",
-      "title": "Google On When To Fix 404 Errors & Updates 404 & Sitemaps Docs",
-      "url": "https://www.seroundtable.com/google-404-and-sitemaps-docs-42634.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google just pushed an update to its troubleshooting Google Search crawling errors help document and the what is a sitemap help document. The biggest change is that Google explains whether to fix 404 errors in Search Console or not. But there are other changes in these documents…",
-      "category": "SEO",
-      "published": "2026-11-27T17:12:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "25001fcbba1a",
-      "title": "16 best competitor analysis tools for 2027 (compared)",
-      "url": "https://www.semrush.com/blog/competitor-analysis-tools/",
-      "source": "Semrush Blog",
-      "summary": "Compare 16 competitor analysis tools for SEO, AI visibility, social media, and more, with starting prices and free options.",
-      "category": "SEO",
-      "published": "2026-11-27T15:14:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "923015b42821",
-      "title": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
-      "source": "Search Engine Journal",
-      "summary": "Paid search may be booking sales that AI assistants created. The IAB’s new blueprint sets evidence, with four steps to test it in Google Ads. The post Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-27T15:00:17Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "ed1f5424115b",
-      "title": "Search News Buzz Video Recap: Google November Core Update, December Core Preannounced, Search Ranking Hub, Google StarSearch & Search Ad News",
-      "url": "https://www.seroundtable.com/video-11-2273-2026-42627.html",
-      "source": "Search Engine Roundtable",
-      "summary": "This week, we covered the completion of the Google November 2026 core update and then were hit by a surprise, preannounced Google December 2026 core update; no, it is not live yet. Google launched a new search ranking hub....",
-      "category": "Algorithms",
-      "published": "2026-11-27T13:01:00Z",
-      "coverage": 2,
-      "impact": 10.0
-    },
-    {
-      "id": "015651e51085",
-      "title": "B2B Podcasts Reach Buyers Search Can’t – Where Most Shows Go Wrong",
-      "url": "https://www.searchenginejournal.com/b2b-podcast-growth-channel-search-cant-replace/596484/",
-      "source": "Search Engine Journal",
-      "summary": "HubSpot's revenue grew as its blog traffic fell 80%. Here's how B2B podcasts help buyers notice, hear, trust, and name you, and where shows fail. The post B2B Podcasts Reach Buyers Search Can’t – Where Most Shows Go Wrong appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-27T13:00:41Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "e5f20fc2afe2",
-      "title": "Bing AI Mode Ads Blending More With Organic Results",
-      "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft Advertising is making it harder to distinguish ads in Bing AI Mode results from organic results. Microsoft has a very long history of making it hard to understand what is an advertisement versus what is an organic listing in its search results, so you can expect them…",
-      "category": "GEO",
-      "published": "2026-11-27T12:51:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "c9f8125b34ed",
-      "title": "Google AI Mode Image Results Ask A Follow Up Button",
-      "url": "https://www.seroundtable.com/google-ai-mode-images-ask-a-follow-up-42622.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google AI Mode now lets you Ask a follow up question on image results, after you click on the image and see the image on the right side image pane. I see two variations of this, including \"Ask a follow-up\" that has an animated Google ring around the button and a \"Ask about this…",
-      "category": "GEO",
-      "published": "2026-11-27T12:41:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "38afb7225cac",
-      "title": "Google AI Mode Gains Multiple Image Uploads",
-      "url": "https://www.seroundtable.com/google-ai-mode-multiple-images-42620.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google AI Mode now lets you snap multiple photos or upload multiple images for one query. Similar to what we saw with the image collections AI Mode feature, you can now attach up to 10 images to an AI Mode query and Google will respond taking into consideration all the images.",
-      "category": "GEO",
-      "published": "2026-11-27T12:31:00Z",
-      "coverage": 1,
-      "impact": 6.0
     }
   ]
 }
