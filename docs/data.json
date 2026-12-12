@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:16:54Z",
+  "updated": "2026-12-12T23:45:00Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-12",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "8006202efac0"
+    },
     {
       "date": "2026-12-11",
       "family": "engine",
@@ -812,16 +822,6 @@
       "source": "OpenAI",
       "curated": false,
       "id": "493dcde933e9"
-    },
-    {
-      "date": "2026-10-26",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "ChatGPT Ads With Learn More Arrow Link; Some Served Through Amazon DSP",
-      "url": "https://www.seroundtable.com/chatgpt-ads-learn-more-amazon-dsp-42371.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "b328b851e9a4"
     }
   ],
   "competitors": [
@@ -836,6 +836,30 @@
       "source": "Google News",
       "curated": false,
       "id": "187252eb5602"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Midjourney V9 Launches: 4K Upscaling, Image Previews While You Type and More",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11MEN5aXZscnJwMmRXTHZHOFpIeXFuMzFHcDl0NGJWX2NucHMzMklRLUhGTzc5NHpQWnZVSkk1dXpZZ0xDOG9zT2laTmZ6NE5yWUJ2RzJpalZaSk9sZk1uTllyU3Q0bnhBUV9ZZkI1Z2twajQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8227245ea2d6"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "53a8c996b360"
     },
     {
       "date": "2026-12-11",
@@ -920,6 +944,54 @@
       "source": "Google News",
       "curated": false,
       "id": "6f5e971130c0"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Krea",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Hedra Launches Autonomous Post-Training, Inference Platform for Real-World AI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDFNeDlJS2sxOWFERjNDVDU1UHVDRm0tWmZCdVpxMFRpbHNtOFNtMmNHTnlxS1F5NWx6U3J4SFU0bC12bjZGci1SbGxYR2JTeXVOT1dTSUljQzRDa2gzd1I0dDN2YjBkN0RFV1JTc0ZpQi1sQzhaNGhtM2RGbV84M1NlY05TUmZrcXVZZy1GUWVTSnpyY2htWVdOdk0wNHNCQzBVbkh5TmVTRXQzU2hDcFJB?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "387557b34876"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs Releases Its First Language Model, Flung 8B",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGpHNTFiVTI4S0N1YTh5cVBxZ2JGZjFvdkc3czFxdUtqMkZFTEVMUWQ5c1M2dHpzNUxZcXJoU1ZaUkJrWUk0QzlUb05rQUpNaWhJWm1hR0ZXb3N1NlpVN2NndGpNT2dFbHl0S0FFOVBOOFhQN0NjVDQ5amo2UUtsN2JoaWtLRU1pUjFZamFRakpsWDE2ekhFQkVQMA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "db62c56b634e"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Black Forest Labs Launches FLUX 3.1 Video, Tops Design Arena Rankings",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTnVaelA2OENHOWxZZ19GOUxqdmFSdDkyX2c5TEI1WGZfVXRpNGtRQ1AzN096R2gyenVXVlJwX2loUW5WLXRoYU95ekItTEI4Q3ViT0Q3WWdBWjRSaWl5Rl8zZEMwWlJacUZCRVUzcWRieG9qbVlZdWRhLUVlU1N0S0JSR3lFMFhEaXI3RXJxSERNbkp4Q3JTZw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "e8df814e61ae"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "0e1dbbc8d037"
     },
     {
       "date": "2026-12-10",
@@ -1472,81 +1544,20 @@
       "source": "Google News",
       "curated": false,
       "id": "37186f4a2f05"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "$1M",
-      "title": "Atlas Cloud Launches $1M AI Giveback on Official Seedance, Kling and Seedream APIs",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXprVlZQMWZNZkxuWlpTVWcybXRyZnVkM0JNNV9fNllKemNfUWR3UmxydFZNZHlVZVAzaWctVDhnbkJySUZDZ2FZa295bkZ5bUcycU92dWdUY1cyZWlRV1N2TGhiSHdBcnJHYU44cy1DX08xSkhLUzBGYUZBd3FQRzVrdXpBTjltUlV3b3E3ZjBYQVYxWnYwa2tGeTZwMm80Z0EzTkRqcXdzd1ZEOEJQbVp6T3lxdGV0OUZlQkRtRQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "27b5ebd84307"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Descript",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$60 million",
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-      "source": "TechCrunch",
-      "curated": false,
-      "id": "e454a88f786e"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 Billion",
-      "title": "Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn’t Just on Video",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGhMUjAxcmd6Q0NXbkpad3JkMjFxdjZacm55S3M0eUdzOEROMDNWck9vUUJycllPRHRobjZiZlNDWGVqNk1EbXR1Z0l4WHhvdjF0RTBWTEJBVTVYVFRqb3k0cTR3NTBQeGJGNFd5anJ3MllSc2ZLUXBKQkhTNXVUTm1GM2w0WktEel9VdU9rNjJzWnJQZ3BLSjB3?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "cff3ca882ae2"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$45M",
-      "title": "Early Higgsfield investor Scale Asia Ventures closes $45M fund to take Silicon Valley seed startups to Japan and Korea",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iVnJ6MHQzbmpaUFQ4SUZ2QnZQVG1jZVZFWVo2d3JZcXFCUFNVaWZvbDZ0VjNDTWljbk1ORUg1ZE5XRmVFN2stRzludm4zajQzMWxVTGIyZHVJazZVcXo4N182cThZMWhqM3B2dGlTa0xKdzg3R2c?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "e837e9fcb13a"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 Billion",
-      "title": "Kazakhstan-Linked AI Startup Nears $15 Billion Valuation, Bloomberg Reports",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFk0QkVkSnE2M0VGS3ByZk1sV0VPdzFuMUgzQVhaWXlOdXpmSkpaY1RiWklCTFg3Q1NjUTU1cU9YdXJjYjB5WDR0Wm9fd0ZKT2VsaEd0R2xGRHV2a3R4cnBZNVRuM0dma2U2Z3R4dmdOa095VjZieWp1LWhkanFudnNjM1k2NDBMZ21kVFc3ZmtJLUF4bGVjMzFyb1pybWFWMldYOHpIV0o3WFdKenBLQ3M4a1dlVkNl?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "67c87a74d471"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 billion",
-      "title": "Higgsfield, with engineers in Kazakhstan, eyes $15 billion valuation",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0MyaWlTeXVRZU5vNEZDdno4U2U5aDg3Z0g4b0NXUlRSbnlrTVZxSGtpdTNlUVBpQkFBQkRBY0F3cnBhT1pETkU3N2Y3bEUzSmNTNEdNc3hkdlhhNVByeTVrTlFtcUJITkpwMTF1d2wtVndwRHdxQmpBV01zOFBEbTl6TlVmdXpqNkh0dV96TWZseE5WWUtfdWxQaw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d70922072a43"
     }
   ],
   "items": [
+    {
+      "id": "81510e314c4d",
+      "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
+      "source": "Search Engine Journal",
+      "summary": "A spam update finished fast, year-end figures show longer queries, and new slides cover Discover's AI slop signals. The post Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-12T13:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
     {
       "id": "13280a928471",
       "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
@@ -1722,6 +1733,17 @@
       "published": "2026-12-11T08:00:31Z",
       "coverage": 1,
       "impact": 8.0
+    },
+    {
+      "id": "352b6729a12a",
+      "title": "How to Analyze Behavioral Data for Search — Whiteboard Friday",
+      "url": "https://moz.com/blog/behavioral-data-for-search-whiteboard-friday",
+      "source": "Moz Blog",
+      "summary": "Learn how to analyze behavioral data to improve your search performance. Discover the three levels of diagnostic tools — from basic GSC data to advanced neuromarketing metrics — and how to use them to optimize the entire search journey.",
+      "category": "SEO",
+      "published": "2026-12-11T08:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
     },
     {
       "id": "027ce5eb2db1",
@@ -1964,17 +1986,6 @@
       "published": "2026-12-10T13:40:31Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "ad1a7c4a84eb",
-      "title": "Google Year In Search 2026 – The Top US & Global Trending Searches via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
-      "source": "Search Engine Journal",
-      "summary": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – The Top US & Global Trending Searches appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-10T13:00:02Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "a2047fd2399e",
@@ -4283,17 +4294,6 @@
       "summary": "Build a Reddit strategy for AI visibility on current data. Find the Reddit threads AI platforms cite, decide where to participate, and measure the impact.",
       "category": "SEO",
       "published": "2026-11-30T10:55:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "34d49005728d",
-      "title": "DIY SEO: 6 steps anyone can follow to get results",
-      "url": "https://www.semrush.com/blog/diy-seo/",
-      "source": "Semrush Blog",
-      "summary": "You can DIY your SEO with a mix of free + paid tools by following Semrush’s 6-step framework.",
-      "category": "SEO",
-      "published": "2026-11-30T10:39:00Z",
       "coverage": 1,
       "impact": 3.0
     }
