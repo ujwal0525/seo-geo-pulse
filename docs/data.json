@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:00:13Z",
+  "updated": "2026-12-12T05:16:54Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,36 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-11",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
+      "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "08e733950414"
+    },
+    {
+      "date": "2026-12-11",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Pre-Core Update Search Volatility Hits Hard",
+      "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "cc119abbc3cf"
+    },
+    {
+      "date": "2026-12-11",
+      "family": "model",
+      "platform": "OpenAI",
+      "title": "ChatGPT Business Hub Insights Gets Custom Date Range Selector",
+      "url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "d52c085d2818"
+    },
     {
       "date": "2026-12-10",
       "family": "model",
@@ -792,39 +822,21 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "b328b851e9a4"
-    },
-    {
-      "date": "2026-10-26",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Introducing GPT-6.1 Terra",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "7daa5d5e2102"
-    },
-    {
-      "date": "2026-10-23",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Search News Buzz Video Recap: Google Search Chatter, PHP Exploit, AI SEO Worthwhile, Google Local, Google Ads, ChatGPT Ads & More",
-      "url": "https://www.seroundtable.com/video-10-23-2026-42362.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "6f240b4e66a4"
-    },
-    {
-      "date": "2026-10-23",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google AI Overview Citation Cards With AI-Generated Summary Snippets",
-      "url": "https://www.seroundtable.com/google-ai-overview-citation-ai-summaries-42361.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "fa9ea4e0d9ca"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-12",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Huntress Partners With ElevenLabs To Bolster Employee Defenses Against AI Threats",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpDc0VJY0lnSms0MUZ1S0ZrWVU0V3NjeEQtc0lvaTZXT3dUMlpkYmcxUmlHb09VRllDd1pGbzY5NlI0ejFxcXRleXdBTF9uTzZEMTZ4RGk0Y2dub2NXRGhKNUJYRi1KMVBrdnB4NmxZNEhuZTlvT3RadlhFa3BVelE4OVlFQlBJMUFkVDAwaHYyd2lZSEw1Wm1veFRvNTZkNnZyR21ucDU3UQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "187252eb5602"
+    },
     {
       "date": "2026-12-11",
       "company": "Black Forest Labs",
@@ -848,6 +860,66 @@
       "source": "Google News",
       "curated": false,
       "id": "51bc8b8311cd"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "OpenAI Releases GPT 6.3 Astra for Building Games, Websites, and Extended Projects - TechEBlog -",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJdEY2Q3VSS25FYkFPc0ZVTXRFQ3YxVjA3bktNNG1GbmtfdmpaZ2dLYnNTZjJmQVhxaXFidi1fQ3N6VkNFZ2Y2V0I1ZzdPZGFlT01KYVlKNXVmT2tXTEthVzhfcGItM19lQk1lOVZHUjAzTzhPUGt1bw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "cd3239cae017"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Ideogram",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Ideogram releases open weights for its 9.3B-parameter 4.6 Dev image model",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVB6RDZsNHozbDdIU1BmM2hjSEFvU1NXSHRUSDFvNVFTeTllaTNZbVdmOGNPd0JmeHJab09XT1JzMTBXQzh6Tk10NUx6Z0FLS1VmVGxfQmk4U013alFVZXBNMGFSNjRLRFJ2VUM1bE1WMFBLTzBidG5NMURBNFVkaHlqelkySkhWQkt5R3hWM0pra1lkT0Zj?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6842cc9aeb3a"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Figma’s Collaborative Design Software Platform Business Model",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGZpUkRvNFJNTzdXUG4zaXVKOHpYdUZOdC1YeFdjczRzZUQ3a25wOUVMbFJ0LW45Sm5fb2JTYUZNN2dGRDZGVVRIRGtrT29NMlNuR3FTdzZKN1hrVlRtSUx5MFJLbV9ITUJ0dzhtdGhCR3hUX09yb29BN1BybF9NdWRKRmZDUGcwbWV1Tl80QUtSOFJVYmVZ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "65f7c15851e0"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Affinity",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yY3BPcWtjbFRNYW5CTXlYenQzSlB6N0p0T3BFdHZ3X3RkLXNoYWM1Y0p3UDV6ZmpxUFItblh6em9xalJneWZfUU1LMmNtVWdaN0IwY3l6anZRQQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6f3ff7addcca"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "M&A",
+      "detail": "",
+      "title": "Nano Banana 3 on CapCut: What $0.01 an Image Buys You",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XZGpORXVpVm9wMFlCZkJvcy1ZdVlMLWRXNXNxQzF1WGNQXzR4WU1Pc0tuSTRZYVhDRHFRcHE4Z0NwYlpITjlPd29IdEFDODdrYUxWc0M5azhwS2Vwc1VqN3BSSEZvazhWeXNOTFFTT0gzSldIV0E0MXNmOA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6f5e971130c0"
     },
     {
       "date": "2026-12-10",
@@ -1378,6 +1450,30 @@
       "id": "b3b8441c0d13"
     },
     {
+      "date": "2026-12-10",
+      "company": "Midjourney",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Midjourney Releases New \"V9\" Model, Generating Images While You Type and 4K Upscaling",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10QnRFbF9LRGw0N2hhTm1PN2pRSkRSbW1TM3FFVWRxZTk5MmkxQTBYenVROGVFSlF2b1h3R216WENwd0pnX2tzc0dlUTkxc2RsdkhubHNnUVBrNHNTLTlhWTVYY0NfOTdDeGRVOFFka2RRX0FSbFE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "25327152a1a6"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Hasbro, Inc. (HAS) Launches Interactive Clue Audiobook With ElevenLabs",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNTlyZkluVEI1bUhEUmJkdEpPb1ZYX19abzdjc0tqSC10bEJMcUlNbGVCbElxN2RwWjl6eDhXd015MnBBYU5TTFNVbnpuZXplaWhYMWFsV09xY3VjYlJISWJZN3NqREp0N0xuQ29DSDF2UzNrTDZUa1BfWDcxQmo2N0FNeEhnRi1Wc0gwa3ZDSFpyZ2pXT1hqdVNOTGp5bVBtN2tGdUtUbW12MXFwazJxRHpkRDBYeXczb0xoaXIwRVUzLTYtMHRF?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "37186f4a2f05"
+    },
+    {
       "date": "2026-12-09",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1448,105 +1544,174 @@
       "source": "Google News",
       "curated": false,
       "id": "d70922072a43"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 Billion",
-      "title": "Higgsfield Nears $15 Billion Valuation in Funding Round Extending Series B",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlhaT05BZ0hFeFpzVHhXelFLdUtCRFNxSTJmcHNRRG5BNVJ0QWNWcFlQZkJLSXhucEZPNjJ0N29OSmFSUS0wNVlKYzlMcXhrSVpsdHlTOUlJUm9LbWFzeUY2SW9FX0dKVXh4QmdHZkFkVm1FWG11WmljczNBSHFKWFY4N0I4VVRuNjc2bA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "64a7dc0ba3e3"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Synthesia",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Synthesia Launches Free Detector for Its AI-Generated Videos",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTERfY3NneVFUYkFoYmE2Y29qSm9WUGZhR1c2STZaODV5bjVEWXVmV28tNWxudjJVZVpfdUNBNXUtMEc5bGNfb1VrQkRMZUlfV240ak9wV1BWcEdYeHpXdDZIQ1JlM2xqT0piUzE3SURsUENEMWF2SExQSEc3akRoYWtpZUtISm9lRGc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "11153e5f2082"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs launches FLUX 3.1 Video, tops two Design Arena leaderboards",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KVTFuSnd2LU1BdWhXVlJHYmtJOXQ4MFNvMmU1dlRMUlkwNW9jaDhGS0RsUmpoZVlxUUJrV3Roc3U1MzlIdHlkd1NCVzc4WWR1ZXdRN1lHalEwcUxCTHl1UDN4eEtfdnlPU2VMSlRfZWZNRURZVVE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "040ccf3af01f"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$31M",
-      "title": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmllV2gzNFROS3NPTGlJbzktSndnVm5xbzZaRDJ2SWhmN0ZDcnpoVTFqUlVndG1URGpjRjJfSEFNNmlfNHVhWEFFdXZVaVNRWFBFellpTE1lblJzbUVBNXMtcVk3aDNqbG5UWHpyY25zaVNsV1RlcVU5ckh2bmpKS2pjUm1XS08zMHpNMExOZG5OdW53RW1WV0lTbzdTek5wSU1XRzA3Z0dqX1NsTjNMMkk4X1dEUXo5MUE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "a9a55aded899"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "FLUX 3.1 Video debuts with leaderboard bragging rights—and BFL’s own action-scene caveat",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWX3BjalZpcTFDaWRMcngwbDF3RFZFR2xIaGVGVkVYTXFSUzJ4T01XU0pmRVZQZUtHNlZBaWNGbFJRQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "28ebeae46b00"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Cognition launches Devin Red Teaming, promising simulated attacks and fix-it pull requests",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KSHlQdVRaZDFLdzBLN0FMQWxVbUdHYld2RzBiYVVFaWh2VlM0UERFNEhoaGcweUE0T2dJRm5qT3luQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "148795ae0b47"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Shutterstock",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Shutterstock launches AI data platform with 1.5B licensable assets",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSERFVFBqZzZubkJMZzZzSkhLOTc3OUlaMnBQSGhUcl9UZG5ad0hoY3ZfQTM1MTRrSWFEZzNUR1V2YUZIZ0U0QzFjRUQ0VWtPTl9BYTZZNlVOSVF3NlAzRUFjQW1aQTd4T0NneDhibS1ZTEpkcy02Vk1jX3l0QW1DQldPWnZ1S0FReFEwT1UzRDg3dC02SzV1Q1h3Rk13OXRoejFkdmJsZ2FNbExMamcybFBBTXVmcVJtYU9lRldCcw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "4352f1d91b53"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Shutterstock",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Shutterstock launches AI data platform built on Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHhaUUs4ZVRfamR6RWZmaWR2ZUtfV2ZHdHlNTlZPbnNpandPa3RTWUpJSld4UlNwa1NmT3hqOTMxampEeVMxY3hidW1tRjg1VUs4bk9MSGJrWXgzU3pCdGxNXzE2T1JDdWI0TGNBS1VhRC1tUEw0QlNYNlpvRDZHbFFOOU5oOVZSOE5YS2M5UW5fT2VJMmp6Qkdub09TeVlraWlkUmhuR09qV0J4R0hURzN1ZU95WmNrOHlF?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "984a0012aa90"
     }
   ],
   "items": [
+    {
+      "id": "13280a928471",
+      "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
+      "source": "Search Engine Journal",
+      "summary": "Google expands Universal Commerce Protocol (UCP) checkout to YouTube Ads. Learn about campaign eligibility, ecommerce integrations, and conversion tracking implications for advertisers. The post Google Expands UCP Checkout To YouTube Ads And More Platforms appeared first on…",
+      "category": "SEO",
+      "published": "2026-12-11T21:08:29Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "74c5dc1f80d6",
+      "title": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
+      "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
+      "source": "Search Engine Journal",
+      "summary": "Fifty-two U.K. publishers recorded 972 million visits in November. Regional news sites fell 7.4%, digital publishers rose 8.2%, and Google's core update rolled out mid-month. The post Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026 appeared…",
+      "category": "Algorithms",
+      "published": "2026-12-11T20:00:51Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "a6b2589468b3",
+      "title": "Track a Subdomain or Subfolder: SEO Data for Just One Section of Your Site",
+      "url": "https://neilpatel.com/blog/track-subdomain-subfolder-seo/",
+      "source": "Neil Patel",
+      "summary": "Key Takeaways Open an SEO report for a company website and the blog is a small slice of what you see. The product pages are in there. So are the support docs, the pricing page, the careers section, and a legal page nobody has touched in years. If you own the blog, almost none of…",
+      "category": "SEO",
+      "published": "2026-12-11T20:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "a0beaac744c1",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "category": "GEO",
+      "published": "2026-12-11T19:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "4193abdbd1a6",
+      "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
+      "source": "Search Engine Journal",
+      "summary": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check. The post YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-11T18:00:06Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "0c7c85a094ee",
+      "title": "Daily Search Forum Recap: December 11, 2026",
+      "url": "https://www.seroundtable.com/recap-12-11-2026-42745.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "category": "SEO",
+      "published": "2026-12-11T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "76f281b25176",
+      "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
+      "source": "Search Engine Journal",
+      "summary": "A two-year comparison of the same websites shows how far organic search visits dropped, how little AI referrals made up and where total traffic landed. The post 45% Of Sites That Lost Search Visits Still Grew Total Traffic appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-11T15:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "817f140228c2",
+      "title": "Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
+      "url": "https://www.seroundtable.com/video-12-11-2026-42735.html",
+      "source": "Search Engine Roundtable",
+      "summary": "This week, we covered the Google December 2026 spam update, which was released on December 8th and ended the next day, December 9th. Google updated its Search Quality Raters Guidelines PDF with minor updates, including multipart queries. Google spoke...",
+      "category": "SEO",
+      "published": "2026-12-11T13:01:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "d57beaf9b981",
+      "title": "Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared via @sejournal, @lorenbaker",
+      "url": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
+      "source": "Search Engine Journal",
+      "summary": "ChatGPT lets businesses claim a profile. Here's what a team can adapt from Google and how to report both sets of numbers side by side. The post Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-11T13:00:51Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "1b59c4492f8f",
+      "title": "Google Pre-Core Update Search Volatility Hits Hard",
+      "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+      "source": "Search Engine Roundtable",
+      "summary": "The Google December 2026 spam update started on December 8th and completed on December 9th and we are now awaiting the pre-announced Google December 2026 core update. But we are seeing some significant signs that an update just landed and Google has not posted anything about…",
+      "category": "Algorithms",
+      "published": "2026-12-11T12:55:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "53ed0280fb1f",
+      "title": "Google AI Overviews External Links Drops To 15% After Reaching 70%",
+      "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+      "source": "Search Engine Roundtable",
+      "summary": "In September, we reported that Google AI Overviews were showing far more external links in AI-generated responses in Google Search. Well, that seemed to be short-lived because I asked the folks at Peec AI to rerun the data, and it fell back down to the previous rate.",
+      "category": "GEO",
+      "published": "2026-12-11T12:51:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "a4a354616086",
+      "title": "Google AI Mode Where To Learn More Cards",
+      "url": "https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is placing new carousel cards at the bottom of the AI Mode results titled \"Where to learn more.\" These cards link to various publisher websites and you can scroll through them to see more.",
+      "category": "GEO",
+      "published": "2026-12-11T12:41:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "fc42b4fc702b",
+      "title": "ChatGPT Business Hub Open To More With New Verification Methods",
+      "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI seems to be expanding access to the ChatGPT Business Hub by allowing more business categories to join. Plus, OpenAI is making it easier to verify your business through more verification methods.",
+      "category": "GEO",
+      "published": "2026-12-11T12:31:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "84f02a291246",
+      "title": "ChatGPT Business Hub Insights Gets Custom Date Range Selector",
+      "url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI has added a custom date range picker to the new ChatGPT Business Hub insights section. This custom date range selector was not there when this first launched and now it lets you pick a start and end date to see your ChatGPT insights data.",
+      "category": "GEO",
+      "published": "2026-12-11T12:21:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "a40355c4f086",
+      "title": "Google Ads: Smart Bidding Continuously Learns In The Background",
+      "url": "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads updated its Performance Max help document with several changes, including a new statement: \"Smart Bidding continuously learns in the background.\" Google also updated the learning period section, performance evaluation, budget changes, bidding and targeting changes…",
+      "category": "SEO",
+      "published": "2026-12-11T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "80f9186dfc6a",
       "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
@@ -1579,6 +1744,17 @@
       "published": "2026-12-11T05:05:47Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "e9e709dd7903",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "category": "SEO",
+      "published": "2026-12-11T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
     },
     {
       "id": "064f61eaf91f",
@@ -1659,10 +1835,10 @@
     },
     {
       "id": "8d95d7620d11",
-      "title": "How Do You Make Value-Based Bidding Work For Lead Gen? via @sejournal, @navahf",
+      "title": "Can Lead Gen Brands Use Value-Based Bidding Without A Sale Value? – Ask A PPC via @sejournal, @navahf",
       "url": "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
       "source": "Search Engine Journal",
-      "summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report. The post How Do You Make Value-Based Bidding Work For Lead Gen? appeared first on Search Engine Journal .",
+      "summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report. The post Can Lead Gen Brands Use Value-Based Bidding Without A Sale Value? – Ask A PPC appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-10T17:00:42Z",
       "coverage": 1,
@@ -1733,17 +1909,6 @@
       "published": "2026-12-10T15:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "fda444a8179a",
-      "title": "Daily Search Forum Recap: December 10, 2026",
-      "url": "https://www.seroundtable.com/recap-12-10-2026-42732.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Yes...",
-      "category": "SEO",
-      "published": "2026-12-10T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "3382f3121487",
@@ -2008,17 +2173,6 @@
       "published": "2026-12-09T12:51:00Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "da3d372cdd94",
-      "title": "Google December 2026 Spam Update Has Finished Rolling Out",
-      "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
-      "source": "Search Engine Roundtable",
-      "summary": "The Google December 2026 spam update is now done rolling out. It started on Tuesday, December 8, 2026 at around 3:00 am ET and completed on December 9, 2026 at 7:43 am ET. This update took only one day to roll out and I suspect we will see the December 2026 core update will…",
-      "category": "Algorithms",
-      "published": "2026-12-09T12:45:00Z",
-      "coverage": 1,
-      "impact": 8.0
     },
     {
       "id": "a6ca431b1a03",
@@ -4142,160 +4296,6 @@
       "published": "2026-11-30T10:39:00Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "6792bfd5a83b",
-      "title": "What can you do with a free Semrush account?",
-      "url": "https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/",
-      "source": "Semrush Blog",
-      "summary": "With a free Semrush account, you can research keywords, analyze competitors, and track rankings. See what‘s included and where the limits apply.",
-      "category": "SEO",
-      "published": "2026-11-30T10:21:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "1a55abebd4d6",
-      "title": "gemini-embedding-2 reaches its 3,072-dimension BEIR SciFact plateau at 768d, and float16 cuts storage in half with zero loss",
-      "url": "https://dejan.ai/blog/gemini-embedding-2-matryoshka-halfvec-benchmark/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "BEIR SciFact retrieval benchmark (5,183 documents, 300 human-labeled queries) for gemini-embedding-2 from 64 to 3,072 dimensions in float32 and float16, paired with measured PostgreSQL pgvector HNSW storage costs.",
-      "category": "GEO",
-      "published": "2026-11-30T10:02:13Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "45adadb7a922",
-      "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/",
-      "source": "Search Engine Journal",
-      "summary": "Google's new documentation explains how AI Search ranks web pages and offers insights into SEO best practices for it. The post Google’s New Documentation Shows How AI Search Ranks Web Pages appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-30T09:20:31Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "56ed04547c65",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "category": "SEO",
-      "published": "2026-11-30T08:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "cb3adddd4b23",
-      "title": "Google Search Hanukkah Menorah Is Live For 2026",
-      "url": "https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Search has once again added an easter egg for Hanukkah/Chanuakh this year. I believe it is almost the same easter egg as in the past few years, and it is live again this year. Hanukkah starts this coming Friday night, December 4th.",
-      "category": "SEO",
-      "published": "2026-11-30T01:45:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "42e75c4eeacc",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "category": "SEO",
-      "published": "2026-11-30T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "e1c113cf7eac",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "category": "SEO",
-      "published": "2026-11-30T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "0be78085b2d9",
-      "title": "Google Search Ranking Volatility - The Calm Before The Storm",
-      "url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released new search ranking documentation, including new information on AI ranking and linking, and more. The big question every…",
-      "category": "Algorithms",
-      "published": "2026-11-29T13:59:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "0ce0965bd31d",
-      "title": "Inside Gemini's Thinking: Brands Considered but Not Recommended",
-      "url": "https://dejan.ai/blog/gemini-thought-summary-brand-omissions/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "Across 65,816 Gemini 4 Hydrogen API calls for 301 tracked brands, the final answer omits at least one brand named in the thought summary in 64.7% of calls (48.3% in memory, 83.4% with Google Search).",
-      "category": "GEO",
-      "published": "2026-11-29T03:15:12Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "a24be0f5201f",
-      "title": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
-      "source": "Search Engine Journal",
-      "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-11-28T13:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "50e1bddbad1f",
-      "title": "52% of AI SEO agencies are absent from frontier model memory: 7-model study and open dataset",
-      "url": "https://dejan.ai/blog/ai-seo-agencies-parametric-memory-study/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "Seven-model zero-grounding parametric memory study across 972 verified organizations (639 core search and AI visibility agencies), 58,320 Monte Carlo samples, 48,196 peer associations, and downloadable dataset.",
-      "category": "SEO",
-      "published": "2026-11-28T01:23:29Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "79302e53bd28",
-      "title": "Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell",
-      "url": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/",
-      "source": "Search Engine Journal",
-      "summary": "Join us on December 2 to learn where enterprise AI agent programs stall and how to choose your AEO data, measurement, and investment priorities for 2027. The post Know What To Fix Before Scaling AI Agents For AEO In 2027 appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-11-27T22:41:34Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "fa67f6a75b15",
-      "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
-      "source": "Search Engine Journal",
-      "summary": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-27T20:26:24Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "a77813a268ca",
-      "title": "Google Adds Shopping Campaigns To Promotion Mode Eligibility via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-adds-shopping-campaigns-to-promotion-mode-eligibility/599279/",
-      "source": "Search Engine Journal",
-      "summary": "Standard Shopping campaigns can use Promotion Mode to lower Target ROAS for short sales, with an optional extra daily budget, an updated help page says. The post Google Adds Shopping Campaigns To Promotion Mode Eligibility appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-11-27T19:57:15Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
