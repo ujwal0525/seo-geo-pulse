@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:45:00Z",
+  "updated": "2026-12-13T11:58:45Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -994,6 +994,18 @@
       "id": "0e1dbbc8d037"
     },
     {
+      "date": "2026-12-11",
+      "company": "DocuSign",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "Vienna's notarity launches €49/month DocuSign rival with flat pricing",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEVPeXdLM0JwQThfZFI3Q0QxZTdfLVYzeFZMeDBfWFh3OEtIY3ZocFQ2SHcyT0llRk1PVjR4TzFIUUgzVXYzVnhBb0U3eHZyLUJoa2puWjZqaF83S2FlWFRRS0JqMkFFbzlPemdCelFOZkRSclRrdGMxbXlVcE4zLUNvMkdDcHVOR2JKNDNjcm5qOEZLdmtpTzBTMTM0UmlXNjZWNg?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "9df1fdc84f2c"
+    },
+    {
       "date": "2026-12-10",
       "company": "Ideogram",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "25327152a1a6"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Hasbro, Inc. (HAS) Launches Interactive Clue Audiobook With ElevenLabs",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNTlyZkluVEI1bUhEUmJkdEpPb1ZYX19abzdjc0tqSC10bEJMcUlNbGVCbElxN2RwWjl6eDhXd015MnBBYU5TTFNVbnpuZXplaWhYMWFsV09xY3VjYlJISWJZN3NqREp0N0xuQ29DSDF2UzNrTDZUa1BfWDcxQmo2N0FNeEhnRi1Wc0gwa3ZDSFpyZ2pXT1hqdVNOTGp5bVBtN2tGdUtUbW12MXFwazJxRHpkRDBYeXczb0xoaXIwRVUzLTYtMHRF?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "37186f4a2f05"
     }
   ],
   "items": [
@@ -1986,6 +1986,17 @@
       "published": "2026-12-10T13:40:31Z",
       "coverage": 1,
       "impact": 6.0
+    },
+    {
+      "id": "ad1a7c4a84eb",
+      "title": "Google Year In Search 2026 – World Cup Tops U.S. Trending Searches via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+      "source": "Search Engine Journal",
+      "summary": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – World Cup Tops U.S. Trending Searches appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-10T13:00:02Z",
+      "coverage": 1,
+      "impact": 4.0
     },
     {
       "id": "a2047fd2399e",
@@ -4285,17 +4296,6 @@
       "published": "2026-11-30T12:05:00Z",
       "coverage": 1,
       "impact": 8.0
-    },
-    {
-      "id": "641db4ea37ea",
-      "title": "Reddit strategy for AI visibility: What's changed for 2027?",
-      "url": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/",
-      "source": "Semrush Blog",
-      "summary": "Build a Reddit strategy for AI visibility on current data. Find the Reddit threads AI platforms cite, decide where to participate, and measure the impact.",
-      "category": "SEO",
-      "published": "2026-11-30T10:55:00Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
