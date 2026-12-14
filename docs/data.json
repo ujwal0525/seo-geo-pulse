@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:58:45Z",
+  "updated": "2026-12-14T03:41:07Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1006,6 +1006,18 @@
       "id": "9df1fdc84f2c"
     },
     {
+      "date": "2026-12-11",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Alibaba Launches HappyWan With 45-Second AI Video",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHZoelZ0UktEWW0tdVhSaTZ6NVpuaTV1RUNnX1BSUmg3a3B1WmJTWTctWXZRci1DNDlCMVRNV3NiVFRwR0plbEFOeDJZbEl0RVZuR3NyWEJYSkVBWWFJR0Q3R2RYaHFUMS1Kd2lSUXA1SDBOcXQ0OHZJU1R6bm1DVDAxaFRyT0FxMVFN?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "548214aa2271"
+    },
+    {
       "date": "2026-12-10",
       "company": "Ideogram",
       "front": "GenAI Media",
@@ -1532,21 +1544,42 @@
       "source": "Google News",
       "curated": false,
       "id": "b3b8441c0d13"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Midjourney",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Midjourney Releases New \"V9\" Model, Generating Images While You Type and 4K Upscaling",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10QnRFbF9LRGw0N2hhTm1PN2pRSkRSbW1TM3FFVWRxZTk5MmkxQTBYenVROGVFSlF2b1h3R216WENwd0pnX2tzc0dlUTkxc2RsdkhubHNnUVBrNHNTLTlhWTVYY0NfOTdDeGRVOFFka2RRX0FSbFE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "25327152a1a6"
     }
   ],
   "items": [
+    {
+      "id": "22bf77e21dd1",
+      "title": "DEJAN APP in 2026: from a free AI rank tracker to an enterprise-class AI visibility and optimization suite",
+      "url": "https://dejan.ai/blog/dejan-app-2026/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "In January we had a free AI rank tracker, an in-house Search Console tool and a page of demos. In December we have an enterprise-class AI visibility and optimization suite that writes the edit for a page, tests it before it ships and measures it after. DEJAN APP's first year in…",
+      "category": "SEO",
+      "published": "2026-12-13T15:46:49Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "80b4904533ed",
+      "title": "Google Drops Its Seasonal Holidays Doodle",
+      "url": "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has removed the Seasonal Holidays Doodle it posted for 2026 earlier this month. It is gone for some reason. Normally, this Seasonal Holidays Doodle lasts for the whole month of December, but for some reason Google pulled it down.",
+      "category": "SEO",
+      "published": "2026-12-13T13:17:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "9e45da0c5b36",
+      "title": "Introducing Horizon, an open benchmark for AI agent memory",
+      "url": "https://wordlift.io/blog/en/horizon-benchmark/",
+      "source": "Andrea Volpini (WordLift)",
+      "summary": "We are releasing Horizon, a small open benchmark that follows an AI assistant through eleven weeks of the same job. The same model answers in three ways: keyword search with no memory, a knowledge graph with a general lookup, and the same graph with a read designed for the…",
+      "category": "SEO",
+      "published": "2026-12-13T11:36:33Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
     {
       "id": "81510e314c4d",
       "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
@@ -4263,39 +4296,6 @@
       "published": "2026-11-30T12:26:38Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "c1ee4503375d",
-      "title": "Report: Googlebot Can Render Up To 249 Files Per Page",
-      "url": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html",
-      "source": "Search Engine Roundtable",
-      "summary": "A new report says that Google Search and Googlebot can render up to 249 files per page and not go beyond that. Franz Enzenhofer wrote, \"Google loads at most 249 page resources per render: stylesheets, scripts, images, fonts and API calls,\" but HTML is not counted with this limit.",
-      "category": "SEO",
-      "published": "2026-11-30T12:21:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "b990e20d686a",
-      "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
-      "url": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Last week, Google changed the home page search box AI Mode button behavior to toggle back and forth from Google Search to AI Mode interfaces. It reminds me of the Yahoo Pivot Search concept and interface that Yahoo announced earlier this month.",
-      "category": "GEO",
-      "published": "2026-11-30T12:11:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "738263a5dae7",
-      "title": "Google Tests New Loading Interfaces For AI Overviews & AI Mode",
-      "url": "https://www.seroundtable.com/google-loading-interfaces-ai-42636.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is testing a number of new loading interfaces and animations for the AI Overviews and AI Mode responses. This way you can stay entertained while the AI-generated response takes time to show up in the Google Search results.",
-      "category": "GEO",
-      "published": "2026-11-30T12:05:00Z",
-      "coverage": 1,
-      "impact": 8.0
     }
   ]
 }
