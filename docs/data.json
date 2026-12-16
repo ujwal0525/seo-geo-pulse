@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-16T09:08:40Z",
+  "updated": "2026-12-16T20:51:17Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
     "Andrea Volpini (WordLift)",
     "Dan Petrovic (DEJAN)",
+    "Glenn Gabe (GSQi)",
     "Google (Search)",
     "Google Search Central",
     "Growth Memo",
@@ -21,6 +22,46 @@
     "Zyppy Signal"
   ],
   "milestones": [
+    {
+      "date": "2026-12-16",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "1ffdb7ff84f1"
+    },
+    {
+      "date": "2026-12-16",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+      "url": "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "c916de2ded3d"
+    },
+    {
+      "date": "2026-12-16",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+      "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "1257aa86b65e"
+    },
+    {
+      "date": "2026-12-16",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Analytics Search Console Generative AI Report Now Live",
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "fff6f347ad87"
+    },
     {
       "date": "2026-12-15",
       "family": "engine",
@@ -780,49 +821,69 @@
       "source": "OpenAI",
       "curated": false,
       "id": "f743b101642b"
-    },
-    {
-      "date": "2026-11-03",
-      "family": "model",
-      "platform": "Gemini",
-      "title": "Google Will Turn Off Google Search For K-12 Schools & Testing Learning Beta",
-      "url": "https://www.seroundtable.com/google-search-off-k-12-schools-42447.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "13381f72a6d0"
-    },
-    {
-      "date": "2026-11-02",
-      "family": "engine",
-      "platform": "Google",
-      "title": "November 2026 Google Webmaster Report",
-      "url": "https://www.seroundtable.com/november-2026-google-webmaster-report-42431.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "10bd74fa7125"
-    },
-    {
-      "date": "2026-10-30",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Search News Buzz Video Recap: Google Volatility X2, Spam Updates, AI Overviews Everywhere, Blending Ads & Organic, Google & Microsoft Earnings",
-      "url": "https://www.seroundtable.com/video-10-30-2026-42418.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "8c98d7419afa"
-    },
-    {
-      "date": "2026-10-30",
-      "family": "engine",
-      "platform": "Microsoft",
-      "title": "Microsoft Bing New AI New Controls With AI Training From AI Search Grounding",
-      "url": "https://www.seroundtable.com/microsoft-bing-ai-controls-42429.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "5428d0b78cbf"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-16",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Deutsche Telekom Launches AI Calls with OpenAI & ElevenLabs",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmRzNVpmRklRMERpZ0RFQmU0OGJqVkUtRlNSRk5NU1BqX0lpd2lPQU5neVlhd3JGTVZJcFdsV3UwSDIxbzVadUoyUlc1Q21abVRURk9idzRtMVpKZ2J5QlRpWDZ3WmEya1RRc1RFWUQzTHl5aUxiSXNfeV80N3B6bFdBSldXM2Q4MXhCelJUdTl4QQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "70a42ae1c430"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Kling 4.5 Preview Launches: Up to 45-Second Videos in a Single Generation, Plus New Draft Mode",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wNGdsVkZBSGxVNC1KQnFVdnZoNjdFcXUzV3lWZ2xOTzd3a01sYzk1QW1JLXpQWHVWNUJUN2pTSkh2Q3NIeXh1TzE3MjFEaENUaFpaZjdLT2NBVnFyN05jRW1VMWNsMHNCNHBZQk9UWmdrMTNWR1E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "96e20958301c"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Canva",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Canva Unveils Dream Lab: A Game Changer for Video and Image Creation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWlFxVDg1NkluMy1hSWJLLXZ1bHZIQ3N4QV82VmgwWlVQaFAxZ2Zvcnd6clJzSHVOSGZCb09oTlU2RWlWS1BFRlpvQ3NxNVRRLXg2UmliV0JOYnFTdXExc2ZfTC1CUXNFWG80a05qQnlkWkVleFVrc21HVVAxdG1PX1VyMjRtODBvSWs0U2pqQXNHdXJEc1p0cW9qUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8f87660fa863"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "ByteDance launches Seedance 2.6 with Flagship and Flash",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWZTcURMTDBueC1QZ0U3bjBkSnpuSklDc0J0NmEtb0g1UV83UE53c1JqSWtxb0hWRUNBUUc1a3UxTWQzc3BPeVZYdHh3ZFYta2x2ZzltcTNiUjlUU3JOVnJkSEM3M1NRbHpMSmV6SVpJU2Q2ZGJTVFhXV1pyajQ0SWpOWGdOM2tmbnc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "142f76e91be1"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "ByteDance Releases Seedance 2.6 With Native 4K AI Video Creation Support on CapCut",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwV0JxTHFkX1Q4V0JfTm1WdWs4Wk5Zb2I0d2tPREN1bE5lQzdIYjBoa005bFUtTXdrZkpveWRxSmF5NUZ2RmtiaHBFMVFMdEtLcFJRb1NNS0Jha3NjTmdKTXhfQ1d5b2s?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a07dd18e570e"
+    },
     {
       "date": "2026-12-15",
       "company": "Recraft",
@@ -920,6 +981,18 @@
       "id": "d59b0dc8ab7b"
     },
     {
+      "date": "2026-12-15",
+      "company": "Synthesia",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Who's suing AI and who's signing latest: NYT adds AI to Google partnership and sues Elon Musk's SpaceXSI",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8eb854768b4b"
+    },
+    {
       "date": "2026-12-14",
       "company": "Midjourney",
       "front": "GenAI Media",
@@ -978,6 +1051,18 @@
       "source": "Google News",
       "curated": false,
       "id": "77712d289c52"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Kling AI Launches Kling 4.5 Preview With 45-Second Video Generation And 480p Draft Mode",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzl0YjVtUEVpcThMM3lHeVo2andGeTdKd01iQWd4VzYxMjZDMjNvcVNYLW5GNzFSVHRjZXJJVTVfM2ZDazlzeWlZd2duTTRwcENZUjN4Qy1Wb1g4MXVtbTM3eGVWcGx4QmtrWjBPNlpOWmxaZjQ2R094VzRzaF9BNFAxcmFOc0p4M3J1ZnhvMUZ4cXdWcWloUUU4emJLRkJsSi1wWkFKem01T3VQeHNDVVdubktEeEE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "768fdf37947a"
     },
     {
       "date": "2026-12-13",
@@ -1458,93 +1543,251 @@
       "source": "Google News",
       "curated": false,
       "id": "b8a8ce1d7499"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs acquires mimic robotics, robot hands and all",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VNlpJYk9TQlg2UV9CWU12Q3JfVndLTkNlYTNGUHNQelRqWnNRY0otcndMeWFpRnhHbUtOQ2pBYWYyQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "811d974da679"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs buys Zurich robot-learning startup mimic robotics",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS2ZXU2gyRmpGZnJ0WFFaNVR6TnM1TFhYaEs3clJhbDRTOTBiWm9PZTR3dHY3cmp5dGxGWHJGWWYxRG5kTFg3bHNLd0RSVnhmdjU1LVRYWGltZ1BnSDV2N05yVXlxN3VXUjN4ejNqUjFxR3ZHUlFIQ2wwTzZPNmtoR1RZYVFTMzJ2X1g4TjNPVDFGZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b79ef63eb28d"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs says it has acquired robotics company Mimic",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1admgxSFNrMnZvRTRaRDhuSWR4SENmT0s4MDdoZkhMcXJ0VTd2X05QOVhEUld3NjNhclJXenhzR2VmU0VZ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "f2aa112aa340"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Fireworks launches Frontier Ecosystem with 60-plus AI partners",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1HWkt3M2x2UDB5aEJIMWxOWGRhUHFsSlRPTmk1RGRaS3NzckoyVzlvRkdvVFdjT09BcWVOd2lIT2Mzdw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "8ebd3e6fadfe"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires Mimic Robotics for Industrial Automation Push",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzWldUYk1UTFR0UG9qNWJDM1pSNlRUOWxudmdTWkJxQjhlNGlrSHU5S29LSG53Nk9EaFktU0RvMjNQWXJ3QXhnM1Z2aHZoMGRLNVdsX1VmeU4?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "cd2d6d11f10b"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs acquires Mimic in nine-figure robotics bet",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlk5WjFQWWVyN0x2SnQzcVZlSTM0WkRNNlI5b1luRmlIVjljdlBYQWxyZUdsN0k2VU0tOFJKNVlIY0YyNzFoOXhGSEJPNXdUcXF6VG1IeFIxak51TVlqNy1zamdMaTlmTEpTMHpoUmpCenJzcjYwOUxULXJicmJBcUIyc0RmeU1PVzhoM0N1eU1EeWdLVC0weA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "08b9cddc7cf8"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires mimic robotics, Adding Over 60 People",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhMEhlWGg4MEZhWGRHWEgyRmI2cERrbGxRc2JFMGZVNXg4bGdjaEM3N1hUTmtxdHVfM2ltMzE5QWNqaGZ3LVVna2pxODExMTNHSERicXlrbWZwLVAxRnFzMmp6dFVTaDJWZ2xya2dpUVcweWwxUGo0YkFRYXZrZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "da12776285e7"
     }
   ],
   "items": [
+    {
+      "id": "975b16d873ff",
+      "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
+      "url": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
+      "source": "Search Engine Journal",
+      "summary": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027. The post Alchemer Launches Iris, an AI-Native Customer Feedback Platform appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-16T20:31:40Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "df294deb17e8",
+      "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
+      "url": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
+      "source": "Search Engine Journal",
+      "summary": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers. The post Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-16T20:00:37Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "3076baa87606",
+      "title": "How to Perform a Reverse Video Search in the AI Search Era",
+      "url": "https://neilpatel.com/blog/reverse-video-search/",
+      "source": "Neil Patel",
+      "summary": "Key Takeaways Are you unsure about the source of a video? Or perhaps you’re looking for similar niche content? Then I’ve got the perfect technique for you. It’s called “reverse video search,” where you search by video to see where it originated from. Once you know how to reverse…",
+      "category": "GEO",
+      "published": "2026-12-16T20:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "284409c9a52a",
+      "title": "Integrated Marketing Starts With One Market Story – Most Teams Skip It",
+      "url": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
+      "source": "Search Engine Journal",
+      "summary": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving. The post Integrated Marketing Starts With One Market Story – Most Teams Skip It appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-16T18:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "a7568aeb3b99",
+      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+      "source": "Search Engine Journal",
+      "summary": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google’s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-16T16:53:11Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "fd6495a115fd",
+      "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+      "url": "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has officially started rolling out the pre-announced December 2026 core update two weeks ago on December 2, 2026 and didn't tell us. Google previously announced the update on November 24th, the same day it marked the November 2026 core update as complete (which obviously…",
+      "category": "Algorithms",
+      "published": "2026-12-16T16:40:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "61d46a065ec0",
+      "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
+      "source": "Search Engine Journal",
+      "summary": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-16T16:03:28Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "a5f88402e4d5",
+      "title": "Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
+      "source": "Search Engine Journal",
+      "summary": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query. The post Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared…",
+      "category": "SEO",
+      "published": "2026-12-16T16:00:30Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f5d9ccf65bf7",
+      "title": "Daily Search Forum Recap: December 16, 2026",
+      "url": "https://www.seroundtable.com/recap-12-16-2026-42779.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "category": "SEO",
+      "published": "2026-12-16T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "297bc7a190f8",
+      "title": "SparkToro’s New AI Skills Make Competitor Analysis, Outreach List Building, Client Pitches, and More Easy Like Sunday Morning",
+      "url": "https://sparktoro.com/blog/sparktoros-new-ai-skills-make-competitor-analysis-outreach-list-building-client-pitches-and-more-easy-like-sunday-morning/",
+      "source": "SparkToro",
+      "summary": "I know it sounds funny but I just can’t stand the pain … of how mediocre AI assistants are with so many basic marketing functions. We’ve been told by our bosses, teams, and clients to get “more efficient” by incorporating AI into our marketing processes, but efficiency is…",
+      "category": "GEO",
+      "published": "2026-12-16T14:55:27Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "709394967ac1",
+      "title": "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+      "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Dan Taylor, Vice President, Global Ads at Google, announced this morning that Google is bringing ads to AI Overviews and AI Mode for searchers in Brazil and Mexico. This is part of Google's efforts to expand ads for its AI search experiences to more users, in more countries.",
+      "category": "GEO",
+      "published": "2026-12-16T14:25:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "84956323c352",
+      "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+      "source": "Search Engine Journal",
+      "summary": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares. The post Google Sent A Smaller Share Of Verified Bot Traffic In 2026 appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-16T14:00:45Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f636ac2bf2fa",
+      "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+      "source": "Search Engine Journal",
+      "summary": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours. The post AI SEO Tip: Google AI Search Likes Fresh Evergreen Content appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-16T13:16:20Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "d2954666c85e",
+      "title": "And Then There Was One (Page Indexed) – The growing trend of Google algorithmically deindexing entire websites.",
+      "url": "https://www.gsqi.com/marketing-blog/google-algorithmically-deindexed/",
+      "source": "Glenn Gabe (GSQi)",
+      "summary": "And I mean completely deindexed, like just one page indexed… Algorithmically deindexing sites is a big hammer for Google, but I’ve seen more and more of it lately. I cover this topic in detail, including a case study of a site that went from 352K urls indexed to just one. I have…",
+      "category": "Algorithms",
+      "published": "2026-12-16T13:13:33Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "2ce2866fe62d",
+      "title": "Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam",
+      "url": "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/",
+      "source": "Search Engine Journal",
+      "summary": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed. The post Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-16T13:00:16Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "7a55d9b14dcb",
+      "title": "Google Didn't Understand How SmartASS (Smart Ad Serving System) Worked",
+      "url": "https://www.seroundtable.com/google-smartass-42770.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Sridhar Ramaswamy, former Senior Vice President of Ads & Commerce at Google, wrote on X the other day that \"it terrified us that no human could explain why smartass (which was our planet scale logistic regression system built in 2005 no less) behaved the way it did.\" But \"it was…",
+      "category": "SEO",
+      "published": "2026-12-16T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "533d00eb9c4a",
+      "title": "Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines",
+      "url": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has updated its responsive search ads help documentation to note that up to one callout, site name, or domain URL can now serve as a headline. Google AI may even move that asset from the headline position to the beginning of your description if it predicts better…",
+      "category": "SEO",
+      "published": "2026-12-16T12:41:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "2269e1c9ebf3",
+      "title": "Google Merchant Center AI-Generated Short Titles Feature",
+      "url": "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Merchant Center has added a new Short titles feature that uses AI to make your provided titles fit other formats. \"Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut…",
+      "category": "GEO",
+      "published": "2026-12-16T12:31:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "b375eef6fbcb",
+      "title": "Semantic mapping for a brand that people, search engines and agents can understand",
+      "url": "https://wordlift.io/blog/en/semantic-mapping-people-search-engines-agents/",
+      "source": "Andrea Volpini (WordLift)",
+      "summary": "AI systems never see a brand whole, they rebuild it from fragments. Semantic mapping creates one ontology and one knowledge graph so people, search engines, and AI agents describe your brand with fidelity. The post Semantic mapping for a brand that people, search engines and…",
+      "category": "SEO",
+      "published": "2026-12-16T12:23:24Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "0e469ddbd5de",
+      "title": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+      "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Rajan Patel, VP of Engineering for Search at Google, seemed to confirm that Google made numerous quality improvements to AI Overview answers over the past year. This includes showing far fewer self-promoting vendor listicles in AI responses than a year ago.",
+      "category": "GEO",
+      "published": "2026-12-16T12:21:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "7cbebb10e313",
+      "title": "Google Google Shopping To Allow Users To Download Original Images & Metadata",
+      "url": "https://www.seroundtable.com/google-download-original-images-metadata-42769.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google updated some of its help documentation to say that searchers using Google Shopping may be able to download the original image file for product images shown in Google Shopping, which also includes all the metadata associated or attached to that image.",
+      "category": "SEO",
+      "published": "2026-12-16T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "09f96346c955",
+      "title": "Google Analytics Search Console Generative AI Report Now Live",
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Last week we covered how Google Analytics added the Generative AI report from Google Search Console. The report wasn't live, but it started rolling out a few days ago, and now it seems to be live for most, if not all, Google Analytics users.",
+      "category": "SEO",
+      "published": "2026-12-16T12:08:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
     {
       "id": "96fefed8d639",
       "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
@@ -1553,6 +1796,28 @@
       "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT Business Hub Guide Says Agents Can Publish Automatically appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-16T01:40:40Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "bab42aca1526",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "category": "GEO",
+      "published": "2026-12-16T00:00:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "4c652b419848",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "category": "SEO",
+      "published": "2026-12-16T00:00:00Z",
       "coverage": 1,
       "impact": 5.0
     },
@@ -1586,8 +1851,8 @@
       "summary": "Merchant Center will try to fix small product images in accounts notified by email. Here's what it does and what's left. The post Google Will Turn On Image Fixes In Merchant Center Accounts appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-15T18:20:04Z",
-      "coverage": 2,
-      "impact": 6.0
+      "coverage": 1,
+      "impact": 4.0
     },
     {
       "id": "2dc15ec6874a",
@@ -1668,25 +1933,14 @@
     },
     {
       "id": "68c97b34fec3",
-      "title": "Google Search Profiles Go Worldwide – Claim Yours & Track Social Content In Search Console via @sejournal, @ClaraSoteras",
+      "title": "Google Search Profiles Go Worldwide – How To Claim Yours & Track Social Posts In Search Console via @sejournal, @ClaraSoteras",
       "url": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
       "source": "Search Engine Journal",
-      "summary": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics. The post Google Search Profiles Go Worldwide – Claim Yours & Track Social Content In Search Console appeared first on Search Engine Journal .",
+      "summary": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics. The post Google Search Profiles Go Worldwide – How To Claim Yours & Track Social Posts In Search Console appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-15T15:00:59Z",
       "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c1c3caf24bd5",
-      "title": "Daily Search Forum Recap: December 15, 2026",
-      "url": "https://www.seroundtable.com/recap-12-15-2026-42763.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-12-15T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
+      "impact": 3.0
     },
     {
       "id": "ab6a3318b186",
@@ -4041,259 +4295,6 @@
       "published": "2026-12-03T12:05:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "ec02305e0a9f",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "category": "SEO",
-      "published": "2026-12-03T12:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "6437af136b67",
-      "title": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/",
-      "source": "Search Engine Journal",
-      "summary": "Google expands its AI SEO guidance with actionable tips for improving AI search visibility. The post Google Updates Guidance On AI SEO With More Actionable Advice appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-03T10:18:34Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "66a22631f353",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "category": "SEO",
-      "published": "2026-12-03T08:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "7c3c0303ee23",
-      "title": "Is AI Search Working? The Six KPIs We Actually Trust",
-      "url": "https://www.seerinteractive.com/insights/is-ai-search-working-the-six-kpis-we-actually-trust",
-      "source": "Seer Interactive",
-      "summary": "Your CEO asks a simple question: is AI search working?",
-      "category": "GEO",
-      "published": "2026-12-02T22:02:01Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "bc64954582a8",
-      "title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
-      "source": "Search Engine Journal",
-      "summary": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. The post AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-02T20:47:52Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "e65d667a64a7",
-      "title": "How Much Should You Spend Defending Your Brand In Google Ads? via @sejournal, @LisaRocksSEM",
-      "url": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
-      "source": "Search Engine Journal",
-      "summary": "Set your Google Ads brand budget around sales your ads actually add, using lift tests, competitive pressure, and margins to guide spending. The post How Much Should You Spend Defending Your Brand In Google Ads? appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-02T20:00:47Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "f2921a416040",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "category": "SEO",
-      "published": "2026-12-02T20:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "94e1925493f4",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "category": "GEO",
-      "published": "2026-12-02T20:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "985fce645f35",
-      "title": "The Authority Paradox: How Smaller Brands Can Win the Game of GEO",
-      "url": "https://neilpatel.com/blog/smaller-brands-geo/",
-      "source": "Neil Patel",
-      "summary": "Key Takeaways When it comes to GEO strategy, limited brand recognition is one of the top obstacles smaller brands face. AI recommends brands that get talked about, and brands get talked about when AI recommends them. Smaller brands can break that loop without name recognition or…",
-      "category": "GEO",
-      "published": "2026-12-02T20:00:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "c91bd619c6dc",
-      "title": "GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause via @sejournal, @marie_haynes",
-      "url": "https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/",
-      "source": "Search Engine Journal",
-      "summary": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? The post GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-02T18:00:37Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "19500bd2c38a",
-      "title": "Google Search Consolidated Some Of Its AI Documentation",
-      "url": "https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has been busy updating its Google Search developer documentation on AI guidance and AI Search features. Some of those are about the new click and CTR data in the Search Console reports and some are to consolidate the documentation to clean up some of its older content.",
-      "category": "SEO",
-      "published": "2026-12-02T17:20:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "bef04c4cd1bf",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "source": "Google (Search)",
-      "summary": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "category": "GEO",
-      "published": "2026-12-02T17:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "7dbf302ae762",
-      "title": "Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] via @sejournal, @hethr_campbell",
-      "url": "https://www.searchenginejournal.com/prepare-your-2027-seo-strategy-for-ai-agents-doing-buyers-research-webinar/599741/",
-      "source": "Search Engine Journal",
-      "summary": "Join our December 16 webinar with seoClarity to prepare your 2027 SEO strategy for AI agents researching purchases and learn how to prioritize page improvements. The post Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] appeared first on Search…",
-      "category": "SEO",
-      "published": "2026-12-02T15:34:46Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "1b9acd6f8080",
-      "title": "Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
-      "source": "Search Engine Journal",
-      "summary": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-02T15:00:34Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c53bf0283bb7",
-      "title": "JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data via @sejournal, @JetOctopus",
-      "url": "https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/",
-      "source": "Search Engine Journal",
-      "summary": "For SEO pros asking AI which technical issues to fix first, JetOctopus MCP adds Google Analytics 4 to its crawl, log, and Search Console data. The post JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-02T13:30:28Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "ad48904a5481",
-      "title": "More Leads Won’t Fix A Stalled Pipeline – Find The Constraint First",
-      "url": "https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/",
-      "source": "Search Engine Journal",
-      "summary": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue. The post More Leads Won’t Fix A Stalled Pipeline – Find The Constraint First appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-02T13:00:40Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "b99334ee2f44",
-      "title": "23 Years Covering The Search Industry",
-      "url": "https://www.seroundtable.com/23-years-old-42529.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Today marks the 23rd anniversary of when I started this site, the Search Engine Roundtable. I was 23 years old when I started this site, compiling what the search community and search industry were talking about, and for half of my life now, I've been doing the same thing, day…",
-      "category": "SEO",
-      "published": "2026-12-02T12:51:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "9e5e2c1052eb",
-      "title": "Google AI Overviews For Brands & Its Reputation Management Concerns",
-      "url": "https://www.seroundtable.com/google-ai-overviews-reputation-management-42635.html",
-      "source": "Search Engine Roundtable",
-      "summary": "As you know, Google is showing AI Overviews for brand names now, often and they almost always show up on the right side. But did you know these AI Overviews sometimes don't say the most positive things about your brand?",
-      "category": "GEO",
-      "published": "2026-12-02T12:41:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "68476748a080",
-      "title": "Semrush vs. Peec AI: Track prompts, or win them?",
-      "url": "https://www.semrush.com/blog/semrush-vs-peec-ai/",
-      "source": "Semrush Blog",
-      "summary": "Semrush vs. Peec AI: compare prompt tracking, citation data, pricing, and enterprise features to see which AI visibility platform fits your team.",
-      "category": "GEO",
-      "published": "2026-12-02T12:33:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "d4d2686ee948",
-      "title": "Google Ads AI Disclosure Label: Ad Created Or Edited With AI",
-      "url": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
-      "source": "Search Engine Roundtable",
-      "summary": "We know Google Ads labels some ads with AI labels, such as made with AI or edited with AI. Here is a new label format that says \"AI Disclosure: Ad created or edited with AI.\"",
-      "category": "SEO",
-      "published": "2026-12-02T12:31:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "b150858bfbbe",
-      "title": "How to choose an AI visibility platform with a pilot test",
-      "url": "https://www.semrush.com/blog/choosing-ai-visibility-provider/",
-      "source": "Semrush Blog",
-      "summary": "Learn how to choose an AI visibility platform with a one-week pilot: what to check, what to ask in demos, and a free scorecard to compare your list.",
-      "category": "SEO",
-      "published": "2026-12-02T12:23:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "658210d05202",
-      "title": "Google AI Mode & AI Overview Click Through Rates Aren't Bad For All",
-      "url": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google finally provided click and click-through rate data in Google Search Console for AI Mode and AI Overviews, i.e. generative AI search features, and the click-through rates being shared online are a big mix from some saying they are worse than normal search, some saying they…",
-      "category": "GEO",
-      "published": "2026-12-02T12:21:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "294ddc72ed3b",
-      "title": "December 2026 Google Webmaster Report",
-      "url": "https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Welcome to the December 2026 Google Webmaster Report where I recap the most significant Google organic stories over the past month. Of course, there is the upcoming and pre-announced December core update and the completed November core update...",
-      "category": "Algorithms",
-      "published": "2026-12-02T12:11:00Z",
-      "coverage": 1,
-      "impact": 7.0
     }
   ]
 }
