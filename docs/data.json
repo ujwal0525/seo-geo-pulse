@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:39:12Z",
+  "updated": "2026-12-16T09:08:40Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -18,8 +18,7 @@
     "Seer Interactive",
     "Semrush Blog",
     "SparkToro",
-    "Zyppy Signal",
-    "iPullRank (Rank Report)"
+    "Zyppy Signal"
   ],
   "milestones": [
     {
@@ -31,6 +30,16 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "f413e4ccbf45"
+    },
+    {
+      "date": "2026-12-15",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "f940da93a1fb"
     },
     {
       "date": "2026-12-12",
@@ -811,16 +820,6 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "5428d0b78cbf"
-    },
-    {
-      "date": "2026-10-29",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google: Ads In AI Mode Earning Less Than Traditional Search Ads",
-      "url": "https://www.seroundtable.com/google-ai-mode-ads-earn-less-42417.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "faf4b84fd31c"
     }
   ],
   "competitors": [
@@ -907,6 +906,18 @@
       "source": "Google News",
       "curated": false,
       "id": "2545e6ccd9f0"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Black Forest Labs buys robot maker Mimic",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "d59b0dc8ab7b"
     },
     {
       "date": "2026-12-14",
@@ -1531,21 +1542,42 @@
       "source": "Google News",
       "curated": false,
       "id": "da12776285e7"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs Releases FLUX 3.1 Video, Generating 20-Second AI Videos at a 50% Discount",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUdGNnhUaEdpM2FsTG03OU8yR05HVEIwamt0VHNtMVgzLWIxaG1fQVpFRFUyaFhRQThnU09wcVpxT2l2LXV2bk10YWdnZFk3QXY4ZEFJUGR3cGZKN01WSUNaOE1kNEFJc2Zya0ZfY0dSaWdBRDJGdHptV0xGbzlPN19iVmc5QQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "f0c128e395cf"
     }
   ],
   "items": [
+    {
+      "id": "96fefed8d639",
+      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+      "source": "Search Engine Journal",
+      "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT Business Hub Guide Says Agents Can Publish Automatically appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-16T01:40:40Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "8e0de1933d46",
+      "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Microsoft Bing is rolling out Temporary AI preferences in Bing Webmaster Tools. This is the first step in the new AI controls that Bing, Google, and others announced back in October. Krishna Madhavan from Microsoft wrote on LinkedIn, \"Today, we're introducing Temporary AI…",
+      "category": "SEO",
+      "published": "2026-12-15T20:48:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "3a08649718b9",
+      "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
+      "source": "Search Engine Journal",
+      "summary": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on. The post Google Ads Adds AI Max Filters & A Final URL Suffix Banner appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-15T19:14:43Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "f99a0c7f9ebd",
       "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
@@ -1768,10 +1800,10 @@
     },
     {
       "id": "f0a678a51941",
-      "title": "AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says via @sejournal, @MattGSouthern",
+      "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
       "source": "Search Engine Journal",
-      "summary": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell. The post AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says appeared first on Search Engine Journal .",
+      "summary": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell. The post AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-15T00:24:26Z",
       "coverage": 1,
@@ -4262,39 +4294,6 @@
       "published": "2026-12-02T12:11:00Z",
       "coverage": 1,
       "impact": 7.0
-    },
-    {
-      "id": "79087f056a42",
-      "title": "Google Finally Put AI Clicks in Search Console But Don’t Let Them Become Your KPI",
-      "url": "https://ipullrank.com/search-console-ai-clicks",
-      "source": "iPullRank (Rank Report)",
-      "summary": "On the same day that I published a post arguing that AI Search needs a Total Addressable Market, Google handed us a piece of the first-party data that argument has been missing. In an announcement from Moshe Samet and Hillel Maoz, the Search Console team added clicks and…",
-      "category": "GEO",
-      "published": "2026-12-02T12:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "d68802731fab",
-      "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
-      "source": "Search Engine Journal",
-      "summary": "Google's new disclosures about its fight against AI distillation attacks offer context for the emergence of SERP poisoning. The post Google’s AI Distillation Reports Add New Context To SERP Poisoning appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-02T11:52:57Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c2bc204e1d65",
-      "title": "3 new premium features, and a price increase",
-      "url": "https://www.growth-memo.com/p/3-new-premium-features-and-a-price",
-      "source": "Growth Memo",
-      "summary": "Last chance to get 2026 pricing for 2027",
-      "category": "SEO",
-      "published": "2026-12-02T10:54:52Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
