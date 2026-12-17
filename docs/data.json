@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:55:27Z",
+  "updated": "2026-12-17T20:20:57Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1548,6 +1548,61 @@
   ],
   "items": [
     {
+      "id": "75c281580b0b",
+      "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
+      "url": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
+      "source": "Search Engine Journal",
+      "summary": "Give shoppers a reason to return to out-of-stock product pages with restock alerts, and tell search engines when inventory is back. The post How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-17T18:00:58Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "5004236b2894",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google (Search)",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "category": "SEO",
+      "published": "2026-12-17T17:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "7379159793ef",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "category": "GEO",
+      "published": "2026-12-17T17:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "8f3b3afcd49a",
+      "title": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester",
+      "url": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
+      "source": "Search Engine Journal",
+      "summary": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-17T16:00:56Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "7966859ae94c",
+      "title": "Daily Search Forum Recap: December 17, 2026",
+      "url": "https://www.seroundtable.com/recap-12-17-2026-42787.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web...",
+      "category": "SEO",
+      "published": "2026-12-17T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
       "id": "070bcbfccb0b",
       "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
@@ -1703,10 +1758,10 @@
     },
     {
       "id": "9cdb62b32612",
-      "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
+      "title": "Google’s Sign-In Wall Stops Some Rank Checks At Position 30 via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
       "source": "Search Engine Journal",
-      "summary": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google Rank Trackers Hit A Sign-In Wall After 30 Results appeared first on Search Engine Journal .",
+      "summary": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google’s Sign-In Wall Stops Some Rank Checks At Position 30 appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-17T01:36:10Z",
       "coverage": 1,
@@ -1852,17 +1907,6 @@
       "summary": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query. The post Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared…",
       "category": "SEO",
       "published": "2026-12-16T16:00:30Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "f5d9ccf65bf7",
-      "title": "Daily Search Forum Recap: December 16, 2026",
-      "url": "https://www.seroundtable.com/recap-12-16-2026-42779.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-12-16T15:00:00Z",
       "coverage": 1,
       "impact": 4.0
     },
@@ -4252,50 +4296,6 @@
       "published": "2026-12-04T11:45:41Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "db15b4f4bee8",
-      "title": "Posts On Google Search Central Live 2026 Event",
-      "url": "https://www.seroundtable.com/google-search-central-live-2026-42683.html",
-      "source": "Search Engine Roundtable",
-      "summary": "I was not able to make the Google Search Central Live 2026 event in person but there are plenty of SEOs and marketers there who are sharing content from the event. The event is currently underway, it is one day event, today, December 4th, and here are some of the posts I found…",
-      "category": "SEO",
-      "published": "2026-12-04T11:12:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "37334e20d2ba",
-      "title": "How to Be an Effective SEO Mentor — Whiteboard Friday",
-      "url": "https://moz.com/blog/how-to-be-an-effective-mentor-whiteboard-friday",
-      "source": "Moz Blog",
-      "summary": "When you're set up for success, being a mentor can be a rewarding experience for you and your mentee. Miracle’s in-depth framework presented in this week’s Whiteboard Friday covers considerations like building trust, setting boundaries, and the qualities that make a great mentor.",
-      "category": "SEO",
-      "published": "2026-12-04T08:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "37ac16161a0b",
-      "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
-      "source": "Search Engine Journal",
-      "summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google’s UK AI Click Tag Is Already Showing Up In Shared Links appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-04T02:57:41Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "513f2a6d4f3d",
-      "title": "Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
-      "source": "Search Engine Journal",
-      "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-12-04T02:24:36Z",
-      "coverage": 1,
-      "impact": 6.0
     }
   ]
 }
