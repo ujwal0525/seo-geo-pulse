@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:51:17Z",
+  "updated": "2026-12-17T04:54:04Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -61,6 +61,26 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "fff6f347ad87"
+    },
+    {
+      "date": "2026-12-16",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "2816dc9216dd"
+    },
+    {
+      "date": "2026-12-16",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+      "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "97e42c8bb948"
     },
     {
       "date": "2026-12-15",
@@ -801,29 +821,33 @@
       "source": "OpenAI",
       "curated": false,
       "id": "7fc7e94f9b27"
-    },
-    {
-      "date": "2026-11-04",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "e6e828d68498"
-    },
-    {
-      "date": "2026-11-04",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Introducing Images 2.6",
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "f743b101642b"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-17",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ElevenLabs launches ElevenCreative MCP for ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjFfNmZmVVhHVXJHY2pSVVI2TWdrWjlGdE1hNkpDS3dVaEstY3kxVFZjX2VRbmZkY2NUMnlFVmppTFBNUUUyVm9HUnlZTjlxSmVRYlJEVHZTdUpTTm1qNzA5UkI0YlFuWTZfRUxyYmptWXlUSS1lRjZydzBFSUVvOEF2Z3ktMzlyOUE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "5a37bd872c59"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ElevenLabs launches ElevenCreative MCP to bring voices, music and sound into ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvanRFYkJhMUJ2M3VUQzFHeUlPUzhQZDZycGNpQjQycGJsR1kwZkpSdWVJeDZWY1RXNVU2UzlvOVBCUDFCcEV3b0FmLWt6b05JSnl4bV91c2lTVXRSRnBxMWRpMFlmVjV5NkIzYTJxeFlDOS1CMGpmS0NSRkhBUEE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "c1d1ef12f0eb"
+    },
     {
       "date": "2026-12-16",
       "company": "ElevenLabs",
@@ -883,6 +907,18 @@
       "source": "Google News",
       "curated": false,
       "id": "a07dd18e570e"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVRZeG1UNTFkTXUyaE00U1pRX1dPUzdlTFFCaGZMOTlsMDJfT2JXUmxOdGlxS2xFV2lYWms0YXh2RmJjQXE2QW5YNjB5ZndXem94YlJ3b2ZkeHc5NE5ob2hkdUY2UGVtUTc4T09Ld18yY3duQ1VCdVlWT3g5aEEyRl9SeDhWRWp1cWE3eHVuaGtoUEc0TXJ0aHpnVm53UklRZW10WERQRDFPaktJalJLb2h2OA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b1d4cccf2375"
     },
     {
       "date": "2026-12-15",
@@ -1507,45 +1543,64 @@
       "source": "Google News",
       "curated": false,
       "id": "4a1814085b62"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs releases AI video model that combines image, video and audio references",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnFKWDc1aXgxTVZpOEhxRWJQSHpKOWQ0QXd1dWNwVUZHRWpuYkJzSUdzZXQ0SEtIODVOMmtKNUZWcHlQbXE4OVVQNEdoVXZJcl96ZzZ4dGhkaFUzZHc0S2kwZ3FDYTFHRnhTOXJuODU4LWRoS0FBay1QVnUzS1JHWGJ1RVptV0ROdnVyV1FmT3NOQlVoSC0zX0ViRGMzb29nSUhiUGJSeV9ZUDZWX01ob3RlaVlzMGFMZ3FyeUN6UQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "886d1429a3a9"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs unveils FLUX 3.1 Video AI model for up to 20-second videos",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ05ZMDN0cXREY2RZeTM5bzA5V0U4dFF4Y08yUHBGTGdHOWVmN1JvSWh3Mi1TWnU2ejBHLVJWSWgybzR6Y2Z0bmZtVEFzb2lMaGNzYzVkb0RLem9hMmo0azhBSmZPQ05EaG9JNVA0T2hDRWFpc3B5SWo4cGt4eXJVUnc5cGZiWlRzTy01YkRUWExKM3p0aEtId2NkRGdZbml0WS1VS3pCTWwxR3k5LWxuSnRkY3ZuN2QweTYyMEV3?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "966f052728dc"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs buys Mimic in nine-figure deal to build factory robots",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUmkySEtQSDZJNnZ0MlI3UVFFMmo3VjQzMGJfUjlVeHZNRi1ZTDhJWlJGaS1QU1Q0WTVYRFM5VXg3bGd1YnJ4NEc0WDdSeTVzbUF4ekFDNU1IdVdQaU96d0FuclVMaHZhNi1TSzd1SXZlaDVEc1ljb3BTOXRySWcxY2tmUFRxSlljdGJicnBrQ2JJYTR6WjkzV0QxTlc1QUJrOVlVdW5kRFY2dw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b8a8ce1d7499"
     }
   ],
   "items": [
+    {
+      "id": "9cdb62b32612",
+      "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+      "source": "Search Engine Journal",
+      "summary": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google Rank Trackers Hit A Sign-In Wall After 30 Results appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-17T01:36:10Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "ad1a866793a3",
+      "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
+      "source": "Search Engine Journal",
+      "summary": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-16T23:50:38Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "eab0b1340f1f",
+      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+      "source": "Search Engine Journal",
+      "summary": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December’s Still Rolling Out appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-16T23:20:13Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "4f9392588c2a",
+      "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+      "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has just pre-announced the January 2027 core update, saying this core update will roll out sometime in January 2027. Google said this January 2027 core update \"focuses on improving how our systems evaluate content, including freshness, especially when people ask longer…",
+      "category": "Algorithms",
+      "published": "2026-12-16T23:10:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "7bdd0fd139a9",
+      "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Search now requires users to sign in to their Google accounts to view results beyond page three of the search results. This is affecting SEO tools that track queries beyond page four (30 search results).",
+      "category": "SEO",
+      "published": "2026-12-16T20:48:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "975b16d873ff",
       "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
@@ -1734,6 +1789,17 @@
       "impact": 4.0
     },
     {
+      "id": "29216394836e",
+      "title": "GEO Metrics: Definitions and Benchmarks for AI Visibility",
+      "url": "https://foundationinc.co/lab/geo-metrics",
+      "source": "Ross Simmonds (Foundation)",
+      "summary": "GEO metrics measure how AI engines treat your brand: whether answers mention and recommend you, and which pages they cite as proof. The core set is visibility score, Share of Voice, citation share, sentiment, and accuracy, reported per engine. When someone asks ChatGPT, “What’s…",
+      "category": "GEO",
+      "published": "2026-12-16T12:37:31Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
       "id": "2269e1c9ebf3",
       "title": "Google Merchant Center AI-Generated Short Titles Feature",
       "url": "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html",
@@ -1790,10 +1856,10 @@
     },
     {
       "id": "96fefed8d639",
-      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+      "title": "OpenAI’s Business Hub Guide Adds Auto-Publish For Business Agents via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
       "source": "Search Engine Journal",
-      "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT Business Hub Guide Says Agents Can Publish Automatically appeared first on Search Engine Journal .",
+      "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post OpenAI’s Business Hub Guide Adds Auto-Publish For Business Agents appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-16T01:40:40Z",
       "coverage": 1,
@@ -1834,10 +1900,10 @@
     },
     {
       "id": "3a08649718b9",
-      "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+      "title": "Google AI Max Campaigns Using Final URL Expansion Get A Suffix Banner via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
       "source": "Search Engine Journal",
-      "summary": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on. The post Google Ads Adds AI Max Filters & A Final URL Suffix Banner appeared first on Search Engine Journal .",
+      "summary": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on. The post Google AI Max Campaigns Using Final URL Expansion Get A Suffix Banner appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-15T19:14:43Z",
       "coverage": 1,
@@ -4229,72 +4295,6 @@
       "published": "2026-12-03T13:00:26Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "2e0e14e773c8",
-      "title": "Google Hotel Center Updates Free Booking Link Impressions Reporting",
-      "url": "https://www.seroundtable.com/google-hotel-center-free-booking-link-impressions-change-42671.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has updated how it counts some free booking link impressions within Hotel Center. Google said it is now better at preventing duplicate counts during real-time price updates. This is a reporting change and not a change to the actual clicks you receive through the free…",
-      "category": "SEO",
-      "published": "2026-12-03T12:51:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3271d6299214",
-      "title": "Google European Ecosystem Carousel Also Shows In AI Mode",
-      "url": "https://www.seroundtable.com/google-european-ecosystem-carousel-ai-mode-42673.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google updated its Ecosystem carousel in Google Search help document to say that this carousel may also show up in the AI Mode results. Google wrote, \"The ecosystem carousel is now available in AI Mode.\"",
-      "category": "GEO",
-      "published": "2026-12-03T12:41:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "f834c0c089c2",
-      "title": "Google: Previous Spammy Domain History Can Be Problematic For A While",
-      "url": "https://www.seroundtable.com/google-spammy-domain-history-seo-42661.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google's John Mueller confirmed, once again, that the previous spammy history of a domain name can be problematic for the site \"for a while\" even after it has removed the spam or has a brand new domain name ownership and website.",
-      "category": "SEO",
-      "published": "2026-12-03T12:31:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "343b4fdb8b3a",
-      "title": "Google Corrects How Googlebot Interprets robots.txt Specs",
-      "url": "https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has updated its How Google interprets the robots.txt specification help document, specifically the Handling of errors and HTTP status codes section, to correct some information. Google said, \"The update adds 429 alongside 5xx errors, corrects how uncached 5xx errors are…",
-      "category": "SEO",
-      "published": "2026-12-03T12:21:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "5c2c7bb412a4",
-      "title": "Google AI Overviews With Follow Up Query Carousel",
-      "url": "https://www.seroundtable.com/google-ai-overviews-follow-up-query-carousel-42660.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Did you know Google can show a carousel of links in the AI Overview that do follow-up queries into AI Mode. I don't think this is particularly new but it is rare to see.",
-      "category": "GEO",
-      "published": "2026-12-03T12:11:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "27aa06d7e1c5",
-      "title": "Google Shopping Ads Being Removed From Italy On Dec. 16",
-      "url": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google sent out notices to Google Ads advertisers who run Shopping Ads campaigns in Italy, informing them that Google is temporarily removing Shopping Ads in Italy starting December 16, 2026 over an \"interim injunction.\"",
-      "category": "SEO",
-      "published": "2026-12-03T12:05:00Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
