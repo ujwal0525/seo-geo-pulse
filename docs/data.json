@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:54:04Z",
+  "updated": "2026-12-17T14:55:27Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -19,9 +19,20 @@
     "Seer Interactive",
     "Semrush Blog",
     "SparkToro",
-    "Zyppy Signal"
+    "Zyppy Signal",
+    "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-17",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
+      "url": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "e0c883ddadd0"
+    },
     {
       "date": "2026-12-16",
       "family": "engine",
@@ -811,16 +822,6 @@
       "source": "OpenAI",
       "curated": false,
       "id": "23ea3566bf0d"
-    },
-    {
-      "date": "2026-11-05",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "7fc7e94f9b27"
     }
   ],
   "competitors": [
@@ -847,6 +848,78 @@
       "source": "Google News",
       "curated": false,
       "id": "c1d1ef12f0eb"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Stability AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Make an audio model yours: Introducing Signature Models",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTEtyS0VEZkZid09KVmZCQng3Nll4NjdBODFiRHJRSDZOaExkLUZmNmpYUGpYMG9hN0lHdlMxUjAzTE9sT1k0ME5jcUxwU2pEZFNHWFFpbHkxSkswOWJDOXZLeXE2eExiMWVFZGNURHVzY1pjc0hNYlRmSnhBVWN1eA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "3fb8beb1c43f"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Stability AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Stability AI Launches Signature Models for Custom Audio Generation",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3Y2eTZPX0Y3TnhOR0kwTTBaR1hwaHlrWFBDVU1mb1ZsQm85QWcwWjJudURNWF95VlRaTEloYTJ4TWNWdG5SX243VVgweDNqdjlqUE45OUZUZXZuM3lSUzJnbkpMdjVkc2Q5eVJBcHNQbVVTNFl1ejU4VkpFZDhXY29iS2IzUXR6RTZaejZoeUlFdw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "75a3a4e5bb8c"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Stability AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Stability AI Introduces Signature Models Beta for Custom Audio",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWm1la0otMkpMUHA4N2M1eGo1ZFY3WFFZTXVxN3pzLXg4RXZ5enhZd3VXVjBuQjVSd3dCS1d3alRybFVqekNFQjlOb1BfamVWaHZkYTROTDRDUUE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "dec038101aa5"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 billion",
+      "title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wYThkY1dsZVlyUFRza0NxMXQtbUdqaVFlTG1zRzlGNXpkM2NFX1FxM2R1ZnBmbG1RZGdQMVpwWDdYREZOVFA5OVNmQ3RXY1FHaHNRbE9zOU4tZTNSTmFWX0x1eDRHQlNWVTRhUTgxOFg3dF9LMmE4?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "bf55e52dce0c"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 Billion",
+      "title": "Higgsfield $15 Billion Valuation: AI Video Company Funding",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTV2YUdpWWdJN0lUTUdnMVg4VDJrd2w5eF9zQ2luN1lTYklsdkYwVFR1QkZnOXNwVzE5SGtSOUpyTlRwZ2x6RFNiM1haNWdWX185VXhVUnlIMk0wNm5QRENQX19ZZy11YmdhTXBIREpTQUg3NlhTNGdld1AwenBzVGRrX2ZEX2Fj?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "44688f7e2e26"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Black Forest Labs Acquires Mimic Robotics in Nine-Figure Deal, Creates Industrial Robotics Division",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVptbGxOTUFwSlVTUjQtTFdzQjM1RTZQUWYza2M5MkdjcmZweGRjdUFaV2hWUnBCWUY4XzVtazFtS2d4SjFPWU1IRE1vcE85NHk3LXhhQm5sMGZOX0piZGJLQjZNb3p4QU04cDBrNEVSS0tINGtpckREU1oza0szSWZzZWFtWmJnS0VkOWR1MXZIUzJhc0xCX0cxZ1JHQ1lGQVJZa1hxc0V6MnlXTm1FU0diRTBfZUxDSXRJdWFUSnVCMmJIcXNLc1RBVUxCYlUwRXc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "c3ebd1525533"
     },
     {
       "date": "2026-12-16",
@@ -919,6 +992,30 @@
       "source": "Google News",
       "curated": false,
       "id": "b1d4cccf2375"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Luma AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVc1bjN1aktGM3F1TThfeGM0TDZ1eC1qTDdnRVRCZUctUXkxQzIwSFFiYV9DYU0xS2p4VWpiYjFJNU1iLTAzdXRkV0RnYVRqNTBrT091VDZBRmpFZDFpRDVOWmFoMW8xQ2RYUzdsZE44ZHZ5Q1kxQVFWU2hGV19NSENFelQ1UEJjN3FrblVrOUlHOWo2SHlzZGQwZDA1UkhqaWFLX2Rqa0FWWEZXc0FQT2dvTFVjbzhJbEVaOHhiQkNIdTB4WmR4QVdtMUZ4aGVwR3dZ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a689a42a7859"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Krea",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Asking the hard questions: MCR-Ateneo launches Climate Conversations webinar series with session on climate overshoot",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkVPeFdlOXJWamtOZnVSNjZ4Vlp4Wm9aSUZra3p6UFBNeGVSZ1duMTVoSnJXRFZ0QzFiVEx4Q3RLaWN6bnhodzZCS1haWFUwY1VRdWJFN0hRNjRUYkhvTlgtSEt1QWdEOVhwVXBuS0k2dXQ4UXpjSDBrb2twYkVVSzRiNnR5ajE1MmhldnFkRm5JclF4a2g0TUkyaVFlMzROcFh1Zi1mdHBhLXZRNGNob3N4SG02UlZ6c2pxbzhBQQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "fe1c3359e744"
     },
     {
       "date": "2026-12-15",
@@ -1447,105 +1544,163 @@
       "source": "Google News",
       "curated": false,
       "id": "8561eaeb3cd9"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "730473a54a09"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs acquires Mimic Robotics to expand AI research into industrial robotics and manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWm9UUkphVXdablJRcC16T0VOR0g5cVdkbllrNklVMlR0Y3U2VjI0di1Udl9DYmdTVGZwU2hCNlhkU1Y0NDBMd0xFRTRMdVRCXzhsaWhjM09KUnBPTTZNZVUxTWtPckhnbGJRb1Q3eExDejRHSVN5Y1ZQSnZQQ3FDZUZyVHZpaXhpTk5jTkZ2dTJBaXpDY2ZKT01ZYzdZbHQ1d29ERGlHVXZoNHF0MnRVaUFkS2p4c3VQd2hPag?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "551ff155f08a"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjhfTHpuZGFTcjRaaXNxNDMzaUcydF93cVJrN0dKbTItcjFkTVhhS3JjcU40WjJwZDRKbEhXVFNhb0FWNkRWUHBHOEdIUmJmeFJiTnhGX0FDVldJYkZ5MzR3SG1vUURkaDB1ck1pNzY1YTl0cXB0SGxiODBXYmlka0k4ekFaaDk2d18yRUswWkM0cm5SalJXQnNlYnh6U3g1d2ZuY0tHNThDamQ1OUd2OTNUb0NBdk1KcEdicEZ3?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "c826568d8f12"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b687163e4d93"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "744e30bd9cbc"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires Mimic to Equip Factories with AI",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTlxSlVuVWd2cWthWUdQOXV2eXFmWS1HaXNTWnJDMnNBcEpJWVQyVm5WejVkdzB3ckRnTkU5d2phRlZ6NmRFNlhDWG5ScXpDSXB3ZjROOXl4UHpzZ1d3UVhDNnRfRVRDUndCNzNQb2xOUjN6SmFDaG5ZMEJ4V3FYRnN4U09ySkNxNlFNaGk0V1l0d3FxelA0Zk5kVQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "9802475d0850"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires mimic: 60+ Staff, Audi Robots",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXU1eF9zdF9VbjIyVm10enB4ZFZLZHRZbFRrVkNCOW5TM2IweFREVUlnZ2EzRTBsSlVlamVOcGJmWFM3a1ViZGZGV1MwUmZQSDRJcGJVaHVPU0JUQVpiR2hVNHBUd3hOWmhzUUZ5aFBDRFZRZnIzQ25YZ1B6d1FYa0xZN2U5Uk1LRlIzTUpmWlpFcS1uT1Fhd0lzZzhoYW1LUk9qUUd6bVlnRVQ4OGlTZ1J3?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "668103852c9f"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires Zurich Robotics Startup Mimic, Entering Physical AI",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UM3llVHU3blY3RS0xRFB2NlJYVk9QUk11MDh3N29FWlNmM1pJVkxLb2ZvQk5vWnI4RnpRdlA3QWpPWHFFeWU0ZmhGd1pNZDVnTGdrVVFCN2hLNzRscTJ2N0NDcE1aak0yOUJ1T2tGeDFkRWlRUEE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "4a1814085b62"
     }
   ],
   "items": [
+    {
+      "id": "070bcbfccb0b",
+      "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
+      "source": "Search Engine Journal",
+      "summary": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages. The post What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-17T13:00:13Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "1e0a765f1ecc",
+      "title": "Google To Publishers Losing Google Discover Traffic: Adapt...",
+      "url": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Vikram Dhillon, a Manager, Trust and Safety, Search Discover at Google, told publishers who are losing traffic from Google Discover that they need to adapt. Google is adapting to what users are expecting with these new experiences and, I guess, so should publishers.",
+      "category": "SEO",
+      "published": "2026-12-17T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "a03e82e4dc76",
+      "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
+      "url": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Several weeks ago, Google announced it would turn off Google Search for K-12 schools unless administrators turn on AI search features, like AI Mode and AI Overviews. Fast forward, and Google agreed to a $1 billion settlement with the Federal Trade Commission and to give schools…",
+      "category": "GEO",
+      "published": "2026-12-17T12:41:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "65800b29d75b",
+      "title": "Google Merchant Center Shipping Advanced Cost Table Increased",
+      "url": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Merchant Center increased its advanced cost table from 25 rows and 10 columns to 50 rows and 50 columns. You can use an \"Advanced cost table\" to calculate shipping costs based on multiple factors, such as price, weight, destination, and number of items, Google explains.",
+      "category": "SEO",
+      "published": "2026-12-17T12:31:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "a91ed71703cb",
+      "title": "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
+      "url": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google now says it can take up to 30 days for a new or recently verified profile to show up consistently in Google search results. So after you add and verify your business in Google Business Profiles, give it a month to see where it lands within Google Search and Google Maps…",
+      "category": "SEO",
+      "published": "2026-12-17T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "835a7e8701d7",
+      "title": "Google May Not Immediately Delete Your Business Listing After You Remove It",
+      "url": "https://www.seroundtable.com/google-business-profile-removal-42778.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google updated its Google Business Profiles help document on request removal of a Business Profile from Google Search & Maps to say that even after you close or remove your business, Google still may not immediately remove your business from Google Search and Google Maps.",
+      "category": "SEO",
+      "published": "2026-12-17T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "7ffeec13dc30",
+      "title": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
+      "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+      "source": "Ahrefs Blog",
+      "summary": "Now you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display, email, newsletters, referrals, and direct. Find your competitor’s hottest social content, track down the niche communities…",
+      "category": "SEO",
+      "published": "2026-12-17T12:05:06Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "1164f5611ec1",
+      "title": "The Anatomy of the Perfectly Optimized Content Ecosystem",
+      "url": "https://ipullrank.com/optimized-content-ecosystem",
+      "source": "iPullRank (Rank Report)",
+      "summary": "Since AI Search and classic Search share a lot of the same foundations, many people look to apply much of the old tactical methodology to the new environment. Recently, I saw someone attempt to update the concept of the “perfectly optimized page.” For those who are unfamiliar…",
+      "category": "GEO",
+      "published": "2026-12-17T12:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "c2071c4b7b73",
+      "title": "Create an AI Brand Visibility Report [+ Template]",
+      "url": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
+      "source": "Semrush Blog",
+      "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included.",
+      "category": "GEO",
+      "published": "2026-12-17T10:24:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "a82348e65eb3",
+      "title": "What is answer engine optimization (and how to do it)",
+      "url": "https://www.semrush.com/blog/answer-engine-optimization/",
+      "source": "Semrush Blog",
+      "summary": "Answer engine optimization helps ChatGPT and AI Mode cite your brand. See the steps and how to track it.",
+      "category": "GEO",
+      "published": "2026-12-17T09:59:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "7d135707e00c",
+      "title": "LLM optimization (LLMO): Get AI to talk about your brand",
+      "url": "https://www.semrush.com/blog/llm-optimization/",
+      "source": "Semrush Blog",
+      "summary": "Learn how LLM optimization (LLMO) can help you get more visibility in ChatGPT, Google AI Mode, and more.",
+      "category": "GEO",
+      "published": "2026-12-17T09:44:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "5749fb43538f",
+      "title": "Why ChatGPT cites help docs (and how to make yours AI-ready)",
+      "url": "https://www.semrush.com/blog/knowledge-base-ai-citations/",
+      "source": "Semrush Blog",
+      "summary": "ChatGPT now cites help docs more than listicles. See why, what the most-cited help pages have in common, and seven steps to make your knowledge base AI-ready.",
+      "category": "GEO",
+      "published": "2026-12-17T09:29:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "bf7b5f8d3779",
+      "title": "8 best AI SEO tools for 2027 (tested firsthand)",
+      "url": "https://www.semrush.com/blog/best-ai-seo-tools/",
+      "source": "Semrush Blog",
+      "summary": "Discover the top AI SEO tools to track visibility, optimize content, and automate workflows. Real tests, clear picks, and expert tips for 2027.",
+      "category": "SEO",
+      "published": "2026-12-17T09:10:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "959de502dde8",
+      "title": "What 60 Million Prompts Reveal About Real-World AI Adoption",
+      "url": "https://dejan.ai/blog/what-60-million-prompts-reveal-about-real-world-ai-adoption/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Google's ATLAS 2.0 report analyzes 60 million interactions across 151 countries, showing where conversational AI actually lands in daily work and personal life.",
+      "category": "GEO",
+      "published": "2026-12-17T07:04:22Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "9cdb62b32612",
       "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
@@ -1556,6 +1711,17 @@
       "published": "2026-12-17T01:36:10Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "category": "GEO",
+      "published": "2026-12-17T00:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
     },
     {
       "id": "ad1a866793a3",
@@ -1636,10 +1802,10 @@
     },
     {
       "id": "284409c9a52a",
-      "title": "Integrated Marketing Starts With One Market Story – Most Teams Skip It",
+      "title": "Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone",
       "url": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
       "source": "Search Engine Journal",
-      "summary": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving. The post Integrated Marketing Starts With One Market Story – Most Teams Skip It appeared first on Search Engine Journal .",
+      "summary": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving. The post Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-16T18:00:00Z",
       "coverage": 1,
@@ -4130,171 +4296,6 @@
       "published": "2026-12-04T02:24:36Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "69e34f9980eb",
-      "title": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
-      "url": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google updated the aggregator feature and supplier feature help documentation to state that these features can also in the AI Mode and AI Overviews results within Google Search. This follows Google's update to the ecosystem carousel documentation earlier today, which added AI…",
-      "category": "GEO",
-      "published": "2026-12-04T02:13:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "25616dd2709c",
-      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
-      "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini 4 Neon, for Google AI Pro & Ultra subscribers. Google announced Gemini 4 Neon a couple of weeks ago and it is now finally in Google AI Mode.",
-      "category": "GEO",
-      "published": "2026-12-04T02:02:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "9df62d6d760b",
-      "title": "Sans AI: Fact Sheet and Technical Assessment",
-      "url": "https://dejan.ai/blog/sans-ai-review/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "Technical audit of Sans AI (Chrome extension v4.5.8) across Social, Web, and PDF modes, testing AI vision models, automated decoding, SEO indexing, page bloat, and accessibility.",
-      "category": "SEO",
-      "published": "2026-12-04T01:48:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "6c7d117aaa8b",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "category": "SEO",
-      "published": "2026-12-04T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "089898cd2822",
-      "title": "Reddit Ads for B2B: When They Beat LinkedIn, and When They Don’t",
-      "url": "https://foundationinc.co/lab/reddit-ads-vs-linkedin-ads/",
-      "source": "Ross Simmonds (Foundation)",
-      "summary": "LinkedIn is the default B2B ad channel, meaning your ads compete in a feed full of similar offers. On Reddit, your ad appears next to buyers discussing what to use. Neither platform wins every time. But Reddit’s reputation as a developer channel leads teams selling to HR…",
-      "category": "SEO",
-      "published": "2026-12-03T20:43:41Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "c16e7f8ffde6",
-      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
-      "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
-      "source": "Search Engine Journal",
-      "summary": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse. The post Your AI Shopping Assistant Chooses From What The Store Hands It appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-03T20:00:57Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "4115506c8754",
-      "title": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
-      "url": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
-      "source": "Search Engine Roundtable",
-      "summary": "I am hearing rumors of really big changes coming to the Google Shopping carousel within most of the European regions where instead of competing for individual ad positions within a Google Shopping Ads carousel, Comparison Shopping Services (CSSs) will now compete to display…",
-      "category": "SEO",
-      "published": "2026-12-03T18:45:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "6c3cb121fb9f",
-      "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
-      "url": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
-      "source": "Search Engine Journal",
-      "summary": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it The post Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-03T18:00:09Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "6766ee4f46c0",
-      "title": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
-      "url": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html",
-      "source": "Search Engine Roundtable",
-      "summary": "If you lost followers on your publisher or creators Google Search Profile, you are not alone. This is due to the new Favorites feature that is combining the preferred sources and follow feature and the data is still migrating. Rajan Patel from Google said on X, \"We're migrating…",
-      "category": "SEO",
-      "published": "2026-12-03T17:57:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "a3f759c32ef1",
-      "title": "For smaller brands, the AI search opportunity is in the long tail",
-      "url": "https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/",
-      "source": "Semrush Blog",
-      "summary": "Learn how smaller brands can improve AI visibility by focusing on specific prompts that match their strengths and business model.",
-      "category": "GEO",
-      "published": "2026-12-03T15:05:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "47796d732e68",
-      "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
-      "url": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
-      "source": "Search Engine Journal",
-      "summary": "Search Console, ChatGPT’s Business Hub, and Bing Webmaster Tools Ai visibility first-party count – why the three will never agree. The post Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-03T15:00:20Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c059ed6aeda7",
-      "title": "AI citations vs. mentions: differences and how to track both",
-      "url": "https://www.semrush.com/blog/ai-citations-vs-mentions/",
-      "source": "Semrush Blog",
-      "summary": "AI citations vs. mentions: what each one tells you about your AI visibility, and how to track both.",
-      "category": "GEO",
-      "published": "2026-12-03T14:54:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "455726a3670e",
-      "title": "AI reputation management: Correct false AI claims",
-      "url": "https://www.semrush.com/blog/ai-reputation-management/",
-      "source": "Semrush Blog",
-      "summary": "AI reputation management fixes what chatbots get wrong about your brand. 57.5% of AI users have skipped a purchase over a chatbot‘s answer.",
-      "category": "SEO",
-      "published": "2026-12-03T14:41:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "cf4c73d79350",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "category": "SEO",
-      "published": "2026-12-03T14:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "d7951cb76258",
-      "title": "The Panda-Style Update Happened – Google Called It The November Core Update via @sejournal, @TaylorDanRW",
-      "url": "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
-      "source": "Search Engine Journal",
-      "summary": "Templated sections lost visibility in Google's November core update, giving site owners a place to start their review before December. The post The Panda-Style Update Happened – Google Called It The November Core Update appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-12-03T13:00:26Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
