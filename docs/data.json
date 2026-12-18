@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:14:38Z",
+  "updated": "2026-12-18T14:45:04Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,26 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-18",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "a3e9565e80d0"
+    },
+    {
+      "date": "2026-12-18",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
+      "url": "https://www.seroundtable.com/video-12-18-2026-42789.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "9abe6d58cba0"
+    },
     {
       "date": "2026-12-17",
       "family": "engine",
@@ -802,29 +822,45 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "3455825a1f6f"
-    },
-    {
-      "date": "2026-11-09",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "How VistaPrint helps small businesses get the word out",
-      "url": "https://openai.com/ads/customers/vistaprint",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "109d2082c59f"
-    },
-    {
-      "date": "2026-11-05",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "source": "OpenAI",
-      "curated": false,
-      "id": "23ea3566bf0d"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-18",
+      "company": "Ideogram",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Canva Dream Lab Launched With 22 AI Models in One Studio, YouTube Shorts Publishing Rolled Out",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wYVlsT0lNbjRoMEVqQnBUdy1GQnJJUnRyeWZwcEI0ZE9XWmxLekpUSTNjdEFKOGROTDdjZF9HRGRiZjkwek5VTnJwWHBZWXhUUzNGOTBlZnd5eVZQNjhFb1oyU1J6WW8ySFlyOGw4TFc3bEZBekZTOXd6WQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "58c9e39f5192"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWmVseHlfdURBOVBGYm9hNExTQ0hrZER0TzIzWUlMclZQNmUwMXF5OHFOWXdVTXpId1Z1bDFXT0JibEp2MFNfbFVHLVlZVGE1cmI1UnJhOTFmNzFfNjBucFRUWEZCQ1Y2aWVUaVZzdGk0VC1IUkFTc1ZQMHJQQUdybDk5RHVrUlU5bGNZTEtGV2EtV3BO?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "db9f2e1b68c7"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 Billion",
+      "title": "Higgsfield CTO Details Growth of AI Video Startup Reportedly Nearing $15 Billion Valuation",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV09RYXY1d0VFWGxNcV93U25jaUhKY3JBSlk1YWFmUUtWalJsMFl3RGFKUUhER25zQ2NoalduTW1NSVhKWG1Ybk4zWVA4d1cyVS1TTkVUOWpwV0w0NkdCNVMwbUdaR0RhTUltWWpVelYwU0tPUWd5ZHM3U1cwOXctaGlkN2tSOXdSNHZJdm85XzBPbHVzaVhLcDVnSG9saFpSM1hqekRPMkE4X0c4REQ5TndjbG1CLU0tQ19yb0ZESE1nMm51aEhnR28xRTU0NDFETkY0SjZjNWNLQmI3cHJQa0lB?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "8b49429af59b"
+    },
     {
       "date": "2026-12-17",
       "company": "ElevenLabs",
@@ -920,6 +956,30 @@
       "source": "Google News",
       "curated": false,
       "id": "c3ebd1525533"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ElevenLabs launches Voice Design v4 to create more realistic voices",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90eXlkR0VqZHFjUmtIdnFGc2lpbnRhRXo3S04wc3p2SzNoZkVhLVFkekVyZWhLYWRKQU9IRnEyVHRPN0I1aWlJSTFNeUFRYjZLYjRBaDNicnk4dThmTlJyRjh3OGsxY25lai1TblR1WDNoTEszUXlj?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a1ae16d1836f"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "HeyGen",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Parasail launches a paid AI priority lane, Rohan Paul reports",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE94QXhObXRvaFRLV081Wml0enlmQkdYTUN1VWZxc1RYd2w4NGlhajJvMXZWNGxsZ0o3TG02ZlFRMV9nUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1c789c89ae75"
     },
     {
       "date": "2026-12-16",
@@ -1030,6 +1090,18 @@
       "id": "d0726368f366"
     },
     {
+      "date": "2026-12-16",
+      "company": "HeyGen",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$1 billion · $20 billion",
+      "title": "Cyera says it raised $1 billion at a $20 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9tMzhIZ0ZxZ0d3VWFtU3VFbXJSeThiYVlPU05nYXN0RE5lSkgxOHZBNVJEdWFuaWRlUlVaZ2dFRExVUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "9323b17528b2"
+    },
+    {
       "date": "2026-12-15",
       "company": "Recraft",
       "front": "GenAI Media",
@@ -1136,6 +1208,18 @@
       "source": "Google News",
       "curated": false,
       "id": "8eb854768b4b"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "HeyGen",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "$180 million",
+      "title": "All Purpose debuts with $180 million to make AI agents play nice",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBJZzk2NzRxcFkzVjJoWjJhOUtya2ZZSWJRck1ILUEzTEJTc21GS2ZKOEJvaER4UFhKckowckRfVHNodw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "5128e22ce3b9"
     },
     {
       "date": "2026-12-14",
@@ -1460,93 +1544,130 @@
       "source": "Google News",
       "curated": false,
       "id": "6358db8336b6"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Ideogram",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Ideogram 4.6 Dev, a locally executable image generation AI, has been released, boasting advanced image editing capabilities and test results that surpass Nano Banana 3.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DcmswZ3dmMWFtakZNTWpQb0ZTdlhVODA2Rk9LMEl3SlpOM0lfeFE3ak1nWmpQWHNUeGdqSmMzcXkyVmdVYVlvWTNmdTZiX05Gd045N2hic21jNE5yc0lWeVRpelk3SW83S3hz?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "bbab72211367"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "ElevenLabs launches ElevenAI for meeting notes and dictation",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWFEbzk2RUYtcGtLdm5jRWZfejBMRGpVa1Y1VS1ZTnZOaFJjRnlIZjdFMmpGcXVTUnB0YW5xX0xvUmI3Y0pHNGlfTHk1Sk1pc2ZCWmt6aV9JSTQ2bkl1Mks4cHBfSlptQXF1Mms3OHJuNFdHakZNOFBnQklmUVZwUjJ2NU00dzJSMllGWHNWNmpWSGJpdW5F?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1e58daf30ae8"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Huntress Teams Up with ElevenLabs to Fight AI-Powered Cybercrime with New Deepfake and Multilingual Security Training",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUFcwNlJHNGhucjRXVVRoMXEybV9OeDNFb1NmVmFhamNrcXd4UURkNWpPc2YwYUFkdzVqMG51LTF3RHZjMzhZNl92UXlxeUFTS2E2MEtLUWhuaThVZ3lwd3U2LS0ySDNWMFF6b2NBTnpjb2ZNZFhtenFlbDhsa3hzNHBFVGhXMTVwX3oyN1puQUVOUXRqU3dDQW5kek1oWGhTQjltRzhPeEsyS3RFWkJoZUFKNXN0aGhIWmZIZF96VDZaZTJBbE5jTkE2c1g0eUFVX2k3cmtXcEdCUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "3f10a07c887a"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NGVHFqOEhIWkEwand0d1YyVk91T2MtblJ0dUZyQWFlZjczNnVLNXl4QkNSSmp2VEhEeEtBbWZHRFFxYXIxNzItVEo1N0dVUXhJNDVvUlpUanFQQ19ic3hSQWpwRmd2MlFMSkdGWFJlbXhoanhqd1RTc1czeWt5dXByTjZjY0stU3pLbldGNzJVbFRB?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d13852eebfb3"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires Robotics Firm to Challenge China",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "fc6b9e7a7ab7"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs buys Mimic Robotics in a nine-figure deal",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0RPWVpSc3RLNTA3YTl4OTFaRjUyd1RmWW54RHFBNnBMdGRTUEd6TUNIei14UHJtVVpKd0s3TEZJZXUwT1FEWm9lU3VfMm1jVEFvR0xnRjBHc1dMaDNrOVJyWEhUanZiMkplU3gtSXdHSEZ0bm1OdmhhaHQ3Tjh0UVgwZmZBRjI1WDZNVXllWS0?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "ee6f69746658"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d8de92445456"
     }
   ],
   "items": [
+    {
+      "id": "e16f1d562d85",
+      "title": "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
+      "url": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Martin Splitt from the Google Search Relations team, someone we have covered here countless times, someone who I have spoken with countless times, is leaving Google after 8 years. He said the reason is that \"leadership and the search organization at Google have changed,\" which…",
+      "category": "SEO",
+      "published": "2026-12-18T14:15:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "5f5748058e58",
+      "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
+      "source": "Search Engine Journal",
+      "summary": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home. The post Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-18T14:01:14Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "10bb91c9ec48",
+      "title": "Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
+      "source": "Search Engine Journal",
+      "summary": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted. The post Google’s December 2026 Core Update Finishes Rolling Out appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-18T13:07:30Z",
+      "coverage": 2,
+      "impact": 10.0
+    },
+    {
+      "id": "15282387e105",
+      "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
+      "url": "https://www.seroundtable.com/video-12-18-2026-42789.html",
+      "source": "Search Engine Roundtable",
+      "summary": "This week, Google told us, to our surprise, that the December 2026 core update started to roll out on December 2nd, yea, two weeks late. But Google preannounced the January 2027 core update a few hours later...",
+      "category": "Algorithms",
+      "published": "2026-12-18T13:01:00Z",
+      "coverage": 2,
+      "impact": 9.0
+    },
+    {
+      "id": "185789ed7241",
+      "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
+      "source": "Search Engine Journal",
+      "summary": "Your cost per lead can drop while sales stall if Google Ads treats every form submission like a booked appointment. The post How Many Conversions Sell A Car – The PPC Measurement Question To Ask appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-18T13:00:27Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "8a62335ca4b3",
+      "title": "Google Search Product Details With How To Style Section",
+      "url": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google seems to have added a new \"How to style\" section to the Google Search product detail overlay screens. The How to style box shows up for some searchers when you click on a product result within the Google Search results.",
+      "category": "SEO",
+      "published": "2026-12-18T12:51:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "361c31e4363f",
+      "title": "Google Ads Updates Location Groups & GBP Link Filtering Doc",
+      "url": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has made a lot of textual changes to the About location groups and GBP link filtering help document, which was previously named about location groups and filtering. The document was last updated in September 2025; it was updated again this week when Google pushed updates…",
+      "category": "SEO",
+      "published": "2026-12-18T12:41:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f939dea59050",
+      "title": "Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks",
+      "url": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has dropped its lawsuit against SerpApi according to a court filing last night. The filing says, \"Plaintiff Google hereby voluntarily dismisses this action, including all claims asserted in the Second Amended Complaint, without prejudice.\" This comes after Google had…",
+      "category": "SEO",
+      "published": "2026-12-18T12:33:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "78f2a3400e8c",
+      "title": "Google Business Profiles Reviews API v1 Alpha",
+      "url": "https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has released an alpha version, v1alpha, of a new Google Business Profiles API. Compared to the stable v4.9 Reviews methods in the legacy Google My Business API, it breaks reviews out into a standalone service, introduces a dedicated review summary endpoint, simplifies…",
+      "category": "SEO",
+      "published": "2026-12-18T12:31:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "b32ee680fc25",
+      "title": "Google AI Mode Tests Time Stamping Queries",
+      "url": "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is testing time-stamping the query in the AI Mode results. This way, you know when you asked or queried AI Mode, and it shows you the time you conducted the search.",
+      "category": "GEO",
+      "published": "2026-12-18T12:21:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "d9b52233dca3",
+      "title": "Google Business Profiles Logos Near Order Online Links",
+      "url": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Did you know you can add logos to the order online links within Google local results and your Google Business Profiles? I think this became a thing recently with the new local ordering controls a couple of months ago.",
+      "category": "SEO",
+      "published": "2026-12-18T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "75c281580b0b",
       "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
@@ -1790,17 +1911,6 @@
       "impact": 4.0
     },
     {
-      "id": "eab0b1340f1f",
-      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
-      "source": "Search Engine Journal",
-      "summary": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December’s Still Rolling Out appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-12-16T23:20:13Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
       "id": "4f9392588c2a",
       "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
       "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
@@ -1865,17 +1975,6 @@
       "published": "2026-12-16T18:00:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "a7568aeb3b99",
-      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
-      "source": "Search Engine Journal",
-      "summary": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google’s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-12-16T16:53:11Z",
-      "coverage": 1,
-      "impact": 7.0
     },
     {
       "id": "fd6495a115fd",
@@ -4197,105 +4296,6 @@
       "published": "2026-12-04T15:00:45Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "4726d2c95e4e",
-      "title": "Google Updates Favorites Button Docs With More Customizations & Info",
-      "url": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google just posted an update to the new Favorites documentation, offering more customization and updated JavaScript code (though you can still use the old code if you want). A reminder: Google combined Preferred Sources and the Follow feature into a single Google Favorites…",
-      "category": "SEO",
-      "published": "2026-12-04T13:17:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "26dcc6009ce7",
-      "title": "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
-      "url": "https://www.seroundtable.com/video-12-04-2026-42677.html",
-      "source": "Search Engine Roundtable",
-      "summary": "This week we covered how we actually got AI Search click data from Google Search Console, including query grouping and impression share, and the click-through rate isn't necessarily bad. Google Search Console also added cross-property dashboards...",
-      "category": "GEO",
-      "published": "2026-12-04T13:01:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "4e8e24f5ebf3",
-      "title": "Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64% via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
-      "source": "Search Engine Journal",
-      "summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. The post Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64% appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-04T13:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "b871682759ad",
-      "title": "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
-      "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
-      "source": "Search Engine Roundtable",
-      "summary": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial…",
-      "category": "GEO",
-      "published": "2026-12-04T12:51:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "812b8125b94e",
-      "title": "Google Merchant Center Can Generate Your Shipping Policy Using AI",
-      "url": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping policy by asking you a few questions, and it already understands your website and your products.",
-      "category": "SEO",
-      "published": "2026-12-04T12:41:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "6942e6350434",
-      "title": "Microsoft To Fix Bing AI Mode Ad Targeting Issues",
-      "url": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Aishwarya Nagarajan Hayenga, the PM Director at Microsoft AI, confirmed Microsoft Advertising is working to improve the ad targeting it shows in Bing AI Mode. The other day, I showed an example of me asking AI Mode in Bing about SEO tips, and then I asked a follow-up question to…",
-      "category": "GEO",
-      "published": "2026-12-04T12:31:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "164e710dc8a7",
-      "title": "Bing Tests Expanding Local Pack Maps",
-      "url": "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft is testing expanding the local pack map in Bing search when you click on the expanding arrows. Bing normally takes you into the Bing Maps interface when you click on that icon, but here, Bing is testing dynamically expanding the map interface directly within Bing…",
-      "category": "SEO",
-      "published": "2026-12-04T12:21:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "fbecdc61c4d2",
-      "title": "Google AI Mode Thumbs Up Emoji Reactions On Queries",
-      "url": "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is testing adding a thumbs-up reaction to your questions on queries within AI Mode. I believe other AI chatbots do this, like Muse from Meta/Facebook. I don't see this from Google on all queries on AI Mode but some are.",
-      "category": "GEO",
-      "published": "2026-12-04T12:11:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "873dd8f549d2",
-      "title": "Special episode: Shopify’s VP Product on how AI agents change e-commerce",
-      "url": "https://www.growth-memo.com/p/special-episode-shopifys-vp-product",
-      "source": "Growth Memo",
-      "summary": "Shopify's growth lead says AI shopping is growing fast, although still small. It already rewards specific products and brands shoppers haven't heard of yet.",
-      "category": "SEO",
-      "published": "2026-12-04T11:45:41Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
