@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:20:57Z",
+  "updated": "2026-12-18T04:14:38Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1018,6 +1018,18 @@
       "id": "fe1c3359e744"
     },
     {
+      "date": "2026-12-16",
+      "company": "Nitro",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "LegalRev Introduces Nitro Website Architecture for Law Firm Marketing Following PHP Security Incident",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQejVNWW56M2RvZjFleHMyUnloU2kwdnQ5R3luZmJUTGRPWE9EMFJoN21Zb0FiUnhYWXpJd0dYTFhabV9FRWV2SU5OYnhTakFLODlGa0t5b19Oc2hRN0o3cXJuU3pnSHNqQXBkUzFHdlB5SVA4Q3BGRFJhOVB0QV9oZ2lvVlpCS3ZWMEZoZUw3REtkZ2hFQ1JnWDl1NTRlWWlQb2tXYnlLVldoc0hwN2UwU0tUQWZHMFpBaG5DTzdmdzc5NWZqNk9FaGdKOHZZSVRDaGhzeW5Wd0JqblB6bGlkS0Jxem9DZw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "d0726368f366"
+    },
+    {
       "date": "2026-12-15",
       "company": "Recraft",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "d8de92445456"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1d1UUNsdVdLTUxobEZSRmxMOUdoMVpONnhmWUk3WV9hblFNN3ZoSkhXR3RvZVBJTTJSQkkxV2FYU2oyOVhnZ2ZJRTRkYy1tVEFXUldJOHpXb0VBUW1CWFlUaG5aWXdlU1Y3NzQ5TW40MWFUNndYeWhxbWdoSFhpUlhBSkxaaFF4REFSVTZFdWswRklTUGRHUl9BSHZ3Wm5COFRuNGpBRjJrc1RGRUtpdUxkbw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "8561eaeb3cd9"
     }
   ],
   "items": [
