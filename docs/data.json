@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:45:04Z",
+  "updated": "2026-12-18T20:21:36Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -42,6 +42,36 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "9abe6d58cba0"
+    },
+    {
+      "date": "2026-12-18",
+      "family": "model",
+      "platform": "Gemini",
+      "title": "Gemini Helium Now On Google AI Mode For Subscribers",
+      "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "31aa8f5ac2dc"
+    },
+    {
+      "date": "2026-12-18",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Daily Search Forum Recap: December 18, 2026",
+      "url": "https://www.seroundtable.com/recap-12-18-2026-42793.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "701858fb76fe"
+    },
+    {
+      "date": "2026-12-18",
+      "family": "model",
+      "platform": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "curated": false,
+      "id": "117c4abe146b"
     },
     {
       "date": "2026-12-17",
@@ -267,16 +297,6 @@
       "date": "2026-12-08",
       "family": "engine",
       "platform": "Google",
-      "title": "Daily Search Forum Recap: December 8, 2026",
-      "url": "https://www.seroundtable.com/recap-12-08-2026-42710.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "ef45d95cf135"
-    },
-    {
-      "date": "2026-12-08",
-      "family": "engine",
-      "platform": "Google",
       "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
       "source": "Search Engine Journal",
@@ -302,16 +322,6 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "c7f95a580427"
-    },
-    {
-      "date": "2026-12-04",
-      "family": "model",
-      "platform": "Gemini",
-      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
-      "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "b10148105aff"
     },
     {
       "date": "2026-12-04",
@@ -812,16 +822,6 @@
       "source": "Glenn Gabe (GSQi)",
       "curated": false,
       "id": "6d12c24ba4d3"
-    },
-    {
-      "date": "2026-11-09",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google AI Mode Multiturn Ads Are Live - Follow-Up Query Ads",
-      "url": "https://www.seroundtable.com/google-ai-mode-multiturn-ads-42478.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "3455825a1f6f"
     }
   ],
   "competitors": [
@@ -860,6 +860,18 @@
       "source": "Google News",
       "curated": false,
       "id": "8b49429af59b"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Leonardo AI",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Every Canva Acquisition Explained (2018–2026) — Full List & Details",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44NU1acmhQOWpjOGNYN3dBU3dLdGpROEI3allDNlJ2SHRlWGJpajFKdWJDWDh2TWpKQlMxQWFiUDV1UnQ0ckFYbW5XUnBqWUJ5M1E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "ace48c85ee63"
     },
     {
       "date": "2026-12-17",
@@ -1532,21 +1544,86 @@
       "source": "Google News",
       "curated": false,
       "id": "31ef4ea5e6e5"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Ideogram",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Ideogram 4.6 Dev releases open weights that fit on a 24 GB GPU",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGhfZi1HY2s5SWFiNTI2NlRGTzdGZlZST29NVy1KRWVuV2hTOGZsajRIMXIzVGlNTVlISVlyMFFNcThSWkExam5pa1paV1NOWWs5SUhlelM3UHhJSVA0aDVjSTBfMHZ2QlJnbTRNaktVU0pFSU12ZXZBRGNBVXBTYkxCTVNlWjhhVG9NUi1xbmpzSkVnQVdR?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "6358db8336b6"
     }
   ],
   "items": [
+    {
+      "id": "40a99feaee78",
+      "title": "How to Find Old Tweets in 2027",
+      "url": "https://neilpatel.com/blog/old-tweets/",
+      "source": "Neil Patel",
+      "summary": "Key Takeaways X (formerly Twitter) is a powerful tool for businesses and individuals alike. It’s a platform to share news, connect with customers, and communicate ideas. If you’re like me and have been active on the platform for years, you may wonder from time to time: how can I…",
+      "category": "SEO",
+      "published": "2026-12-18T20:00:00Z",
+      "coverage": 1,
+      "impact": 1.0
+    },
+    {
+      "id": "64455e859f05",
+      "title": "US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet",
+      "url": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
+      "source": "Search Engine Journal",
+      "summary": "U.S. publishers grew daily visits 9.4% in November as the midterms sent search demand soaring. Broadcasters won biggest. Search isn't dead yet. The post US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-18T18:00:47Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "d789bafc9edf",
+      "title": "Is Your AI Technical SEO Tool Checking Its Work? 2 Questions to Ask After an Audit",
+      "url": "https://www.seerinteractive.com/insights/technical-seo-mcp",
+      "source": "Seer Interactive",
+      "summary": "TL;DR After our team caught several hallucinated problems from AI technical SEO audits, we needed a way to check its work One of those false alarms included AI flagging a mobile problem on 2,910 pages - except it had read the wrong page We built a Technical SEO MCP that rechecks…",
+      "category": "SEO",
+      "published": "2026-12-18T18:00:14Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "f14a9e162989",
+      "title": "Gemini Helium Now On Google AI Mode For Subscribers",
+      "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini Helium, for Google AI Pro & Ultra subscribers. Google announced.",
+      "category": "GEO",
+      "published": "2026-12-18T16:45:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "5d2cb66e6e58",
+      "title": "Google Christmas Search Makes You Into A Unique Porcelain Keepsake",
+      "url": "https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Search has launched its Christmas easter egg, this one is similar to the Thanksgiving feature that made you into a parade balloon. The Christmas one makes you into a unique porcelain keepsake.",
+      "category": "SEO",
+      "published": "2026-12-18T15:10:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "71fe2af98ecf",
+      "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
+      "url": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
+      "source": "Search Engine Journal",
+      "summary": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked. The post Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-18T15:00:08Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "35a4f197d7a1",
+      "title": "Daily Search Forum Recap: December 18, 2026",
+      "url": "https://www.seroundtable.com/recap-12-18-2026-42793.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google's December 2026 core update finished rolling out this morning, after 16 days. Google dropped its lawsuit against SerpApi...",
+      "category": "Algorithms",
+      "published": "2026-12-18T15:00:00Z",
+      "coverage": 2,
+      "impact": 9.0
+    },
     {
       "id": "e16f1d562d85",
       "title": "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
@@ -1588,8 +1665,8 @@
       "summary": "This week, Google told us, to our surprise, that the December 2026 core update started to roll out on December 2nd, yea, two weeks late. But Google preannounced the January 2027 core update a few hours later...",
       "category": "Algorithms",
       "published": "2026-12-18T13:01:00Z",
-      "coverage": 2,
-      "impact": 9.0
+      "coverage": 1,
+      "impact": 7.0
     },
     {
       "id": "185789ed7241",
@@ -1669,6 +1746,50 @@
       "impact": 4.0
     },
     {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "category": "SEO",
+      "published": "2026-12-18T11:30:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "category": "GEO",
+      "published": "2026-12-18T08:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "category": "GEO",
+      "published": "2026-12-18T08:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "73dd2a7b8870",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "category": "GEO",
+      "published": "2026-12-18T00:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
       "id": "75c281580b0b",
       "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
       "url": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
@@ -1711,17 +1832,6 @@
       "published": "2026-12-17T16:00:56Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "7966859ae94c",
-      "title": "Daily Search Forum Recap: December 17, 2026",
-      "url": "https://www.seroundtable.com/recap-12-17-2026-42787.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web...",
-      "category": "SEO",
-      "published": "2026-12-17T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "070bcbfccb0b",
@@ -4184,116 +4294,6 @@
       "summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides…",
       "category": "SEO",
       "published": "2026-12-06T15:55:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "b4769013b0bd",
-      "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-      "source": "Search Engine Journal",
-      "summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data & How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-05T13:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "819f28e69b8a",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "category": "SEO",
-      "published": "2026-12-05T09:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "abee88b0c0c5",
-      "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
-      "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-      "source": "Search Engine Journal",
-      "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-04T20:00:06Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "d4b1bb9d007a",
-      "title": "The 4 Metrics Missing from Your AI Visibility Report",
-      "url": "https://www.seerinteractive.com/insights/missing-metrics-ai-visibility",
-      "source": "Seer Interactive",
-      "summary": "What you'll learn from this post:",
-      "category": "SEO",
-      "published": "2026-12-04T18:38:19Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "c53a9356cd16",
-      "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
-      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
-      "source": "Search Engine Journal",
-      "summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google’s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-04T18:00:00Z",
-      "coverage": 2,
-      "impact": 10.0
-    },
-    {
-      "id": "c57230a3ef18",
-      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
-      "source": "Search Engine Journal",
-      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-04T17:08:08Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "9d2088865661",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "category": "GEO",
-      "published": "2026-12-04T16:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "ad0f4dd205f9",
-      "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
-      "source": "Search Engine Journal",
-      "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post Google Brings Search’s AI Slop Signals To Discover appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-04T15:20:38Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "eb75bc72c5f9",
-      "title": "New Google AI Mode Navigational Site Feature",
-      "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI…",
-      "category": "GEO",
-      "published": "2026-12-04T15:15:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "5e66ceed35a5",
-      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-      "source": "Search Engine Journal",
-      "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-04T15:00:45Z",
       "coverage": 1,
       "impact": 4.0
     }
