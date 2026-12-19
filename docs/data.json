@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:54:04Z",
+  "updated": "2026-12-19T19:33:52Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1030,6 +1030,18 @@
       "id": "1c789c89ae75"
     },
     {
+      "date": "2026-12-17",
+      "company": "Stability AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Introducing Stable Audio Signature Models: make an audio model yours",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTEtyS0VEZkZid09KVmZCQng3Nll4NjdBODFiRHJRSDZOaExkLUZmNmpYUGpYMG9hN0lHdlMxUjAzTE9sT1k0ME5jcUxwU2pEZFNHWFFpbHkxSkswOWJDOXZLeXE2eExiMWVFZGNURHVzY1pjc0hNYlRmSnhBVWN1eA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "67cb25bcdf31"
+    },
+    {
       "date": "2026-12-16",
       "company": "ElevenLabs",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "e8df814e61ae"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "0e1dbbc8d037"
     }
   ],
   "items": [
