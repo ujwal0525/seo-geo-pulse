@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:08:59Z",
+  "updated": "2026-12-19T13:54:04Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-19",
+      "family": "engine",
+      "platform": "Google",
+      "title": "2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "e72f845db1cf"
+    },
     {
       "date": "2026-12-18",
       "family": "engine",
@@ -812,19 +822,21 @@
       "source": "OpenAI",
       "curated": false,
       "id": "dd351586c3b0"
-    },
-    {
-      "date": "2026-11-09",
-      "family": "engine",
-      "platform": "Google",
-      "title": "The Impact of Google AI Overviews rolling out in France – The clearest evidence of impact to clicks and click-through rate yet [GSC Data]",
-      "url": "https://www.gsqi.com/marketing-blog/google-ai-overviews-roll-out-in-france-impact/",
-      "source": "Glenn Gabe (GSQi)",
-      "curated": false,
-      "id": "6d12c24ba4d3"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-19",
+      "company": "Freepik",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "$115.5 M",
+      "title": "Aurobindo Pharma acquires 70% stake in US-based supplements firm for $115.5 M",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjVUby1CMmJMeFNBN19FejVvU3VnNEdYamdOakp3UW56OTlEbEZmNTVSYXRPQzgxLTFVMXBqanY1bGtqWVJ4cC1OeTBRLUNkTDBlQkhZY2tlSjV2cW5meGZYZ09OYXdaQlhSUEh0T01XR0FyTlUwS1FyZFgyUl9rSDNST21VWHItUzlwSEV5N1IzNEozLXJXZHE4SGFxT2RES0Q0Ul85Wk50Ullpbi1ORUhqZFdHQkxuU294Z1VxS1N1dHF5Wmc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "0639cb740205"
+    },
     {
       "date": "2026-12-18",
       "company": "Ideogram",
@@ -884,6 +896,18 @@
       "source": "Google News",
       "curated": false,
       "id": "362d8e6f8a2d"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Freepik",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Delhi introduces Private Universities Bill to reserve seats for local students",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXY1bVBEQTlFRzFIQ1hVQWNjb3p1aGtORnlMSWU5eFFiYUV3V2V4bjUxbnd6LVd3WWNCRkJVdnozNEZzODhwUjNrcTZiM0psOUs5U0xuUHZKQ2h3YU51WUV4Z0szM3kxYktWdlY5cWhFSE9HSTBrTGdlSG0ySV93T3N2cHJ2eXNyX3QtYzVuRXI1dmYtWGhyV2NmRGhmQWoxWExpYWtHQnJSTW9OOE5NZkJ0S2NJemNsbjBVclNVcU1ZU3p10gHKAUFVX3lxTE82MFJNM01adU4wWUFCdkNBRmNfWGU0Q09kb0VSMXR6R2c5WG45dUktYTZDcWZ4c0piS0tNazV3TFVqTWwyWnVOWlhNdzNkUC1QbHJNNnhYV0tucHVnVU9waVJkUFU0WWpZWE5NdUQwMGxPaU1MNm1HOXlJMVVQMzVJbGpoQzNXdElkeW8tblgxNWZxZWNHbjl6VWZwR2hOWVh2MnR5cmNndElfMWc5WE1pOFpIdERBODlObkM1dFhYMmhoN0tSQVBHSVE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a97a46e227a8"
     },
     {
       "date": "2026-12-17",
@@ -1246,6 +1270,30 @@
       "id": "5128e22ce3b9"
     },
     {
+      "date": "2026-12-15",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFVabENmbjJRYzNlWVAyaDV3RlhWcWJoT25lXzFjYnNPaU5NWk4ybGVlVTlIdVd6OEF6RGZwUXZpSUNlTWtnUWc0WlNTVnVPYzZPdHhMdGhLdVg0d2dsakk4dUJQYlpoNlJRNUowUmw4amt3anJRejdmXzFMWFNyS0hDQzV1d2dhc08yZHA2TmVQSTAyd19lRVlnVzNTekd3QkNLcFVIMUc1QkN2?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "9ee61b000c51"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0FwTDdtd0JNQXNHWE53QTdZTHRrNm4ybW9YUE01bE1wYjBVSGpkY1FKZHlWVDJMcHZWb3piVzl5WHE0VU5rMG12YnlhY3NROWpjRTZoYWFSbUhtcVhvRXpuMDdGRElfcmZmcXgtbEVuZEpGNFNSeVZYaUZETmpVZUFzUzhsVlA1TUVJWnc1ajQ4YzQxeGZOSmRJMDZnXzhTSHA0RndKeEhnQkU?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "30451815f35a"
+    },
+    {
       "date": "2026-12-14",
       "company": "Midjourney",
       "front": "GenAI Media",
@@ -1496,57 +1544,20 @@
       "source": "Google News",
       "curated": false,
       "id": "0e1dbbc8d037"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "DocuSign",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "Vienna's notarity launches €49/month DocuSign rival with flat pricing",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEVPeXdLM0JwQThfZFI3Q0QxZTdfLVYzeFZMeDBfWFh3OEtIY3ZocFQ2SHcyT0llRk1PVjR4TzFIUUgzVXYzVnhBb0U3eHZyLUJoa2puWjZqaF83S2FlWFRRS0JqMkFFbzlPemdCelFOZkRSclRrdGMxbXlVcE4zLUNvMkdDcHVOR2JKNDNjcm5qOEZLdmtpTzBTMTM0UmlXNjZWNg?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "9df1fdc84f2c"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Alibaba Launches HappyWan With 45-Second AI Video",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHZoelZ0UktEWW0tdVhSaTZ6NVpuaTV1RUNnX1BSUmg3a3B1WmJTWTctWXZRci1DNDlCMVRNV3NiVFRwR0plbEFOeDJZbEl0RVZuR3NyWEJYSkVBWWFJR0Q3R2RYaHFUMS1Kd2lSUXA1SDBOcXQ0OHZJU1R6bm1DVDAxaFRyT0FxMVFN?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "548214aa2271"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Ideogram",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "$1 million",
-      "title": "Ideogram releases local image-editing weights with a $1 million commercial-use cap",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc1ZpSWpLVmw0X0NndjhGWS1kZkVsSGh6dC1ieGpKWlJPaWJzTTdLTG5HaExpWlJrTkk1M0hDTnNnNXlOYzFBUGs3dC1tVEhIRk1rcUhKMjJTNlBFek9XQWlEcTRaQzlvbmc3SkZSRFVZMlVubm4wR0I5M3hUTlh0N0NtOV9qTGl0VC12azZGZEYwVUZDY3VwYlRXNW55YlppdVRhdXQyVGZjQ0JaOFZqbXlwbUNIZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "36165b9ee399"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Ideogram",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Ideogram releases open weights for 4.6 Dev, a 9.3B image-editing model that runs on a single 24GB GPU",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUo0aVFFdmpRNzVFbmtIQXZBRjl3WHZ2ZEk4TDhVQTJ3S0tHWGQ0XzB0TTVvMzVKd2thaFhCZm9kbWJsOHFUdjFTZjdwVVh0NGRZT1dGV1dKRmFPMTRCYnpRTlZDTDF5Q0tMZWpuLXQwT2s2SXRBcm5pcVlWSVpxU2ZHalZuSFIzSUhidWhTSmtDMFBYQjFMZlduR1BFTXc2N3RBOTFhZ3ZJNFZCRWsxWFpfOEpsOFFOMGQzZ0RYcFhVZWIxZ0JsbDdGd1A4NjA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "69c1f8e9dbfb"
     }
   ],
   "items": [
+    {
+      "id": "79fae59ebe40",
+      "title": "2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "source": "Search Engine Journal",
+      "summary": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-19T13:00:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
     {
       "id": "40a99feaee78",
       "title": "How to Find Old Tweets in 2027",
@@ -1645,17 +1656,6 @@
       "published": "2026-12-18T14:01:14Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "10bb91c9ec48",
-      "title": "Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
-      "source": "Search Engine Journal",
-      "summary": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted. The post Google’s December 2026 Core Update Finishes Rolling Out appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-12-18T13:07:30Z",
-      "coverage": 2,
-      "impact": 10.0
     },
     {
       "id": "15282387e105",
@@ -1777,6 +1777,17 @@
       "published": "2026-12-18T08:00:00Z",
       "coverage": 1,
       "impact": 6.0
+    },
+    {
+      "id": "e44928df02c3",
+      "title": "Level Up Your SEO Strategy with a Product Mindset — Whiteboard Friday",
+      "url": "https://moz.com/blog/seo-strategy-with-product-mindset-whiteboard-friday",
+      "source": "Moz Blog",
+      "summary": "Frustrated by technical SEO tickets that never get fixed? In this episode of Whiteboard Friday, Gus Pelogia explains how adopting a \"product mindset\" can bridge the gap between SEOs and developers. Learn how to leverage sprint planning and discovery meetings, bundle tasks into…",
+      "category": "SEO",
+      "published": "2026-12-18T08:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
     },
     {
       "id": "73dd2a7b8870",
@@ -2054,6 +2065,17 @@
       "impact": 4.0
     },
     {
+      "id": "eab0b1340f1f",
+      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+      "source": "Search Engine Journal",
+      "summary": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December’s Still Rolling Out appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-16T23:20:13Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
       "id": "4f9392588c2a",
       "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
       "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
@@ -2118,6 +2140,17 @@
       "published": "2026-12-16T18:00:00Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "a7568aeb3b99",
+      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+      "source": "Search Engine Journal",
+      "summary": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google’s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-16T16:53:11Z",
+      "coverage": 1,
+      "impact": 7.0
     },
     {
       "id": "fd6495a115fd",
@@ -4263,39 +4296,6 @@
       "published": "2026-12-07T09:24:25Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "741bd817d15e",
-      "title": "Gemini’s \"Thinking\" Summaries Are Not Chain-of-Thought: Measuring Brand Erasure, Inpainting, and Attribute Swaps in AI Search",
-      "url": "https://dejan.ai/blog/gemini-thinking-summaries/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "DEJAN AI research reveals how Gemini thought summaries distort raw telemetry data by dropping evaluated brands, stripping specs, and inpainting false details.",
-      "category": "GEO",
-      "published": "2026-12-07T08:50:40Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "38f6822fdb40",
-      "title": "Google Trends Is Retiring Classic Explore. Here’s What Replaces It via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
-      "source": "Search Engine Journal",
-      "summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps. The post Google Trends Is Retiring Classic Explore. Here’s What Replaces It appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-07T08:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3978869dd64f",
-      "title": "2027 SEO & AI Search Trends: Top Predictions from 19 Industry Experts",
-      "url": "https://moz.com/blog/2027-ai-seo-top-trends-predictions",
-      "source": "Moz Blog",
-      "summary": "Where should you focus your SEO efforts in 2027? 19 experts share their predictions and explain how to prepare for search changes in 2027.",
-      "category": "GEO",
-      "published": "2026-12-07T08:00:00Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
