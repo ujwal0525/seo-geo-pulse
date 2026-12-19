@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:21:36Z",
+  "updated": "2026-12-19T04:08:59Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -874,6 +874,18 @@
       "id": "ace48c85ee63"
     },
     {
+      "date": "2026-12-18",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "The Nostalgic Anbernic RG 47G1 Launches Tomorrow, December 19, Priced from $150",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ25NdGVpMC1WeFowT0tOR0IwRVFZWm5YaVU1MVNFV0hPU3BRNTRFY3YxZGVHaTgybzhyNFBiNnZJeTJnU3g4a1MyZE5zQUgwUjJHRlRkZFFKZWlHNGhEbEtDV2l5SHVnX29WWnlXWU53dG5YSGlaU0pNZlZSOWFnb2I0RnpQLUdQSHZLc2FfLVpHWVY0dWtvQUREbWVROG5lX2ZBa1ZSczU0dmNvRXA2dDdhRVJVNmJmSmo0Mjd2SQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "362d8e6f8a2d"
+    },
+    {
       "date": "2026-12-17",
       "company": "ElevenLabs",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "69c1f8e9dbfb"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Ideogram",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Image Generation AI \"Ideogram 4.6\" Released as Open Weights, Runs Locally on a 24GB GPU",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSGYzSFRJVnpIWlBnU2hxQlBmTldyYTVFcGd3a19WQWF3VjBtTkpEcDFyRHAwUUExeXFCaWE2M2twbkpMbVgtaWJkX1Faa2NpOHJIcUtRaFdoaUtQTEt2ZVFTbTcxR0hRLXo2OWtzSUY3NW5hUHc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "31ef4ea5e6e5"
     }
   ],
   "items": [
@@ -1788,6 +1788,39 @@
       "published": "2026-12-18T00:00:00Z",
       "coverage": 1,
       "impact": 6.0
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "category": "GEO",
+      "published": "2026-12-18T00:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "category": "GEO",
+      "published": "2026-12-18T00:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "d89c0cd582d7",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "category": "GEO",
+      "published": "2026-12-18T00:00:00Z",
+      "coverage": 1,
+      "impact": 7.0
     },
     {
       "id": "75c281580b0b",
@@ -4263,39 +4296,6 @@
       "published": "2026-12-07T08:00:00Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "ae158c90cd94",
-      "title": "Google AI CTR Beat Regular CTR By Page Type, Except On Homepages via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
-      "source": "Search Engine Journal",
-      "summary": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages. The post Google AI CTR Beat Regular CTR By Page Type, Except On Homepages appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-07T06:30:48Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "548b4d663bb7",
-      "title": "Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals via @sejournal, @brookeosmundson",
-      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-      "source": "Search Engine Journal",
-      "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals appeared first on Search Engine…",
-      "category": "SEO",
-      "published": "2026-12-06T21:33:11Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "1513fc83ff94",
-      "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-      "url": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides…",
-      "category": "SEO",
-      "published": "2026-12-06T15:55:00Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
