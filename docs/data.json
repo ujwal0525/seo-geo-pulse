@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:00:07Z",
+  "updated": "2026-12-20T16:56:49Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -838,6 +838,18 @@
       "id": "0044a46fcd95"
     },
     {
+      "date": "2026-12-20",
+      "company": "Canva",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Canva Unveils 20,000 Video Templates to Elevate YouTube Shorts Creation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVNCemxRN2tIRHRGeGFqLXJEdGFiRl9zeW53ZVg4N1J4ZmVaakk5bWNxQnJGWm5EUVZ6cmRKeEZnTmxQcTV5d1B0RFJULUdNRVBQMTJ6V3VmQ0l1SkhGVmdrOHJxeEV6YUxaX1NMREJYeGdmSVNpS1RwcGgwS3NPbXN5Q1VDWl9jZzR3M2NucWZuUEd0eUwyYWpYZ09mLVk?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "99c19e51f7ea"
+    },
+    {
       "date": "2026-12-19",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -1532,21 +1544,20 @@
       "source": "Google News",
       "curated": false,
       "id": "65f7c15851e0"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Affinity",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yY3BPcWtjbFRNYW5CTXlYenQzSlB6N0p0T3BFdHZ3X3RkLXNoYWM1Y0p3UDV6ZmpxUFItblh6em9xalJneWZfUU1LMmNtVWdaN0IwY3l6anZRQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "6f3ff7addcca"
     }
   ],
   "items": [
+    {
+      "id": "6393c39d3fd1",
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "source": "Search Engine Journal",
+      "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-20T13:04:43Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "79fae59ebe40",
       "title": "2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
@@ -4285,17 +4296,6 @@
       "published": "2026-12-07T09:30:03Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "991f54d09f1d",
-      "title": "Gemini’s Dynamic System Prompt",
-      "url": "https://dejan.ai/blog/gemini-dynamic-system-prompt/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "Gemini regulates its thinking budget by injecting plain-text effort level floats directly into its system prompt, shaping reasoning depth through RL training.",
-      "category": "GEO",
-      "published": "2026-12-07T09:24:25Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
