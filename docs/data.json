@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:54:45Z",
+  "updated": "2026-12-20T10:00:07Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1426,6 +1426,18 @@
       "id": "ae4263ececb9"
     },
     {
+      "date": "2026-12-13",
+      "company": "Black Forest Labs",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Black Forest Labs buys Swiss company Mimic to enter industrial robotics",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTm1VVlF0Umg4YlpWUkRFb0o2WjBka1JlMXhPNENHY2d1R2k5aWtWenl2RVpDODdLUU9ESFViZUUydWlJYVdXYXFEdGFoZF9HSDRHT3JYNWxtU3FBNERmZzhDZjJqZHpaVGFVMVVfbVNZSEVCdmR3Y2hYbzIxYkJTSTVYaEVCV0E1VlRjUFlHTWwwVTdicjlfM3Y0Q3VDM3Jwd0NmeUJJeVFuRnlNR2V2ZE9B?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b6ac700ead3e"
+    },
+    {
       "date": "2026-12-12",
       "company": "ElevenLabs",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "6f3ff7addcca"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "CapCut",
-      "front": "Creative",
-      "move": "M&A",
-      "detail": "",
-      "title": "Nano Banana 3 on CapCut: What $0.01 an Image Buys You",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XZGpORXVpVm9wMFlCZkJvcy1ZdVlMLWRXNXNxQzF1WGNQXzR4WU1Pc0tuSTRZYVhDRHFRcHE4Z0NwYlpITjlPd29IdEFDODdrYUxWc0M5azhwS2Vwc1VqN3BSSEZvazhWeXNOTFFTT0gzSldIV0E0MXNmOA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "6f5e971130c0"
     }
   ],
   "items": [
