@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:56:49Z",
+  "updated": "2026-12-20T23:10:36Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1547,6 +1547,17 @@
     }
   ],
   "items": [
+    {
+      "id": "9d17060285f5",
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google published a blog post on the Google Cloud blog that outright says that \"Far fewer people click through to see the source\" with AI search features and AI search engines. Google even wrote that the \"contract is breaking\" with Google and websites.",
+      "category": "GEO",
+      "published": "2026-12-20T19:02:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
     {
       "id": "6393c39d3fd1",
       "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
@@ -4283,17 +4294,6 @@
       "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. The post GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-07T11:00:27Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "02a94f250a81",
-      "title": "Three GEO Edits Did Little For AI Citations In Researchers’ Tests via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
-      "source": "Search Engine Journal",
-      "summary": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Three GEO Edits Did Little For AI Citations In Researchers’ Tests appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-07T09:30:03Z",
       "coverage": 1,
       "impact": 5.0
     }
