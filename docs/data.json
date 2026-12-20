@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:49:50Z",
+  "updated": "2026-12-20T03:54:45Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -826,6 +826,18 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-20",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ElevenLabs Launches Eleven Lipsync for Dubbed Video",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUt0bjBNX3hqbEVzZ252MERYNWFrUE5qVGJGVndJd3ZzZ2dTY0VjRlFqb3lkeV9VLXFjcGpEU3dTc0RkOEtuYk01V3gxNjBUUXhwMjZFT0FFMXFRYzFfa1J3X2hwdF93WTFfaEJIakF5eGJ1SzdkYlk5bkNYbHNJV2RWUzRxY0FD?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "0044a46fcd95"
+    },
+    {
       "date": "2026-12-19",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -908,6 +920,18 @@
       "source": "Google News",
       "curated": false,
       "id": "a97a46e227a8"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Kling AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Kling 4.5 Preview now available on AI Gateway",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1icXdVejFrWEx0LXZVRjBRN1ZUZFlyYi1zbVlHTHV1SkxmRlRYMDBZbVFnUlYzU3VOZlJmdmtjR2gxVWpnRnJndDdDTDl2Q05vTHl5Y1RESFdNZ3hpMGxvWDEwYTNjbk00dXJSMFVGS3ppcmlmWDNfNEYtcmJseXM?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1f033ac57980"
     },
     {
       "date": "2026-12-17",
@@ -1040,6 +1064,18 @@
       "source": "Google News",
       "curated": false,
       "id": "67cb25bcdf31"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Funding",
+      "detail": "$15 Billion",
+      "title": "Higgsfield Reportedly Seeks Funding at a $15 Billion Valuation",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWxxSlZIZzUyMTVlMnMwSHNUYTg2WkJ6UkE5bEc5ejdKdEdncmxQTk9qMkdyN2gweV9PX1JNaGg3cnpTUlJsalo1Qkx6R3Fick5seTU3aFdsUUIxckFENTUtTTFHOVhQcEZKckliNTUtcktqVnMxaVl6M1U0OXFKNmxwODR4MDVxVHpPWUlyeUdrZmFGTXlueW1kUk9JOUZOdE9GVDRzemMyemk4VFMxaUIySXNmYlBzVkhnVll0YW5jUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6562d9aa90fc"
     },
     {
       "date": "2026-12-16",
@@ -1508,42 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "6f5e971130c0"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Krea",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Hedra Launches Autonomous Post-Training, Inference Platform for Real-World AI",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDFNeDlJS2sxOWFERjNDVDU1UHVDRm0tWmZCdVpxMFRpbHNtOFNtMmNHTnlxS1F5NWx6U3J4SFU0bC12bjZGci1SbGxYR2JTeXVOT1dTSUljQzRDa2gzd1I0dDN2YjBkN0RFV1JTc0ZpQi1sQzhaNGhtM2RGbV84M1NlY05TUmZrcXVZZy1GUWVTSnpyY2htWVdOdk0wNHNCQzBVbkh5TmVTRXQzU2hDcFJB?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "387557b34876"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs Releases Its First Language Model, Flung 8B",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGpHNTFiVTI4S0N1YTh5cVBxZ2JGZjFvdkc3czFxdUtqMkZFTEVMUWQ5c1M2dHpzNUxZcXJoU1ZaUkJrWUk0QzlUb05rQUpNaWhJWm1hR0ZXb3N1NlpVN2NndGpNT2dFbHl0S0FFOVBOOFhQN0NjVDQ5amo2UUtsN2JoaWtLRU1pUjFZamFRakpsWDE2ekhFQkVQMA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "db62c56b634e"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Black Forest Labs Launches FLUX 3.1 Video, Tops Design Arena Rankings",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTnVaelA2OENHOWxZZ19GOUxqdmFSdDkyX2c5TEI1WGZfVXRpNGtRQ1AzN096R2gyenVXVlJwX2loUW5WLXRoYU95ekItTEI4Q3ViT0Q3WWdBWjRSaWl5Rl8zZEMwWlJacUZCRVUzcWRieG9qbVlZdWRhLUVlU1N0S0JSR3lFMFhEaXI3RXJxSERNbkp4Q3JTZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "e8df814e61ae"
     }
   ],
   "items": [
