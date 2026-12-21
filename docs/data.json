@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:10:36Z",
+  "updated": "2026-12-21T04:19:29Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1090,6 +1090,18 @@
       "id": "6562d9aa90fc"
     },
     {
+      "date": "2026-12-17",
+      "company": "Synthesia",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Who's suing AI and who's signing latest: Newsweek files proposed OpenAI class action, NYT adds AI to Google partnership and sues Elon Musk's SpaceXSI",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "fa3c7dc35d16"
+    },
+    {
       "date": "2026-12-16",
       "company": "ElevenLabs",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "6842cc9aeb3a"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "Figma",
-      "front": "Creative",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Figma’s Collaborative Design Software Platform Business Model",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGZpUkRvNFJNTzdXUG4zaXVKOHpYdUZOdC1YeFdjczRzZUQ3a25wOUVMbFJ0LW45Sm5fb2JTYUZNN2dGRDZGVVRIRGtrT29NMlNuR3FTdzZKN1hrVlRtSUx5MFJLbV9ITUJ0dzhtdGhCR3hUX09yb29BN1BybF9NdWRKRmZDUGcwbWV1Tl80QUtSOFJVYmVZ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "65f7c15851e0"
     }
   ],
   "items": [
