@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:59:21Z",
+  "updated": "2026-12-22T11:03:40Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -826,6 +826,18 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-22",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "OpenAI launches Voyager programme with unreleased frontier model GPT-Ada",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0x1RWNtaEpCaVNVakUydG56cjdreWtwSEZZUEZxNVdMUDN0NmJKVURkZThCZjNKVzRlSUVUeHprbmJoOGpZODZQZjJnZnQ3MS01TjNHa0VCT2lKUFpmM1BrV0ZUSnkzWTN5aEM1Rnc4cGU4ZVA2eWh3dzJOYndTQXFBSU9DUmU0bGhXeGI2UmZtZDZ3elZ1b2R0TTh4SFk1X18xT0hGQmR6cUU?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "62b77a49fdb7"
+    },
+    {
       "date": "2026-12-21",
       "company": "Pika",
       "front": "GenAI Media",
@@ -1532,18 +1544,6 @@
       "source": "Google News",
       "curated": false,
       "id": "768fdf37947a"
-    },
-    {
-      "date": "2026-12-13",
-      "company": "CapCut",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "CapCut Video Editor Launches ChatGPT Integration for AI-Powered Video Creation",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vai1OVEl1MFlEdnJla3lRVW1XYlRzSXJXclVuMWxIUzBPZkJwTWlvMElta2I3UUJBOXhIUzFocWRJTHpLQnpRMG52SE1GdXJkellzdlNlX2l1amhwU0xhUkpsaEUzcmdLZGc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "ae4263ececb9"
     }
   ],
   "items": [
