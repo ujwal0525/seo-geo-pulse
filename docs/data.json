@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:03:40Z",
+  "updated": "2026-12-22T18:51:27Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -23,6 +23,26 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-22",
+      "family": "model",
+      "platform": "OpenAI",
+      "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+      "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "8a969aa1c30a"
+    },
+    {
+      "date": "2026-12-22",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Ads Channel Prioritization & Budget Controls Not Working?",
+      "url": "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "0c8b04c20ae4"
+    },
     {
       "date": "2026-12-21",
       "family": "engine",
@@ -802,26 +822,6 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "f8e895408143"
-    },
-    {
-      "date": "2026-11-10",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google Expands Ads In AI Mode To 10+ Countries, Adds Multiturn Ads via @sejournal, @brookeosmundson",
-      "url": "https://www.searchenginejournal.com/google-expands-ads-in-ai-mode-multiturn-ads/596540/",
-      "source": "Search Engine Journal",
-      "curated": false,
-      "id": "c3fa08ea9b04"
-    },
-    {
-      "date": "2026-11-10",
-      "family": "model",
-      "platform": "Gemini",
-      "title": "Gemini 4 Carbon Available In Google Search AI Mode",
-      "url": "https://www.seroundtable.com/gemini-4-carbon-google-search-ai-mode-42502.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "58c8494b4b91"
     }
   ],
   "competitors": [
@@ -838,28 +838,64 @@
       "id": "62b77a49fdb7"
     },
     {
-      "date": "2026-12-21",
-      "company": "Pika",
+      "date": "2026-12-22",
+      "company": "Higgsfield",
       "front": "GenAI Media",
-      "move": "M&A",
+      "move": "Launch",
       "detail": "",
-      "title": "Omni buys Lagos' Pika Insights to tap informal retail data",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcG9sWHp6Q2RfRzViVHVxUGx6VHpfc242dHFleXJNT1pEeEFBTFg4QzlkcUdBM0RBY0lERTVOdlJPQ1k2RjZyQTdBM1ZwVkVIdzkxN0xmeHdFVE5Icjd5X1NoNEUtR3didUt6UEtQZGlzYnNQQUF5TnF2YXc4WFhadk50Tkc2MHRIbzVOUlVUSjhOVUNUTEE?oc=5",
+      "title": "Higgsfield Launches Anime Studio",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50cGR4V3RwWDJmUVc4MWZNUEtxSjV5dGRLdHJVemk1T1JqN0Nnc1VQVXFfTThEenkxNkd1bHVobjVCOVRjVDd6a3NOMXdoYUxlZUc1WEtUQ1pHcGNaQ2pHekMzaHY5STQ1X1BhSFVyQQ?oc=5",
       "source": "Google News",
       "curated": false,
-      "id": "e93e333dab8b"
+      "id": "f21fa97c7c97"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "company": "Pika",
       "front": "GenAI Media",
       "move": "M&A",
       "detail": "",
-      "title": "Omni acquires Pika Insights to expand its retail data business",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55eHRVN0hvRldqTEc0cXJGTDlLTFhJcWhodnlueWM0Y2Q3bUFBTE5YNWN6dUZOem5zaUpXU2tzN004T1lNel9iVS1wcENxR2FCYng3YXhWclZLd2s4eEJLVWlmUlRfSzQ4cERaOFQ3NTIyQ1d1US1hUWN0c2JXZw?oc=5",
+      "title": "Nigeria's Omni Acquires Pika Insights To Strengthen Retail Data Business",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU014bVBQRVNwcUV5Y3NXTVJxWHdqOE0wUnkxX1EyVkFZZEVnaVoyMFZaWG9jRkYwQVl2b0llSlIxZkQ4WThfTlFUSlhnNGNDUzNFQ3NlVXNETnNpT2Q3ZmQtTmxnTndhZVJwdFh4djUwSVRJa2duVU5RdlY0QXV0Z0FvMDBwLThXczJ3aW9UakJLM3B6T3BOSE1qUkhwM0Q5Y1o0UDhIZnBLdw?oc=5",
       "source": "Google News",
       "curated": false,
-      "id": "cd0d4ed1cec3"
+      "id": "5a8218697cca"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Omni acquires Pika Insights to capture informal retail data",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzVqNXFZeVFWV3dPLTNGQTE1OWRQZmlwYjkybXJkcFlrVUFGU2FuU1dOOE8xWFFsclk1YTdfOFFJOTJsMHI3RDRoMU51aHlDTlotZ3VVNHk0MmdWU3k0ZjNKb2xlTEJSbnRhaFJPTkVtc1JuQXNKVXBJZzRUUTl5N2d0NmhzTDIwV0xqZWFKRGJBQlQ3d3RF?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "7614b136e3b5"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Omni Acquires Pika Insights to Deepen Digital Reach into Africa’s Informal Retail Market",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjJUak8xQUsxYVZtekhhYWwzaXo1TXNWYU5XUDA0NDlRWGh2b0NwRldWVEhoVU9fVFlIV1Y3U3RUTkxhOWhudFlDandHVGlpaTNpazctVWRvSE5Ma2FsemxrUzRESmlzZ0hkN1luX1BYVUtxajY0YnpfTXJfbmdTUFllN3pYNUht?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "fcbbeb31b228"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Luma AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Anthropic launches Claude 3D Builds in beta to design, simulate, and export physical objects",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDR1aFZYUU5Ub3Q5Qm9SSlhGTUFrbld5RVRtU09OMDhpOWdrNjh4MmY1QlYxdkhnMV9wNWZOSTJxMUVGWEVaWjI2aVh5aF9WQ3B1NVlvMXZJTE9yWFlveXZwV0l2bXk1S2FsMFVsOEpGMnNhSk1seVZ5Sk9La2xDMWRldVVQUmtsSFhhcQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "abc71fc511a1"
     },
     {
       "date": "2026-12-21",
@@ -920,6 +956,18 @@
       "source": "Google News",
       "curated": false,
       "id": "88388fa00415"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "AI Fashion Imagery: Higgsfield Launches Soul 2.0 For Photorealistic Fashion And Campaign…",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KazM1WUNKOUxPU2JQY2FaQ3FQQ1FhQkxoa0NIdGVGNGZmdzlhMzZ1b1M1aXVteDdpSkZhYlA1QjY0b1BJWGdMMmcxLThDQWZsUk5DQ1hoczBlT2k5bnJub1lwaw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "998cc7ac0e5f"
     },
     {
       "date": "2026-12-20",
@@ -1496,57 +1544,174 @@
       "source": "Google News",
       "curated": false,
       "id": "fccb1dc557db"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "DocuSign",
-      "front": "Documents",
-      "move": "M&A",
-      "detail": "",
-      "title": "Weekly Recap: DocuSign raises ARR growth outlook and acquires Suplari",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3FmeDdKeGY1VVh2M25PbHhkdkhPQjV2TmZZU0JPbFlyT3ZTU3F0YTNnWjgwTlV4QlNWNW5aZmlqV250cVp2SDhBNDI2TW5WbGhBVkpBUHlnbXo2cHB0Rnh1UEw2bkpWa1QzeHZpa1diR1R6ZDA0N3JiS3lnV2FrSG9VazMwblROeC12b2ZEUXNZaXNzZEZtX1drS2xXNDdLWXdzTlE4RXhVQTlXTm1HeXd0MUYzb1FiQkM3OFQ0eW4xNTRVMHR5SWR3?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "0593dd8b4049"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "Leonardo AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva Releases Its First In-House Image Model Craft",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeERlQTJnNWV5VEdtRzk0cmJGd200SmhSN2RsLTdXdXBZZXlXZFZtc3loZ0lJSWNjYlMxUUMwNDBQaWp3eGJGbTdXZUZoTG1pd0l2b3VmR0pNZ1VIMldybzdkeVdUZEd2WlR2akZRSEQ2czF3eUwwWUdpQUpZZ1ZiVg?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "379ebffe8d36"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Europe’s AI prodigy buys an army of hands",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LbUU3dkc2cFdQR1VLUWpZcHRUbFpBQ2V4OGF4cnNCNHlZbUViSktyUWFUSjEwZXVIMVBOMnlXWUFxSzVhVkdDWDE3RUNhSEFDRVJLNlIxV2l2cEpsOGU2QXg5aXZCRUdmZEc0d3BqQWJyWm1veXVjQ21SRE9mb2M?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "77712d289c52"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kling AI Launches Kling 4.5 Preview With 45-Second Video Generation And 480p Draft Mode",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzl0YjVtUEVpcThMM3lHeVo2andGeTdKd01iQWd4VzYxMjZDMjNvcVNYLW5GNzFSVHRjZXJJVTVfM2ZDazlzeWlZd2duTTRwcENZUjN4Qy1Wb1g4MXVtbTM3eGVWcGx4QmtrWjBPNlpOWmxaZjQ2R094VzRzaF9BNFAxcmFOc0p4M3J1ZnhvMUZ4cXdWcWloUUU4emJLRkJsSi1wWkFKem01T3VQeHNDVVdubktEeEE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "768fdf37947a"
     }
   ],
   "items": [
+    {
+      "id": "9daba3a6796d",
+      "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
+      "url": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
+      "source": "Search Engine Journal",
+      "summary": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even. The post 1 PMax Campaign, 3 ROAS Numbers – How We Use Each One appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-22T18:00:38Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "2cc4522aa480",
+      "title": "Google Search Kwanzaa Decorations Are Live",
+      "url": "https://www.seroundtable.com/google-kwanzaa-search-42824.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google also launched its Kwanzaa decorations and animation for the holiday today. If you search for Kwanzaa, you will see the mishumaa saba icon at the bottom. If you click on it, you get this animation.",
+      "category": "SEO",
+      "published": "2026-12-22T16:20:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "329717bb3d73",
+      "title": "Google Search & AI Mode Christmas Snowflakes Animation",
+      "url": "https://www.seroundtable.com/google-christmas-snow-flakes-42823.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has yet another Christmas winter holiday easter egg - snowflakes. When you search for [All I Want For Christmas] or other Christmas holiday variations, you get snowflakes falling down from the top of the screen. This works on Google Search and on AI Mode, give it a try.",
+      "category": "GEO",
+      "published": "2026-12-22T15:57:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "10b12caeb146",
+      "title": "Google Christmas Celebration 2026 Doodle Logo",
+      "url": "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is rolling out its \"Christmas Celebration 2026\" Doodle on Google homepages starting on December 23rd. You can see it now if you go to a place where it is already December 23rd, like Australia. Here is a screenshot of Doodle on the Google home page.",
+      "category": "SEO",
+      "published": "2026-12-22T15:01:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "7c5de61b7ceb",
+      "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+      "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
+      "source": "Search Engine Journal",
+      "summary": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network. The post How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-22T15:00:57Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "844f82de678f",
+      "title": "Daily Search Forum Recap: December 22, 2026",
+      "url": "https://www.seroundtable.com/recap-12-22-2026-42820.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Ads is testing new ad formats for AI Mode and AI Overviews...",
+      "category": "GEO",
+      "published": "2026-12-22T15:00:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "4e83466c84be",
+      "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
+      "source": "Search Engine Journal",
+      "summary": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead. The post AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-22T13:00:32Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "1e1f127d5da9",
+      "title": "Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals",
+      "url": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads may be bringing negative keyword lists on the account level to Performance Max for pay-per-lead goals. Ginny Marvin, the Google Ads Liaison, confirmed this with us on X, saying, \"we are exploring negative keyword lists applied at the account level.\"",
+      "category": "SEO",
+      "published": "2026-12-22T12:51:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "ea526547f82e",
+      "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates",
+      "url": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html",
+      "source": "Search Engine Roundtable",
+      "summary": "We had a lot of updates in the past several weeks and with that, we saw a lot of sites get hit hard with their Google Search rankings. I went through X to find examples of people posting graphs of just how hard some of them got hit by some of those updates and some are kind of…",
+      "category": "SEO",
+      "published": "2026-12-22T12:41:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "5a6de251273f",
+      "title": "AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)",
+      "url": "https://ahrefs.com/blog/ai-shopping/",
+      "source": "Ahrefs Blog",
+      "summary": "When we asked that exact question in five AI assistants, logged out from the US, all five named Sony first. After Sony, the lists split. ChatGPT and AI Overviews each named six brands, while Gemini named 11. Only Gemini mentioned … Read more ›",
+      "category": "GEO",
+      "published": "2026-12-22T12:40:08Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "d9b4f6a663f4",
+      "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads",
+      "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+      "source": "Search Engine Roundtable",
+      "summary": "The Wall Street Journal reports that Google is testing changes to its AI ads to improve AI Overviews and AI Mode click-throughs. This includes experimenting with ad placement within an answer, according to documents they have received.",
+      "category": "GEO",
+      "published": "2026-12-22T12:31:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "a97dd1108118",
+      "title": "Google Ads Channel Prioritization & Budget Controls Not Working?",
+      "url": "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html",
+      "source": "Search Engine Roundtable",
+      "summary": "The PPC community was super excited when Google launched channel prioritization feature and budget controls within Google Ads. It is supposed to help control where your ad budget goes and which Google Ads channels it goes to. But it might not work as you expect.",
+      "category": "GEO",
+      "published": "2026-12-22T12:21:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "7d36159cb23e",
+      "title": "Google Ads - Lead Intent Scores",
+      "url": "https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads is piloting something it calls Lead Intent Scores, it was announced a few months ago, but some how I missed it. Lead Intent Scores is a feature where Google AI signals to score incoming leads so your team can prioritize your best prospects.",
+      "category": "SEO",
+      "published": "2026-12-22T12:15:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "429f538bc86d",
+      "title": "Google On Why Share Of Voice Doesn't Add Up To 100%",
+      "url": "https://www.seroundtable.com/google-share-of-voice-100-42809.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google updated the Merchant Center About AI performance insights help document with a number of changes. The biggest change explains why the Share of Voice metric does not total 100%.",
+      "category": "SEO",
+      "published": "2026-12-22T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "28d968d7b7b0",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "category": "SEO",
+      "published": "2026-12-22T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "9bb1f2eb6652",
       "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
@@ -1571,10 +1736,10 @@
     },
     {
       "id": "16ddb7c663e2",
-      "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+      "title": "LLMs ‘Aren’t Great’ At Some AI Overview Questions, Google Says via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
       "source": "Search Engine Journal",
-      "summary": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post Google Says Some AI Overviews Can Reflect The Web’s Slant appeared first on Search Engine Journal .",
+      "summary": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post LLMs ‘Aren’t Great’ At Some AI Overview Questions, Google Says appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-21T22:15:22Z",
       "coverage": 1,
@@ -1687,17 +1852,6 @@
       "summary": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-21T15:00:35Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "4fb75a988986",
-      "title": "Daily Search Forum Recap: December 21, 2026",
-      "url": "https://www.seroundtable.com/recap-12-21-2026-42807.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-12-21T15:00:00Z",
       "coverage": 1,
       "impact": 4.0
     },
@@ -4142,160 +4296,6 @@
       "published": "2026-12-08T21:30:11Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "9f79c0b4d66c",
-      "title": "GEO Requires Marketing Collaboration More Than SEO. Who's Leading That?",
-      "url": "https://www.seerinteractive.com/insights/pm-on-geo-roadmaps",
-      "source": "Seer Interactive",
-      "summary": "TL;DR I bet your GEO roadmaps are stalling and you have to collaborate with more people than ever to create sustainable change. Are you starting to feel more like a project manager than a search engine optimizer?",
-      "category": "GEO",
-      "published": "2026-12-08T20:20:24Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "71ad883af2ef",
-      "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
-      "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is \"reinventing the advertising experience\" within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge & Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, Brainstorm at Fortune…",
-      "category": "SEO",
-      "published": "2026-12-08T20:15:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "e9bb84032a5c",
-      "title": "5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One via @sejournal, @chrisgreenseo",
-      "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
-      "source": "Search Engine Journal",
-      "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post 5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-08T20:00:27Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "8ff7e40b471c",
-      "title": "How to Get Cited by ChatGPT (Based on Our Data)",
-      "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
-      "source": "Ahrefs Blog",
-      "summary": "But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: how often you’re cited, … Read more ›",
-      "category": "GEO",
-      "published": "2026-12-08T19:30:55Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "4cfec6541246",
-      "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
-      "url": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
-      "source": "Search Engine Journal",
-      "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-08T18:00:40Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "32a73805d662",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "category": "SEO",
-      "published": "2026-12-08T18:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "b0ff76d9700e",
-      "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
-      "source": "Search Engine Journal",
-      "summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. The post Google Ads Is Getting Nano Banana 3, Google’s New Image Model appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-08T17:00:22Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "5356b7cf09b6",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google (Search)",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "category": "SEO",
-      "published": "2026-12-08T17:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "bfd104ffa01f",
-      "title": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
-      "url": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google announced its latest AI image model, Nano Banana 3, and there is a little note that this is now in Google Search. Google told me that Nano Banana 3 will power all image creation and editing queries in Search. It is available globally with no subscription required, across…",
-      "category": "GEO",
-      "published": "2026-12-08T17:00:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "384c1a4440f0",
-      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
-      "url": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
-      "source": "Search Engine Journal",
-      "summary": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them. The post ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility appeared first on Search Engine…",
-      "category": "GEO",
-      "published": "2026-12-08T15:00:46Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "3c3f802ac690",
-      "title": "AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint via @sejournal, @lorenbaker",
-      "url": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
-      "source": "Search Engine Journal",
-      "summary": "AI lets Ahrefs engineers launch features every day. CMO Tim Soulo talks keeping the product usable, and the three ways customers find you The post AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-08T13:00:32Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c7da585db6dd",
-      "title": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
-      "url": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
-      "source": "Search Engine Roundtable",
-      "summary": "A few months ago, OpenAI announced the ability to add sponsored agent chats to ads, and now advertisers can \"enable agent chats\" on their ads. This will add to the ChatGPT ad the ability to click a chat button, the chat button can say \"Chat with us,\" \"Start chat,\" \"Chat with us\"…",
-      "category": "GEO",
-      "published": "2026-12-08T12:51:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "2952a1898417",
-      "title": "Google Ads Lets You Dismiss All Recommendations For Time Period",
-      "url": "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations.",
-      "category": "SEO",
-      "published": "2026-12-08T12:41:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "35349ad4877a",
-      "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
-      "url": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe].",
-      "category": "GEO",
-      "published": "2026-12-08T12:31:00Z",
-      "coverage": 1,
-      "impact": 6.0
     }
   ]
 }
