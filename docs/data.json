@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:12:43Z",
+  "updated": "2026-12-23T11:14:02Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -909,6 +909,18 @@
       "id": "3d24511e656e"
     },
     {
+      "date": "2026-12-22",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Pika Insights Acquisition: Omni Bets On 14,000 Shops’ Data, A Powerful Move For Retail Lending - Brand Spur",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRW85RTVMVUZFaEhzZXJrNmNuVnF6NzMyLVhaY0FwVURkMDdtS2paN2RJRklXZk4yNGxScEphLXlEWjlKUU1tVko0OU5QQmRPTkNhVFREWEg3SlhNbjFBcldEdEJocnVaektORFFMX2pFTnRt0gF6QVVfeXFMTTFEVVR5X3pqV2I4TE15eEtLYlNHVUJlNFdoT0FNMnNyTmtNczlETHZoVkREMGM0RG5HS1RPRGJtZ3FUZWJsVmZLSy03dFM4RDVpQk93Qk01STBuaHZFTHY0eTcwR2pwd1BUQVZWUWp1b05XQzVNLXNON3c?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "f98ae03a28b1"
+    },
+    {
       "date": "2026-12-21",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -1531,21 +1543,20 @@
       "source": "Google News",
       "curated": false,
       "id": "9ee61b000c51"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0FwTDdtd0JNQXNHWE53QTdZTHRrNm4ybW9YUE01bE1wYjBVSGpkY1FKZHlWVDJMcHZWb3piVzl5WHE0VU5rMG12YnlhY3NROWpjRTZoYWFSbUhtcVhvRXpuMDdGRElfcmZmcXgtbEVuZEpGNFNSeVZYaUZETmpVZUFzUzhsVlA1TUVJWnc1ajQ4YzQxeGZOSmRJMDZnXzhTSHA0RndKeEhnQkU?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "30451815f35a"
     }
   ],
   "items": [
+    {
+      "id": "84e6dada3bc9",
+      "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
+      "source": "Search Engine Journal",
+      "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-23T00:30:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "47eb4af46c28",
       "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
@@ -4284,17 +4295,6 @@
       "published": "2026-12-09T12:11:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "77955b897e2a",
-      "title": "What is keyword intent? How to identify and use it",
-      "url": "https://www.semrush.com/blog/keyword-intent/",
-      "source": "Semrush Blog",
-      "summary": "Learn what keyword search intent is, how to identify it from the full SERP and AI prompts, and how to turn intent data into content decisions.",
-      "category": "SEO",
-      "published": "2026-12-09T10:48:00Z",
-      "coverage": 1,
-      "impact": 2.0
     }
   ]
 }
