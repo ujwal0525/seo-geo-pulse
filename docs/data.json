@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:45:19Z",
+  "updated": "2026-12-23T23:59:38Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1547,6 +1547,50 @@
   ],
   "items": [
     {
+      "id": "7c583e64eda2",
+      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+      "source": "Search Engine Journal",
+      "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-23T23:22:03Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "dd809dd67f86",
+      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+      "source": "Search Engine Journal",
+      "summary": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-23T21:34:31Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "cddb76757f96",
+      "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+      "source": "Search Engine Journal",
+      "summary": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-23T20:00:43Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "62f755746a00",
+      "title": "Reddit Goes Logged-In Only: What This Means for Marketers",
+      "url": "https://neilpatel.com/blog/reddit-logged-in-only/",
+      "source": "Neil Patel",
+      "summary": "Key Takeaways Is Reddit About to Hand Your First-Party Content an Opening? What happens to the “real opinions” searches when the biggest source of them goes behind a login? That’s the question Reddit just raised. Co-founder and chief executive officer (CEO) Steve Huffman told…",
+      "category": "SEO",
+      "published": "2026-12-23T20:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
       "id": "66d2c838e5e4",
       "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
       "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
@@ -1713,10 +1757,10 @@
     },
     {
       "id": "84e6dada3bc9",
-      "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+      "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
       "source": "Search Engine Journal",
-      "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
+      "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-23T00:30:00Z",
       "coverage": 1,
@@ -4251,50 +4295,6 @@
       "published": "2026-12-10T12:21:00Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "3eb92df00adf",
-      "title": "Google Ads Asset Studio Now Supports Human Faces",
-      "url": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Asset Studio within Google Ads now supports human faces when it comes to using AI to generate videos based on pictures that include human faces. Google wrote in Asset Studio, \"Human faces are now supported: You can now generate videos using images that contain human faces.\"",
-      "category": "SEO",
-      "published": "2026-12-10T12:11:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "869e6acd58c4",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "category": "SEO",
-      "published": "2026-12-10T12:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "b0b1a35cf10c",
-      "title": "Everything Old in SEO Is New Again",
-      "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
-      "source": "Ahrefs Blog",
-      "summary": "Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of ……",
-      "category": "SEO",
-      "published": "2026-12-10T11:02:55Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "f21ee4ef23ad",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "category": "GEO",
-      "published": "2026-12-10T08:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
     }
   ]
 }
