@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:51:27Z",
+  "updated": "2026-12-23T00:12:43Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -7,7 +7,6 @@
     "Dan Petrovic (DEJAN)",
     "Glenn Gabe (GSQi)",
     "Google (Search)",
-    "Google Search Central",
     "Growth Memo",
     "Marie Haynes",
     "Moz Blog",
@@ -42,6 +41,16 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "0c8b04c20ae4"
+    },
+    {
+      "date": "2026-12-22",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "d1a1f64202ba"
     },
     {
       "date": "2026-12-21",
@@ -812,16 +821,6 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "d344d1fb8e44"
-    },
-    {
-      "date": "2026-11-10",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google’s November 2026 Core Update Starts Rolling Out via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-november-2026-core-update/596614/",
-      "source": "Search Engine Journal",
-      "curated": false,
-      "id": "f8e895408143"
     }
   ],
   "competitors": [
@@ -898,6 +897,18 @@
       "id": "abc71fc511a1"
     },
     {
+      "date": "2026-12-22",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "Omni Buys Pika Insights to Reach Sales Data From Informal Retailers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlpJSVB2RlVvUEN1a3BWUE1qWjhUeTlQQldhdDZib3RYUEVqYXlQSkg4YWdjME9td1JLdURqdU5oS1VRRldBeGs2WE5LS19FWjYwX09pSHE5Um5pZXV0V0JKMUtiSnBmY1Z4eWN0Tjk2eW45WGlDY0VGWmRsQnRRVklRUTZzV0VUTmJ0aEFITG15MWVZLWwwYXg1MDU0QQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "3d24511e656e"
+    },
+    {
       "date": "2026-12-21",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -968,6 +979,18 @@
       "source": "Google News",
       "curated": false,
       "id": "998cc7ac0e5f"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "OmniRetail Acquires Pika Insights as Africa’s Retail-Tech Consolidation Accelerates",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVhUZHlXR2k1d2hTZnNLd3J0QkxqdVJkVkNRMFZqZFNoN0ZqY0RSUFV5U0RRenl2RWxTTG1CdElWUG9Eb1l5dEJpT3NfSDZhdWhPSFFRMXJDZDg2X2l5TVRIT3g4a01MWDI1UXZOZG83YnpZNEZJNnVUOE82cXpzM3pydGhybzlpSnczWVFJWWpTTW5RWklReHVRTEQyOTFRUEpjN3ZobmVFQnJ0Q0MzcEVPek5NOE96aGliTEdCdVA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "e84e8524d16a"
     },
     {
       "date": "2026-12-20",
@@ -1520,33 +1543,75 @@
       "source": "Google News",
       "curated": false,
       "id": "30451815f35a"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "Midjourney",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Midjourney V9 launches with Thinking mode, 4K upscaler and live preview",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN19RbU9FMTZjRnREX1IwTVdNS3k3cXBZRThwekoySDNrVGZPZy1DM1AtNHp5Y3UxLTJQckd5YlNJSlU0ckdGdHVubXJSVXV1X2NoUHFEc084VG5FZXhQcUtRQ0sxVjRXVWluV01LbHNTdDZmak13RVkzM0RKeHJKMUZxSXN5a3FmVE9ESC1DVE5sd2JJWENSMWYzbFc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "398e557e5909"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUdNV1EwUzFpZDdVYlVfcXVEVEhkRllTSzBTS3ppOTVHd1M3bDYwTVZrRFUwT2tDUlNURk1mWVE3aGdxUGJ4MU9Qd1Y2bnVEdXVzY3JTeEtRckxqbGFfd1R6REpSaV9jcmExQXpCYmNWTFVkVnBOZnlXMmkwOS1JRTRoZXpTTTlXeld4ZzJVcERRS1FxNXJEdm8wOA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "fccb1dc557db"
     }
   ],
   "items": [
+    {
+      "id": "47eb4af46c28",
+      "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
+      "source": "Search Engine Journal",
+      "summary": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search. The post SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-22T23:30:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "aafa90dc45af",
+      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+      "source": "Search Engine Journal",
+      "summary": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Google Visibility In December: Reddit Down, Yelp And YouTube Up appeared first on Search Engine Journal .",
+      "category": "Algorithms",
+      "published": "2026-12-22T22:30:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "fc1c8daee181",
+      "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+      "source": "Search Engine Journal",
+      "summary": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers. The post Google Server Lets AI Assistants Query Search Console Data appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-22T21:09:52Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "0b137e94203c",
+      "title": "Your AI Prompt Isn’t The Search Query via @sejournal, @chrisgreenseo",
+      "url": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
+      "source": "Search Engine Journal",
+      "summary": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted. The post Your AI Prompt Isn’t The Search Query appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-22T20:00:30Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "category": "GEO",
+      "published": "2026-12-22T19:00:00Z",
+      "coverage": 1,
+      "impact": 6.0
+    },
+    {
+      "id": "064c897cb83a",
+      "title": "Google Search Console MCP Leaked",
+      "url": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google seems to have a Google Search Console MCP, this is different but complementary to the Google Search Console API that Google officially added AI click data to recently. In summary, APIs (application programming interfaces) are built for human developers to write rigid…",
+      "category": "SEO",
+      "published": "2026-12-22T18:40:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "9daba3a6796d",
       "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
@@ -1700,6 +1765,17 @@
       "published": "2026-12-22T12:11:00Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "category": "SEO",
+      "published": "2026-12-22T12:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
     },
     {
       "id": "28d968d7b7b0",
@@ -4219,83 +4295,6 @@
       "published": "2026-12-09T10:48:00Z",
       "coverage": 1,
       "impact": 2.0
-    },
-    {
-      "id": "e76431827bf2",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "category": "GEO",
-      "published": "2026-12-09T09:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "f1a739f76f3f",
-      "title": "How people searched in new ways in 2026",
-      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
-      "source": "Google (Search)",
-      "summary": "Google icons in a blurred green, blue, and pink gradient",
-      "category": "SEO",
-      "published": "2026-12-09T08:01:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "db21ea1ea41c",
-      "title": "Year in Search 2026: Explore this year’s top trending searches.",
-      "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
-      "source": "Google (Search)",
-      "summary": "Google's 2026 Year in Search reveals the top trending queries, from global sports moments to viral questions.",
-      "category": "SEO",
-      "published": "2026-12-09T08:01:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "e1b0bf881616",
-      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
-      "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
-      "source": "Search Engine Journal",
-      "summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. The post AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-09T06:00:43Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "2174eef917e3",
-      "title": "Generative AI performance data and platform properties in the Search Console API",
-      "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
-      "source": "Google Search Central",
-      "summary": "Today, we're bringing generative AI performance data and platform properties to the Search Console API. Following last week's Search Console reporting updates, this release brings two of the most requested capabilities from the Search ecosystem into the API so developers, SEOs…",
-      "category": "SEO",
-      "published": "2026-12-09T00:00:00Z",
-      "coverage": 2,
-      "impact": 7.0
-    },
-    {
-      "id": "182453001a73",
-      "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
-      "source": "Search Engine Journal",
-      "summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time. The post Google Tests Ads For Early Research Questions In Search appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-08T23:05:08Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "98859553e456",
-      "title": "Entity linking and entity resolution APIs, compared",
-      "url": "https://wordlift.io/blog/en/entity-linking-apis-compared/",
-      "source": "Andrea Volpini (WordLift)",
-      "summary": "resolve() vs Google, Dandelion, Entity-Fishing and Wikidata search on VoxEL, five languages: who links the most names right, and where we lose. The post Entity linking and entity resolution APIs, compared appeared first on WordLift Blog .",
-      "category": "SEO",
-      "published": "2026-12-08T21:30:11Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
