@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:51:19Z",
+  "updated": "2026-12-24T15:29:24Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -22,6 +22,16 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-24",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
+      "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "7ffbdd5cd735"
+    },
     {
       "date": "2026-12-22",
       "family": "model",
@@ -811,19 +821,33 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "669ec8f48fee"
-    },
-    {
-      "date": "2026-11-11",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Daily Search Forum Recap: November 11, 2026",
-      "url": "https://www.seroundtable.com/recap-11-11-2026-42509.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "d3162e2dc1be"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-24",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Muse Video 2 Launches on Higgsfield, Enabling Simultaneous Audio and Music Generation",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "238dd4fddbc2"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Vantrue Pika 1 Rear Dash Cam Debuts at CES 2027 With 2K HDR Recording and Wireless Connectivity",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU1JxMHdha2U3bUFjLXl2cEktNHFUT01jb1NJRTRiNVdrYVoxQXN3OTUtVF9wUFhvYWxadHB3Ykc5LU9sY1l1Q3cwdkk5V2ctTUlZSXNSazhqVGIxQlZDR0NpSnJtUGdQaDlkX2VGZnRNYTdfTkt2dEdoOGw5R1NwZlJzVE5oWDlMNnRDTndPbzBnMmcyNFV0ZWpHNnFuUVRKcDFMc2dXMWJIakNMX1E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "91a751b3e3e8"
+    },
     {
       "date": "2026-12-23",
       "company": "Higgsfield",
@@ -1353,6 +1377,18 @@
       "id": "fa3c7dc35d16"
     },
     {
+      "date": "2026-12-17",
+      "company": "Luma AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Meta Introduces Muse Video 2 and Muse Image 2",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3JvSDNwUjdVa0RpcUVGOEhVRXlrQmJjckZwYXhFdFllRE02UXd2bm9aY2xCbk9CZ2tVVUlnNzNDb3pQN3hKVk1nS25wQ3k5SkRfSXgyREFJYU01Q3g0S1M3UGd2LVRTY2FaR1JRT0c0aU5aR3lzbG03R1QtREhHcw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "b666476ef722"
+    },
+    {
       "date": "2026-12-16",
       "company": "ElevenLabs",
       "front": "GenAI Media",
@@ -1507,45 +1543,119 @@
       "source": "Google News",
       "curated": false,
       "id": "83d9a070fb20"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kling AI launches 4.5 Preview with 45-second video generation",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUE1acnJWYnVQcGUwbGRmTl9lTzVwQkdtVDBrZFVXWGx5UzJEQWh5NDlaSjJuUll5RkhZVlJ5YVBaeFJnTFJWazZWQi1rbkxXS3dwOW9aNkRlb2s3am9BSHZzRW1BbHRiLW50bzRibHNmS2k4dzduUTF1SkFzbWVYZmMwLWRIc29KVTU4X050NXU2YjU5LXc3ZTNuTHA4dDBtRmgzVw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "007c8b58e8c3"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSW9CMENYN3R6VzBQQmU3cDVfTklNdFdnSnY2NnpPdi1aaVBMMlVYV05nYkxFYno1MmhDV010dVpDQ3FlMGN5eFVGbjNkeDR0WlAtdm5paHY1X1hGN19IcGFmNHFEdEVkVUN4azY3N1MzZ1VmbURfLXZjRnZ4dVdFcVRURm51UDhncXVPUDBvQlZSck9La3l3UTJZNWpiMHdhaW5GUEp0ZVR3VnppcXBOYlNiSHhWb2NwRnVqT0k1Z1Rpb01SalQybU56dC1zbVpFZUQxVzFMSm16NXBIb3c?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "13b642bfb5c1"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Topaz Labs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Blackmagic Design DaVinci Resolve Studio 21.2.2 released with Nikon camera control support",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUXQ0Z0J3eV9aUGpxY0lQVC1KR2N0MXBHUXpyQWxZS3RxVkpNM0l5RG1aNlRpTDhzakJGa19MUldnYVVWUEhWT0htVW00TGJUUmhJeU01eUJ5bUVjd2JrTnIzLVpxQ0FYMlJDUVA0QS0tMHQ4bEFYMmRqSC1yQmszVGdyMmozQVpjampTUHZRMzUybEVwTjhRSFBKT3FwS2cyc3ZvbkVweXljODJsTnZpTkdjYWhNTnhaV0piR3htNGJfeUV0RnB2QzNpVdIB0AFBVV95cUxNSnBWNmNKS2xyUTdtbFVWZ2dhbEs3QWY1T2QzNVE5U2V0djQtWkxlZkJqbHBFQjB5YzFVbmRycHI5ZnBPanlaZlU0SloxSGZQQzd1b2FjbjhCQmJ2RzViZ3hzRDVRZU1BZU1lT19RQ3VXUW1mMjZGSUhBSDhXZTR3MExhUUJVZ3VWN3lZVy04cTJ4VFpaOVVoaUxvWFJEMVFRd2o0WFk3R1JFa3lsY0tOUDF2amxKellXMF9TVHRkWm56d29DaWRUSEhNV2NRa2tD?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "c4d259b544e4"
     }
   ],
   "items": [
+    {
+      "id": "80d72d754a53",
+      "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
+      "url": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
+      "source": "Search Engine Journal",
+      "summary": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you. The post An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-24T15:00:25Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "fc2aac161681",
+      "title": "Daily Search Forum Recap: December 24, 2026",
+      "url": "https://www.seroundtable.com/recap-12-24-2026-42846.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. OpenAI documents how ChatGPT Search ranks web results...",
+      "category": "GEO",
+      "published": "2026-12-24T15:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "593344aeed1d",
+      "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+      "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+      "source": "Search Engine Journal",
+      "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints…",
+      "category": "SEO",
+      "published": "2026-12-24T13:00:44Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "2f95ba96b1a8",
+      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+      "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
+      "category": "GEO",
+      "published": "2026-12-24T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "1d540b4d15fb",
+      "title": "Google Ads Web Advertiser Console Now Supports Dark Mode",
+      "url": "https://www.seroundtable.com/google-ads-dark-mode-42845.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads has rolled out dark mode support within the Google Ads web interface. It has supported dark mode in the Google Ads mobile app since 2020. But now the Google Ads web advertiser console supports it as well; it only took 6 years.",
+      "category": "SEO",
+      "published": "2026-12-24T12:41:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "1047153994ad",
+      "title": "Bing Christmas Snow Globe On Home Page & Search Results",
+      "url": "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Microsoft has added more holiday spirit to Bing Search, including a snow globe on the home page and interactive features. It also adds a snow globe feature in Bing search results that you can shake and light up.",
+      "category": "SEO",
+      "published": "2026-12-24T12:36:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "49ccbda47d53",
+      "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
+      "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads is testing adding more detailed ad descriptions and summaries above the ads within the AI Overviews. Google is writing an introductory line and then listing bullet-point summaries for the ads it shows directly below'\"it seems redundant, but maybe this is part of the…",
+      "category": "GEO",
+      "published": "2026-12-24T12:31:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
+      "id": "019701622bb1",
+      "title": "Google Business Profile Adds Faster Phone & Email Verification",
+      "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google added new \"Faster\" options to verify your phone number and email address within Google Business Profiles. If you see a \"Faster\" label on a specific phone number or email address when verifying your business and you select it, the verification process should be expedited.",
+      "category": "SEO",
+      "published": "2026-12-24T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "8f0574e6e6ee",
+      "title": "Google Merchant Center Image Size Update & Automatic Image Update Guide",
+      "url": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google's Victoria Kroll posted more details and a much larger FAQ on the Google Merchant Center automatic image improvements for low-resolution product images. She posted this in the Google Merchant Center help forums and wrote:",
+      "category": "SEO",
+      "published": "2026-12-24T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "108c2badb24b",
+      "title": "Distilling GPT-2 Next-Token Surprisal Into a 142 KB OpenType Color Font",
+      "url": "https://dejan.ai/blog/dejan-perplexity-font/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "How we distilled GPT-2 next-token surprisal through a 2-layer causal GRU into a 142 KB zero-JS OpenType color font with 83.1% within-1-band agreement on 2,500 held-out sentences.",
+      "category": "GEO",
+      "published": "2026-12-24T10:56:57Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "f0bd6377b319",
       "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
@@ -1657,17 +1767,6 @@
       "impact": 5.0
     },
     {
-      "id": "4c2b96e139db",
-      "title": "Daily Search Forum Recap: December 23, 2026",
-      "url": "https://www.seroundtable.com/recap-12-23-2026-42841.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web...",
-      "category": "SEO",
-      "published": "2026-12-23T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
       "id": "95c33decfac6",
       "title": "Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
@@ -1680,10 +1779,10 @@
     },
     {
       "id": "704d235b6d0f",
-      "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
+      "title": "Reddit Still Ranks On B2B Buying Terms – Google’s AI Overviews Cite It Too",
       "url": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
       "source": "Search Engine Journal",
-      "summary": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix) appeared first on Search Engine Journal .",
+      "summary": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Reddit Still Ranks On B2B Buying Terms – Google’s AI Overviews Cite It Too appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-23T13:00:43Z",
       "coverage": 1,
@@ -4196,105 +4295,6 @@
       "published": "2026-12-10T15:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "3382f3121487",
-      "title": "70% Of U.S. Adults Get News From Search At Least Sometimes: Pew via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/70-of-u-s-adults-get-news-from-search-at-least-sometimes-pew/601026/",
-      "source": "Search Engine Journal",
-      "summary": "Many Americans say they use search to follow up on news stories, and that links bring them news more often than AI summaries. The post 70% Of U.S. Adults Get News From Search At Least Sometimes: Pew appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-10T14:55:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "4f54bfb6c812",
-      "title": "12 Best WordPress Speed Optimization Plugins Tested via @sejournal, @vahandev",
-      "url": "https://www.searchenginejournal.com/12-best-wordpress-speed-optimization-plugins/600156/",
-      "source": "Search Engine Journal",
-      "summary": "We tested 12 WordPress plugins on a product catalog to see how they handle caching, images, database queries, scripts, and fonts, and where each fits. The post 12 Best WordPress Speed Optimization Plugins Tested appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-10T14:30:50Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "26704865ba4f",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "category": "SEO",
-      "published": "2026-12-10T14:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "c5ad3ad2da43",
-      "title": "Multilingual SEO: 3 Steps to Improve International AI Search Visibility",
-      "url": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
-      "source": "Search Engine Journal",
-      "summary": "In Weglot’s study, sites covering a topic in both English and Spanish were cited nearly twice as often. Here’s how to spot gaps. The post Multilingual SEO: 3 Steps to Improve International AI Search Visibility appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-10T13:41:41Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3dfe1eadf0a9",
-      "title": "Growth Intelligence Brief #28",
-      "url": "https://www.growth-memo.com/p/growth-intelligence-brief-28",
-      "source": "Growth Memo",
-      "summary": "Reddit falls 5 weeks in a row, Microsoft, Best Buy and Macy's hit record lows, ESPN and X hit all-time highs, Amazon gains 9%, informational sites' AI Overviews share falls from 16% to 7%.",
-      "category": "GEO",
-      "published": "2026-12-10T13:40:31Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "ad1a7c4a84eb",
-      "title": "Google Year In Search 2026 – World Cup Tops U.S. Trending Searches via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
-      "source": "Search Engine Journal",
-      "summary": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – World Cup Tops U.S. Trending Searches appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-10T13:00:02Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "a2047fd2399e",
-      "title": "Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting",
-      "url": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Ads has fixed an ongoing bug with its Google forwarding numbers (GFNs) that was a global issue with the advertising platform for several months. This bug prevented these calls from appearing in Google Ads call reporting, and conversions from these calls were not reported…",
-      "category": "SEO",
-      "published": "2026-12-10T12:51:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "2d83a008dc5d",
-      "title": "Google AI Mode Tests URLs On Sponsored Results",
-      "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode. I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode.",
-      "category": "GEO",
-      "published": "2026-12-10T12:41:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "c2c2a65c993e",
-      "title": "Bots Impacting Google Search Console Performance Reports",
-      "url": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html",
-      "source": "Search Engine Roundtable",
-      "summary": "As many of you know, we have been reporting weird spikes in the performance reports within Google Search Console over the past couple of months and we suspected it was bot traffic. Well, the folks over at Morningscore released some data showing that bot traffic started to be…",
-      "category": "SEO",
-      "published": "2026-12-10T12:31:00Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
