@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:59:38Z",
+  "updated": "2026-12-24T05:51:19Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -51,6 +51,16 @@
       "source": "Search Engine Journal",
       "curated": false,
       "id": "d1a1f64202ba"
+    },
+    {
+      "date": "2026-12-22",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Reddit Lost Google Visibility In December While Yelp & YouTube Gained via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+      "source": "Search Engine Journal",
+      "curated": false,
+      "id": "0cd2cb7c13fc"
     },
     {
       "date": "2026-12-21",
@@ -811,16 +821,6 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "d3162e2dc1be"
-    },
-    {
-      "date": "2026-11-10",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "ChatGPT Ads While It Creates Your Image Live",
-      "url": "https://www.seroundtable.com/openai-chatgpt-ads-visual-ads-42493.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "d344d1fb8e44"
     }
   ],
   "competitors": [
@@ -957,6 +957,18 @@
       "id": "f98ae03a28b1"
     },
     {
+      "date": "2026-12-22",
+      "company": "Ideogram",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Ideogram unveils 4.6 Layerize, promising flattened images an editable second act",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1McEN4NlA5RjBWLW1DR3pnbGdueTBDUmt6U2pBWW9tMUlrSWU3bzV3YUJiRHlmNnRDLVQ2V211Qnoydw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "234ec03d03cc"
+    },
+    {
       "date": "2026-12-21",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -1063,6 +1075,18 @@
       "source": "Google News",
       "curated": false,
       "id": "99c19e51f7ea"
+    },
+    {
+      "date": "2026-12-20",
+      "company": "Canva",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQemUyTzdxS2NYdVFZcU1MeUNsN0VsRG1sQkg4QlFZdkswNWpyWG04akxTSXBEWDFOS3RnZXRXZDVvbnJJblZOTjFNQi1VYUJxSTFJcHEzTlh4aWg4aWhFTG04eWE2LU5NUk55UE0wSkY0LTNVRFAzNi1mam5ZWWZaQWwwVG5KZlJRUTFuVnk0YVN3dFpjU21EOFU2RjVSaENFUFJtTlRyalg1SHhjNnRvODNtbDhGVE8tMURXdE1lU2ZlVm9sTkRDak0wVXZBQ1lwelpXeEtnN0I3V1ZmdUh1Sk10ZFliOTZ5d0p5ajg3aGlpeGU1YmFobGJKZ0Ryd1VlQjE4?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "7d0183572330"
     },
     {
       "date": "2026-12-19",
@@ -1519,33 +1543,20 @@
       "source": "Google News",
       "curated": false,
       "id": "c4d259b544e4"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva Relaunches Dream Lab for AI Video Generation",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlETEphMWlJcFVUdGtjZkIxMVVHQUFvMTZnLXRhZmZsc1hjYktjaUpzTTM1Szg2UGVqaC1WbGMyX3QycFYxZEFkdFpoc2R1RmZTYWtWWlRYNG9pNmpIdU1fbERnamZacXBMLUNTU0NadEY3dzhQS09TZm0tajdySkkzZllSc2lpcnl0dg?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "2545e6ccd9f0"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs buys robot maker Mimic",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d59b0dc8ab7b"
     }
   ],
   "items": [
+    {
+      "id": "f0bd6377b319",
+      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+      "source": "Search Engine Journal",
+      "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-24T01:08:15Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "7c583e64eda2",
       "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
@@ -1778,6 +1789,17 @@
       "impact": 5.0
     },
     {
+      "id": "11af01232ac1",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "category": "SEO",
+      "published": "2026-12-23T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "47eb4af46c28",
       "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
@@ -1790,10 +1812,10 @@
     },
     {
       "id": "aafa90dc45af",
-      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "title": "Reddit Lost Google Visibility In December While Yelp & YouTube Gained via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
       "source": "Search Engine Journal",
-      "summary": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Google Visibility In December: Reddit Down, Yelp And YouTube Up appeared first on Search Engine Journal .",
+      "summary": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Reddit Lost Google Visibility In December While Yelp & YouTube Gained appeared first on Search Engine Journal .",
       "category": "Algorithms",
       "published": "2026-12-22T22:30:00Z",
       "coverage": 1,
@@ -4273,28 +4295,6 @@
       "published": "2026-12-10T12:31:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "d607ec2ad45c",
-      "title": "Google Search Stock Charts Links To AI Generated Financial Research",
-      "url": "https://www.seroundtable.com/google-search-stock-charts-ai-financials-42731.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Search is testing adding links from the stock charts to Google Finance's AI-generated research assistant. Google added a pill-like query expansion link at the top of the stock chart; when you click it, it takes you to an AI-generated page within Google Finance.",
-      "category": "SEO",
-      "published": "2026-12-10T12:23:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "6ffb38e59aae",
-      "title": "Google Ads With You Visit Often Label",
-      "url": "https://www.seroundtable.com/google-ads-you-visit-often-label-42713.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google can show the \"You visit often\" label on its sponsored ads within Google Search. We've documented this many times on organic/free listings, but it can also show on paid listings.",
-      "category": "SEO",
-      "published": "2026-12-10T12:21:00Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
