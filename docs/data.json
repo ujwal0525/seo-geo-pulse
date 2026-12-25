@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:54:41Z",
+  "updated": "2026-12-25T15:30:50Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -896,6 +896,18 @@
       "id": "36ba5c297811"
     },
     {
+      "date": "2026-12-23",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "ElevenLabs unveils desktop app for meeting transcription and voice input",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Oc3RlMnhYeTdwTUlLSTJYX0pKTUxOb3NLNjBTanVQN3VUSkk3aENJMTRiNC1UUW1HcW96bGIyVExLaDgzbW43YlAtRFhnQUJQWW05SXpNVTVEcEVPUGhnaTVUY2NzZTFQMXlvVkpMR0lkU0wwUDB4X3J30gGOAUFVX3lxTE0zMU1UY3RVVG1qdEFkMTdOd2JvNGFuaDdFV3hHV0xxeUowQU4xMDhJTjVjMnZVaW5VV1pZVmhNel9uMmJ3ckRpMEFOZGxPWU83ODJTdU9pbERMQzJNZFkxMVJITTliNzF2Tk5tb1RkZ0JRMGl0eVpYZTJfaks1VTJRdHF3ejlIaVB4Y1Y5c1E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "db58b1913777"
+    },
+    {
       "date": "2026-12-22",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1530,31 +1542,96 @@
       "source": "Google News",
       "curated": false,
       "id": "1f445d30a757"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "ba1b2eb40010"
     }
   ],
   "items": [
     {
+      "id": "0633bac9736b",
+      "title": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
+      "url": "https://www.seroundtable.com/video-12-25-2026-42849.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Merry Christmas and Happy Holidays - this week we covered that blog post Google deleted that admitted fewer people click through from AI search and that it broke its contract with the web. Google also had confusing markdown",
+      "category": "GEO",
+      "published": "2026-12-25T13:01:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "03898d1b29cf",
+      "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
+      "source": "Search Engine Journal",
+      "summary": "Our Thanksgiving wish came true within a week. So here's our Christmas list, from gift tags on AI clicks to page 4 of search results. The post All SEOs Want For Christmas – 6 More Things From Google appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-25T13:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "8ee06206f4d9",
+      "title": "Google's John Mueller Working On Christmas (2026 Edition)",
+      "url": "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
+      "source": "Search Engine Roundtable",
+      "summary": "For the past 19 or so years, Google's John Mueller has worked on Christmas to support those who need help with their Google Search ranking and SEO concerns.",
+      "category": "SEO",
+      "published": "2026-12-25T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "da7dadb2dde6",
+      "title": "Google Asking If The Discover Feed Is Too Salesy",
+      "url": "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Sometimes the Google Discover feed might show you products or stories about products or services. And Google wants to know, if by doing that, the Discover feed is too salesy and pushing products and services on you too much.",
+      "category": "SEO",
+      "published": "2026-12-25T12:41:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "20c188182df6",
+      "title": "Bing Tests Dotted Underlines In Search Snippets",
+      "url": "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Microsoft Bing is testing dotted underlined words in the search results snippet. I believe you can click on the dotted underlined word and be taken to a new set of search results.",
+      "category": "SEO",
+      "published": "2026-12-25T12:31:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "06e1ae5729e1",
+      "title": "Bing Home Page Continue Exploring Box With Previous Queries",
+      "url": "https://www.seroundtable.com/bing-continue-exploring-42212.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Microsoft is testing a new box on the Bing Search home page that says \"Continue exploring.\" The box appears to show previous searches and queries the searcher has entered, prompting them to return to those searches to continue exploring those topics.",
+      "category": "GEO",
+      "published": "2026-12-25T12:21:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "1b00c91f9d8f",
+      "title": "Bing Tests Underlined Search Descriptions",
+      "url": "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Microsoft Bing is testing underlining the search descriptions when you hover your mouse cursor over the Bing Search result snippets. I don't think we've seen Bing test this with the description, we have with the title in the snippet but not the description.",
+      "category": "SEO",
+      "published": "2026-12-25T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
       "id": "010b6158484a",
-      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
+      "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
       "source": "Search Engine Journal",
-      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post OpenAI Explains How ChatGPT Search Ranks Web Results appeared first on Search Engine Journal .",
+      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-25T02:25:03Z",
-      "coverage": 2,
-      "impact": 7.0
+      "coverage": 1,
+      "impact": 4.0
     },
     {
       "id": "9d62d06a9103",
@@ -1630,6 +1707,17 @@
       "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints…",
       "category": "SEO",
       "published": "2026-12-24T13:00:44Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "2f95ba96b1a8",
+      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+      "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
+      "category": "GEO",
+      "published": "2026-12-24T12:51:00Z",
       "coverage": 1,
       "impact": 4.0
     },
@@ -4206,94 +4294,6 @@
       "published": "2026-12-10T20:10:00Z",
       "coverage": 1,
       "impact": 8.0
-    },
-    {
-      "id": "533c5bcc5784",
-      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
-      "url": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
-      "source": "Search Engine Journal",
-      "summary": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search. The post 11 Common Robots.txt Issues And How To Fix Them appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-10T20:00:09Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "5e52cbf09790",
-      "title": "Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
-      "source": "Search Engine Journal",
-      "summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. The post Gemini In Chrome Skills Add Reference Files And Automatic Use appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-10T18:00:19Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "ee13be5a7882",
-      "title": "Questions Over Keywords: How Google’s AI Personalization Is Changing SEO Research",
-      "url": "https://www.seerinteractive.com/insights/ai-search-personalization",
-      "source": "Seer Interactive",
-      "summary": "TL;DR I ran 20 recommendation queries in AIO and AI Mode to test Google's new personalized search features, and Google asked clarifying questions every time Only 8% of brands appeared across different answer paths, and two-thirds of brands recommended after follow-ups didn't…",
-      "category": "GEO",
-      "published": "2026-12-10T17:19:04Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "094f977b95c1",
-      "title": "Google Ads API Version 26.3 Now Out Available",
-      "url": "https://www.seroundtable.com/google-ads-api-version-262-42739.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Ads has just released a minor update to its Google Ads API - version 26.3. This update includes changes to Multi-party approval documentation, the Multi-party approval documentation update, Lift measurement statistical outcome metrics, the Partner Match user list view…",
-      "category": "SEO",
-      "published": "2026-12-10T17:16:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "8d95d7620d11",
-      "title": "Can Lead Gen Brands Use Value-Based Bidding Without A Sale Value? – Ask A PPC via @sejournal, @navahf",
-      "url": "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
-      "source": "Search Engine Journal",
-      "summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report. The post Can Lead Gen Brands Use Value-Based Bidding Without A Sale Value? – Ask A PPC appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-10T17:00:42Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "bc75fa071059",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google (Search)",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "category": "GEO",
-      "published": "2026-12-10T17:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "0d37c20508ac",
-      "title": "Google Search Quality Raters Guidelines Updated After Almost 15 Months",
-      "url": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has updated the Search Quality Raters guidelines PDF document, the first update in almost 15 months. Google told me the update is a \"minor update\" that adds seven new pages to the document. \"This is a minor update to our rater guidelines providing clarifications on query…",
-      "category": "SEO",
-      "published": "2026-12-10T17:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "e10514a7f8f6",
-      "title": "The Top GEO Tactics From 2024 Stopped Working – Keyword Stuffing Now Beats Them via @sejournal, @DuaneForrester",
-      "url": "https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/",
-      "source": "Search Engine Journal",
-      "summary": "Any citation lift you were promised was measured on someone else's model. New research shows style tactics fade between model generations while mechanical fixes hold. The post The Top GEO Tactics From 2024 Stopped Working – Keyword Stuffing Now Beats Them appeared first on…",
-      "category": "GEO",
-      "published": "2026-12-10T16:00:20Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
