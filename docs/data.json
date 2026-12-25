@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:04:59Z",
+  "updated": "2026-12-25T04:54:41Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1546,6 +1546,39 @@
   ],
   "items": [
     {
+      "id": "010b6158484a",
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "source": "Search Engine Journal",
+      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post OpenAI Explains How ChatGPT Search Ranks Web Results appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-25T02:25:03Z",
+      "coverage": 2,
+      "impact": 7.0
+    },
+    {
+      "id": "9d62d06a9103",
+      "title": "Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+      "source": "Search Engine Journal",
+      "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-25T00:52:47Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "d6b3a8653f4c",
+      "title": "Google: The Search Console MCP To Be Taken Down",
+      "url": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+      "source": "Search Engine Roundtable",
+      "summary": "John Mueller, Search Relations team lead at Google, confirmed this afternoon that the Google Search Console MCP server will be taken down. He said this it is \"not an official MCP server yet,\" and \"it will be taken down again soon.\"",
+      "category": "SEO",
+      "published": "2026-12-24T22:43:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "0928527db8bb",
       "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
@@ -1597,17 +1630,6 @@
       "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints…",
       "category": "SEO",
       "published": "2026-12-24T13:00:44Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "2f95ba96b1a8",
-      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
-      "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
-      "source": "Search Engine Roundtable",
-      "summary": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
-      "category": "GEO",
-      "published": "2026-12-24T12:51:00Z",
       "coverage": 1,
       "impact": 4.0
     },
@@ -1973,17 +1995,6 @@
       "published": "2026-12-22T19:00:00Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "064c897cb83a",
-      "title": "Google Search Console MCP Leaked",
-      "url": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google seems to have a Google Search Console MCP, this is different but complementary to the Google Search Console API that Google officially added AI click data to recently. In summary, APIs (application programming interfaces) are built for human developers to write rigid…",
-      "category": "SEO",
-      "published": "2026-12-22T18:40:00Z",
-      "coverage": 1,
-      "impact": 5.0
     },
     {
       "id": "9daba3a6796d",
@@ -4283,17 +4294,6 @@
       "published": "2026-12-10T16:00:20Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "6a11f27712e5",
-      "title": "Cloudflare Will Extend Page Data Sharing For AI To Every Site via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
-      "source": "Search Engine Journal",
-      "summary": "Cloudflare will share customers' page data with participating search and AI services by default. Here's what's shared, what isn't and how to turn it off. The post Cloudflare Will Extend Page Data Sharing For AI To Every Site appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-10T16:00:01Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
