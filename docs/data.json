@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:58:04Z",
+  "updated": "2026-12-26T23:29:40Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -848,6 +848,18 @@
       "id": "c729ef550e76"
     },
     {
+      "date": "2026-12-26",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Figma expands beyond design, bets on collaboration in AI era",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fNXdQRDNKb1d1MHo4VEpCRXZ3YlNiR1huQ3cxT00tYklyemRHbGl4SUFTVFcxSUhWWWpxMjN4Q1ZIQkNjRE1mZnhOYzEtLV90ellaS2hSWHNmYXpjUXlUa1hWOVZkS21wdVZmOFpNR0hET2dDRHBQNTlB0gGOAUFVX3lxTE50Qnp6RVpaMnVsZHltNlVRQUtYTkdiaUNfSThYNDZ1WnkyLTcxeTZ0Mnc5ZEFua0RTYl9kX0N1eWJ3VTlkSWVxOEkxWXFCUU9GWFRucEV2VWRzbkg1a010R3RZRnV3Y1U5U1M2T2lSems2S1RBcTdtZUxLdGJvLWI2eHctX0trSzVac0Nac0E?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "204007325b84"
+    },
+    {
       "date": "2026-12-24",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1530,18 +1542,6 @@
       "source": "Google News",
       "curated": false,
       "id": "142f76e91be1"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "CapCut",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "ByteDance Releases Seedance 2.6 With Native 4K AI Video Creation Support on CapCut",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwV0JxTHFkX1Q4V0JfTm1WdWs4Wk5Zb2I0d2tPREN1bE5lQzdIYjBoa005bFUtTXdrZkpveWRxSmF5NUZ2RmtiaHBFMVFMdEtLcFJRb1NNS0Jha3NjTmdKTXhfQ1d5b2s?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "a07dd18e570e"
     }
   ],
   "items": [
