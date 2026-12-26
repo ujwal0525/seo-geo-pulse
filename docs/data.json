@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:52:05Z",
+  "updated": "2026-12-26T14:44:02Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -824,6 +824,30 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-26",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Higgsfield releases TORDAM, a 3v3 shooter it says took 3 hours",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcE5YaU13bnBLVzB1T1Z3NG4yRldDazVYQWRHN1pwQ1hWUEhVWVI4Ym02OEhSSGhSY01FcUFOYUExdVh6QkxOZEw0OWpqT2p1dlQ4SHpMWmM2RW9taHR0cHRZc1Iyb3hpT0ZnUzBaVUdUejNRc2JLbHpFR2tSUS1aTUFzSElnSUJEcFlfdnVVODgzSXVGNXJZSG1QbHlPVXFPY0VsSzVUYw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "58dcb38aa59a"
+    },
+    {
+      "date": "2026-12-26",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Creator releases 3-hour anime on the life of Jesus made with Claude",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVVJUFpHaE5xMnBxVmp1UXVFOUM2WlhLSkYtOGVwLXF1WHRkamhXcThfd0RuN0dWZEVnOGU4T0E2OU1TXy1sSmpkeFBXMEUtbTV0ZzNwaW1ocmV2azBzRTJRQUFSMTFwbC1BV0ctQUNISTJFaWhYWHMxN0Vqd0RjOF9CcVhWTTNTb2M0Ni04dkM5TExZOW5VdXdhamM?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "c729ef550e76"
+    },
+    {
       "date": "2026-12-24",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -858,6 +882,18 @@
       "source": "Google News",
       "curated": false,
       "id": "4b0edf1ddee6"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "PandaDoc",
+      "front": "Documents",
+      "move": "Launch",
+      "detail": "",
+      "title": "Poloniex Releases December Merkle Tree Proof of Reserves, Reporting a Total Reserve Ratio of 101.18%",
+      "url": "https://news.google.com/rss/articles/CBMipAtBVV95cUxOWURPN3F0akszY0xvQ3FHYXBRb3B5UmhGcG1VNkZKZlFFLUptVDlrbzM5LV9zR2dLLXJEX25pd2VVOFVFdldUbnotZ2k5TjZuUHZXSFlSMXpReEM4UWpEbHU5eGk4YWtxTnQ1ZEEtRzdSUER5b1ZfU01GdHh4ZkRFQl9NSlAwN2xoaUNnRERic2M0aVpTYTROcDFISi1KaWJKWEx3ZXZzakhid1dRMVBTd2hMUHVWWjd4M2Q2YU1majJjSFJuRVkwSjktYXJvd21QQXdFRklDb2RuSFVheGtEOGdiWVVFd2RxX2RHOXZqUHo0MDJIT0tyNFNscktIOWIybnh3UE9jX1NUdWtCSEpEZHNkZjRIZ0l1RmxrZVhWci0yaG9iMTNvRjF3cGJ5MGRockRDVDVBc3BLWm9ES3BTM2lZZm1fMTlQLU44TW1SaXJTV2hwck9ia09ZcGpJQW9IODFsVm5SWU1zOU1VLWJiRFRTOTdNNlBCYndjempWZlRIR29DZVZRcWh6WHV4TGd2R05yeVYyYkYzSUNmcXk5U1lHMC1ocmlGMTloX19pNXh5TnBjUE9rNWd6TnNRanM0YnItdldPaFF2dzRic0NsQTMxUU9UQ1Nxa21kUXB6LVptQVNBVVRiU1EteklFWGNIeFRyR3dBUTdpaFlhTWlvcEpnMWNEbS05NkVuUmNJdHVrRDdKMVJQVnNhUTJKbDg2djRTODdmZjhydHpYODZTcVNleVpXR0dEWEVWa1NwSDY5RHdDZ1hxTTF3VU5oV2pTNWhhdDhSRV9INi1GcDBFalZIQ1hIN09QTGo4dWJneWhBOXJabEc3WUd5Tk1oSUxHdWF0dFVTYmQ2eXdmWGlJN3dRMTNSdWlCOW1TT1QyZ0o4ZkwyY2QzTVFHV3AzMzhwQkk5UTJ4Sk9sSU80ZVZVWExPdEc1dXh2WDc4cDJqV1otWjJhSUpUNE8yemFzTUg1c0NFT1VPVzBqcjFIdE9YdU5xNEp2S3NpZEdxanJ3ZWl4cEtXaHFueW5EYVl4MkNYSFREdk10b2ZndlBUMS1LSkU1MzNPa1pjbVdIeXdqLTgtWXlJOHlfY01RNExkaGY3cTc3YXdRUHJncFVBQkFIb2gwRmx3OGl5ZVpackx5SWZYUFVSSDZHdUMwZ1dvYTdHeWtXLXVDSjFzUGxfdzZTUllaZlVZV2VLenhGLU9MLTdvWEZ3MzdNcHJ4bVNMYXU3ZjBEc09HS01MOUp5TDlmbFV5ZFhhVGlhTWNuTl9MdnBOU1hsS1pYSjNFc2Y5c3pKVzhKT05nM216NjRQXzR6SmdTeEtHQWpOVDZSdUVPWmg5ZjVlVkJ1enhGSElUX2pBSlM2RmVXdXI5V1ZSV2ttcW1LakozSzZIUWp2QWoxTHZkalBXNHJpMDNpU2hkdWRrVkR0TFZQVUhzSFRoaERoVzgtMHlkOFRGNHZjNXpVUkpNQTVXODNsZjhGWTdMSUlxcjZJNUtUS3c5R3pULWVQYml4N2JyYWpSVWJta0ZBZVhhWFBnU0swdWNpTUR1VUQ3aHFleHVwVzZqck83Vkh4OFI2QmpUZzNOcWt6aEdDeFVfLUxlRzJXM1NjTTlLRmJLQzJFZzVDXzBwRzFPaDd1QUdHNFZZVHRPX24zcVRnb19FM00wRjJpNV9QSGF4VExNZkl4Q0xIa19OMU9obnN3T1BLMTlNUDdFbll5UFdza1FRNlpKTmo4OFY0OVlNQmZzR2xfR25FaWtxNTVxZWJrWTJVRGxHZU1fcGRNN1lXMkFmLWJDMS1wcV9qblpGZi1DbUpkTS1Hdk5STmY1b2VaU1Y1TVRabXVlVzg2a2NlZno1alV5XzAyX3RDNlFrVHVDSHppNktLbE8xRTRtUm5sY2t5dVRyeDRscDl2Yk9BYW5YTDVR?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "84a84ec5d253"
     },
     {
       "date": "2026-12-23",
@@ -1014,6 +1050,18 @@
       "source": "Google News",
       "curated": false,
       "id": "234ec03d03cc"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "PandaDoc",
+      "front": "Documents",
+      "move": "M&A",
+      "detail": "",
+      "title": "HSE Conseils, a TIC Holding Schweiz group company, acquires Dexys",
+      "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxPUTBHWUpoYklVNzE2NDFseHMwVTVCbjROWkE2SE9BbEFuMUdSV2pEZXZyemVCQ2ltbUc0NENYTG5mb193djM3dGJQaXliaVkzWW9ibjhjaGNOcU90ZVhNOVFYWk9FMXg5cEFFUkh4UUx0RUtkT2QzRlNIMngyeGxuT21NSk9zb2pFcTdLZkRndHdmbTlKUDBDdVo2RUtzU0RvMzBxaVlUN2NrRkktaWUtZk1HU2tVM3ZqNDNlUjdUU3JUWjktd3JYcGZ3SHVhcTNwdkJZbnhJVFEwMC0tLUVfaU1Wd3Y2WTR0ZXA4UnpreC1MVXJkQVVFaEZzT0oyUnhkcHZ0U0QwTjEtcF9ka0dBX1F2VGV1cXNSM0Jvc1RWZTNldG1OZldGaU9oU2plUHZsWmxJOFpCNTZqVERLVzJQLWEwZEtqQ25LQllyNWR2QUpocVpXUDE0bnF4cV9UVkl0bDNDNWZKWWp4djlJSXp3Z1RnUHhhaW4zcmpOS3lqRUtlN2paY0x0QThUNzBlV0trWUNmTkJQZWIySHExLThGU3ZFVGNPZkV0WlRJeGkwNEI2R1dodjZPWENsdE9WcmNPTUt0OU5mX09KR3dhdlFGbEt0QmdhODRjZzE3blF6TU4xb0J5VnFpYTVpQmUyaTRqSXlBMzZuOHVaME1kVWVhajNEcmlFYmtxMFdnRHU5aXdKTEQ3OFJMeDd2V1A2RVFJbno2ZjZ5NHFfVzRCNlM0T09udTV6aW96d29vbEJqenByTmxOS200SDd0RVVfWTRmM3NXUGE0QzRyemtYbFBZZHl0OHFnVjZJXzRPeTdWOVNOSERJTHpyM2ZoTVp2ZkRLQ2ZKSW42WFdZdkZ4MUpIbkdMbnNRR1JSTWtQYjUyMzZ5blk4YmtSNExOZzU?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "7515342320c2"
     },
     {
       "date": "2026-12-21",
@@ -1256,6 +1304,18 @@
       "id": "52f9063c3c74"
     },
     {
+      "date": "2026-12-18",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Adobe gives tough competition to CapCut, launches app for Android that allows 4K video editing without watermarks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRm9hMmtNejhpVTlDcG9NMWk5MktzWHdoUGxGUjVnSnFJZ3RZTjNkRG0xTlY3ekRFQ2k2RTZWaFNSWlREQmdWOXI1U25kdnV6V3JYRmhVNGdtYlo0RjJRUnhzYVZPZXJNQk83UTZJcWtiX1B1M2xOYzNNeUlzN2VLcy15MzJ3OUpwMWF3?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "296b2c60f0db"
+    },
+    {
       "date": "2026-12-17",
       "company": "ElevenLabs",
       "front": "GenAI Media",
@@ -1482,79 +1542,19 @@
       "source": "Google News",
       "curated": false,
       "id": "a07dd18e570e"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Kling AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVRZeG1UNTFkTXUyaE00U1pRX1dPUzdlTFFCaGZMOTlsMDJfT2JXUmxOdGlxS2xFV2lYWms0YXh2RmJjQXE2QW5YNjB5ZndXem94YlJ3b2ZkeHc5NE5ob2hkdUY2UGVtUTc4T09Ld18yY3duQ1VCdVlWT3g5aEEyRl9SeDhWRWp1cWE3eHVuaGtoUEc0TXJ0aHpnVm53UklRZW10WERQRDFPaktJalJLb2h2OA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b1d4cccf2375"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Luma AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVc1bjN1aktGM3F1TThfeGM0TDZ1eC1qTDdnRVRCZUctUXkxQzIwSFFiYV9DYU0xS2p4VWpiYjFJNU1iLTAzdXRkV0RnYVRqNTBrT091VDZBRmpFZDFpRDVOWmFoMW8xQ2RYUzdsZE44ZHZ5Q1kxQVFWU2hGV19NSENFelQ1UEJjN3FrblVrOUlHOWo2SHlzZGQwZDA1UkhqaWFLX2Rqa0FWWEZXc0FQT2dvTFVjbzhJbEVaOHhiQkNIdTB4WmR4QVdtMUZ4aGVwR3dZ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "a689a42a7859"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Krea",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Asking the hard questions: MCR-Ateneo launches Climate Conversations webinar series with session on climate overshoot",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkVPeFdlOXJWamtOZnVSNjZ4Vlp4Wm9aSUZra3p6UFBNeGVSZ1duMTVoSnJXRFZ0QzFiVEx4Q3RLaWN6bnhodzZCS1haWFUwY1VRdWJFN0hRNjRUYkhvTlgtSEt1QWdEOVhwVXBuS0k2dXQ4UXpjSDBrb2twYkVVSzRiNnR5ajE1MmhldnFkRm5JclF4a2g0TUkyaVFlMzROcFh1Zi1mdHBhLXZRNGNob3N4SG02UlZ6c2pxbzhBQQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "fe1c3359e744"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Nitro",
-      "front": "Documents",
-      "move": "Launch",
-      "detail": "",
-      "title": "LegalRev Introduces Nitro Website Architecture for Law Firm Marketing Following PHP Security Incident",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQejVNWW56M2RvZjFleHMyUnloU2kwdnQ5R3luZmJUTGRPWE9EMFJoN21Zb0FiUnhYWXpJd0dYTFhabV9FRWV2SU5OYnhTakFLODlGa0t5b19Oc2hRN0o3cXJuU3pnSHNqQXBkUzFHdlB5SVA4Q3BGRFJhOVB0QV9oZ2lvVlpCS3ZWMEZoZUw3REtkZ2hFQ1JnWDl1NTRlWWlQb2tXYnlLVldoc0hwN2UwU0tUQWZHMFpBaG5DTzdmdzc5NWZqNk9FaGdKOHZZSVRDaGhzeW5Wd0JqblB6bGlkS0Jxem9DZw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "d0726368f366"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "HeyGen",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$1 billion · $20 billion",
-      "title": "Cyera says it raised $1 billion at a $20 billion valuation",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9tMzhIZ0ZxZ0d3VWFtU3VFbXJSeThiYVlPU05nYXN0RE5lSkgxOHZBNVJEdWFuaWRlUlVaZ2dFRExVUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "9323b17528b2"
     }
   ],
   "items": [
     {
-      "id": "eb9326fb0f7a",
-      "title": "How Google turns web pages into grounding snippets",
-      "url": "https://dejan.ai/blog/how-google-turns-web-pages-into-grounding-snippets/",
+      "id": "483730a9c299",
+      "title": "A 9.2 MB extractive summarizer that scores pages in 6.3 ms now powers synthetic grounding snippets in DEJAN APP",
+      "url": "https://dejan.ai/blog/dejan-extractive-summarizer-grounding-snippets/",
       "source": "Dan Petrovic (DEJAN)",
-      "summary": "How an AI search system turns a full web page into a short grounding snippet: from chat prompt and fan-out queries to page chunking, query scoring, context window insertion, and the engineering mechanics behind fast extractive summarization.",
-      "category": "GEO",
-      "published": "2026-12-26T01:38:13Z",
+      "summary": "We trained a 2.31M-parameter hierarchical extractive summarizer on 2,664 real single-fanout Google grounding snippets, achieving 0.4592 5-gram F1 and 6.34 ms scoring latency, and deployed it across DEJAN APP and the public Grounding Snippet Generator.",
+      "category": "SEO",
+      "published": "2026-12-26T13:24:04Z",
       "coverage": 1,
-      "impact": 4.0
+      "impact": 3.0
     },
     {
       "id": "2bb1844bae00",
