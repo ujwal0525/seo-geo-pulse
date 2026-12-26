@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:09:33Z",
+  "updated": "2026-12-26T04:52:05Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1136,6 +1136,18 @@
       "id": "7d0183572330"
     },
     {
+      "date": "2026-12-20",
+      "company": "CapCut",
+      "front": "Creative",
+      "move": "Launch",
+      "detail": "",
+      "title": "Instagram launches 'Edits' to rival video editing app CapCut",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uc011eGx0SU9xeTBkRnF5am1rVUU2MUF6dGxCaEtSZ041NFBfLVBXY3RRZVNZenduOWpRVFJZTDBJY3pPcUpSZlNPX2NJbUtrS2NXYlVjR1NPMF80MnZhUlpxOWVzTE1sOS1uc0tpTFpnOUV1?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "0c5ca4a97fd8"
+    },
+    {
       "date": "2026-12-19",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -1530,21 +1542,20 @@
       "source": "Google News",
       "curated": false,
       "id": "9323b17528b2"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Recraft",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Coronado High School launches new Space Force JROTC program",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2IwQm0wRTk4THZ2NlJNak5BNkM0a1VjMlY2emZHVHU4S2lHYlczZy1LeWhKSVZvekRfb0tqV2MxNkRwZDc3Tk1Hd0JDZS1EOU5JN0RaYzljb3FxRnk5ZWRBaXpiYWZpcFZFeE9qc19BQXdiRGllMUM0WHdtZ2d0alFUSVhIanhwbUd0UkhLS2xnWG1iZTVwbGVvRUU?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1f445d30a757"
     }
   ],
   "items": [
+    {
+      "id": "eb9326fb0f7a",
+      "title": "How Google turns web pages into grounding snippets",
+      "url": "https://dejan.ai/blog/how-google-turns-web-pages-into-grounding-snippets/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "How an AI search system turns a full web page into a short grounding snippet: from chat prompt and fan-out queries to page chunking, query scoring, context window insertion, and the engineering mechanics behind fast extractive summarization.",
+      "category": "GEO",
+      "published": "2026-12-26T01:38:13Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "2bb1844bae00",
       "title": "Manual Placements Removed for Sales and Leads: What This Means for Meta Ads",
@@ -4283,17 +4294,6 @@
       "published": "2026-12-10T23:54:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "79cdbef9a146",
-      "title": "5 ways to increase your website authority",
-      "url": "https://www.semrush.com/blog/how-to-build-website-authority/",
-      "source": "Semrush Blog",
-      "summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do.",
-      "category": "SEO",
-      "published": "2026-12-10T22:35:00Z",
-      "coverage": 1,
-      "impact": 2.0
     }
   ]
 }
