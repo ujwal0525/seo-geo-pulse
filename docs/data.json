@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:29:40Z",
+  "updated": "2026-12-27T04:42:16Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -860,6 +860,30 @@
       "id": "204007325b84"
     },
     {
+      "date": "2026-12-26",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Single-Prompt Video Generators: Higgsfield Introduces A New AI Video Creation Tool",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MVBhVGllVnJlZFZKcGo1dXMzb0Rfd2d1Rkl4cm9iNmc5eDQxc1p2WE9KcFhrdEZKNHREa1VzTUhjVGpDYU9STXFMN1pVWTR1ZE91NDM5dUllSjRVaVpjMmg2bHl6T0JwVFNHZm9WZTNmcTA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "459fb6521430"
+    },
+    {
+      "date": "2026-12-26",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Figma: \"The AI Era Is a Collaboration Game\" — Expanding Beyond Design into a Development Platform",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QS1BQakZGWlZuVXBjenJObmdWby1feHRKdHpPSWtZdU4xV0x6b2NKLVhnc2R6TWtkMnROejBXZEtqOU1vWUdtTDJkNFFxLWw3dS1VS3BtYUsxSWpWUVdaN1dmWFdHVm5QRl9pUUlhcFJqTDVQNGc?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "865653b43b84"
+    },
+    {
       "date": "2026-12-24",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1518,30 +1542,6 @@
       "source": "Google News",
       "curated": false,
       "id": "96e20958301c"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Canva",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "Canva Unveils Dream Lab: A Game Changer for Video and Image Creation",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWlFxVDg1NkluMy1hSWJLLXZ1bHZIQ3N4QV82VmgwWlVQaFAxZ2Zvcnd6clJzSHVOSGZCb09oTlU2RWlWS1BFRlpvQ3NxNVRRLXg2UmliV0JOYnFTdXExc2ZfTC1CUXNFWG80a05qQnlkWkVleFVrc21HVVAxdG1PX1VyMjRtODBvSWs0U2pqQXNHdXJEc1p0cW9qUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "8f87660fa863"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "CapCut",
-      "front": "Creative",
-      "move": "Launch",
-      "detail": "",
-      "title": "ByteDance launches Seedance 2.6 with Flagship and Flash",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWZTcURMTDBueC1QZ0U3bjBkSnpuSklDc0J0NmEtb0g1UV83UE53c1JqSWtxb0hWRUNBUUc1a3UxTWQzc3BPeVZYdHh3ZFYta2x2ZzltcTNiUjlUU3JOVnJkSEM3M1NRbHpMSmV6SVpJU2Q2ZGJTVFhXV1pyajQ0SWpOWGdOM2tmbnc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "142f76e91be1"
     }
   ],
   "items": [
