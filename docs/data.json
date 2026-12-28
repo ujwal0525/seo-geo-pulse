@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:02:17Z",
+  "updated": "2026-12-28T18:40:21Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -21,6 +21,26 @@
     "iPullRank (Rank Report)"
   ],
   "milestones": [
+    {
+      "date": "2026-12-28",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Algorithm Updates 2026 Infographic",
+      "url": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "5695383a88a9"
+    },
+    {
+      "date": "2026-12-28",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
+      "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "2828cf748319"
+    },
     {
       "date": "2026-12-24",
       "family": "engine",
@@ -800,29 +820,33 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "63d394a21ee4"
-    },
-    {
-      "date": "2026-11-12",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google Ads New Invalid Traffic (IVT) Overview Card",
-      "url": "https://www.seroundtable.com/google-ads-invalid-traffic-ivt-overview-card-42513.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "f06dfe55b145"
-    },
-    {
-      "date": "2026-11-12",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google Ads Rolls Out New Invalid Traffic Overview Card via @sejournal, @brookeosmundson",
-      "url": "https://www.searchenginejournal.com/google-ads-rolls-out-new-invalid-traffic-overview-card/597098/",
-      "source": "Search Engine Journal",
-      "curated": false,
-      "id": "669ec8f48fee"
     }
   ],
   "competitors": [
+    {
+      "date": "2026-12-28",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Higgsfield Launches Genkai Video-to-Anime Tool",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWstTzBmVFRTNEl0TnRZV3NvOEI5cGtmdV9vNmtYNXdRazJtem5SaUJxWHhCMFAtYklzTGVmUmZvTnY5blV6TUkzV0VvRkJ6ZnpYWnZNMU5wRVBBN0tiSlBlRkdDazlpbDJDTTZ5bmJrZU1hODU4V1p4WmJpTWFncTV3?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "77c24b38fe35"
+    },
+    {
+      "date": "2026-12-28",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Higgsfield Launches Meta Muse Video 2: AI Video With Native Audio, Directed by Image, Video and Audio References",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcERlUV9UYWhCS2o0MXk2VEdSWWQtTV81NnhtNWF0anNYWW1MRVAxNXFnT2tYYy1lalZVbkwtSEFuQjlFSWFvamRrRFk0UExZcTI4YXZHc0lGUmRHb1NwNTFLS3YxRDl6NDVWLUVyNFUtcmhCb3hzM2lDUm9QNmxCWFhkZFY3MjJQSkNkVXBzWWhzTlVuOC1Wa19UTXRBUDFmZ0R0bUZ0MzJCY0dMNjFoZzBvLS1fdUFhdVFhQ1A2VldwamRIM1VzZEUzTmxvZW5iUjBFcG04bHVCN3dqcm5pbzkxMTdHTTBXQ3JrMmhEWDlIeVREWXF0dg?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "4cfabb0c340b"
+    },
     {
       "date": "2026-12-27",
       "company": "Higgsfield",
@@ -942,6 +966,18 @@
       "source": "Google News",
       "curated": false,
       "id": "84a84ec5d253"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "ElevenLabs",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Telangana partners with ElevenLabs to develop multilingual AI-powered helplines",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3g2YjJyV2ZPSFNXcXhzTUQyOWJsclJ1VGdxWHZpTmctRjc0ZVBjOWRaWmZtR3ZpNVlBc1ZnamJJUnduRGJ6ZVI5Z3Mya0pTal9sZy11YUNoRWVFSF8wdFJueUFzcFRWS19rLWxPbWJ0dWJTZDNnd2JCN0JYMUc4UVk4QTZZbnRQRm1EWWsybHlhYXRHYW5QVjV2RVNaUU1sdUxkWV9BUHVnb2RIb0d5OVNHSWNScGJfT2JkY0tnOWYxY2l5SW81eVlnbXJzQmJmazE2WG56eXNnSXlm0gHiAUFVX3lxTE9ic3lkbUI1LVFlODU0RTcyT014d3B4MGxZdllUTVZXRV9hb2pQM3hERmVpal83VjlYS3JWem02VnA1OENVS2RSOU1xNzA5am5lbDJ2ZFBqNnptVTFqY3lCRmVmZFRZV2Q4dkx5SlJqQ1E4MVNiejNYZGc1Z29pN19vZ0NMSkNPYkFnNldjZVRYMEhWTHZUY0VkbXpuWmU5VXBFR1FqOXRJcmt2dzZMcllTNUs3T0s4SGNOMDlFblB2ZVJ6SllWQjYyVFpFZTV3OHlVU1plYWljQ2JqV18zdkJ1OEE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "210d35bf2db5"
     },
     {
       "date": "2026-12-23",
@@ -1506,45 +1542,218 @@
       "source": "Google News",
       "curated": false,
       "id": "6562d9aa90fc"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Synthesia",
-      "front": "GenAI Media",
-      "move": "Partnership",
-      "detail": "",
-      "title": "Who's suing AI and who's signing latest: Newsweek files proposed OpenAI class action, NYT adds AI to Google partnership and sues Elon Musk's SpaceXSI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "fa3c7dc35d16"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Luma AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Meta Introduces Muse Video 2 and Muse Image 2",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3JvSDNwUjdVa0RpcUVGOEhVRXlrQmJjckZwYXhFdFllRE02UXd2bm9aY2xCbk9CZ2tVVUlnNzNDb3pQN3hKVk1nS25wQ3k5SkRfSXgyREFJYU01Q3g0S1M3UGd2LVRTY2FaR1JRT0c0aU5aR3lzbG03R1QtREhHcw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "b666476ef722"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Deutsche Telekom Launches AI Calls with OpenAI & ElevenLabs",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmRzNVpmRklRMERpZ0RFQmU0OGJqVkUtRlNSRk5NU1BqX0lpd2lPQU5neVlhd3JGTVZJcFdsV3UwSDIxbzVadUoyUlc1Q21abVRURk9idzRtMVpKZ2J5QlRpWDZ3WmEya1RRc1RFWUQzTHl5aUxiSXNfeV80N3B6bFdBSldXM2Q4MXhCelJUdTl4QQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "70a42ae1c430"
     }
   ],
   "items": [
+    {
+      "id": "decf66cca969",
+      "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
+      "source": "Search Engine Journal",
+      "summary": "These are plugins worth installing in 2027 across nine categories, selected on features, reliability, and 2026 vulnerability records. The post Essential WordPress Plugins Worth Installing In 2027 appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-28T18:00:16Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "1710eb37c656",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google (Search)",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "category": "SEO",
+      "published": "2026-12-28T16:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "2a6e94447b65",
+      "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
+      "source": "Search Engine Journal",
+      "summary": "Google Ads looks very different in 2027. Learn how the auction works, when to use each campaign type, and how to set budgets and bids. The post Google Ads Guide: How To Set Up, Run, And Optimize Campaigns appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-28T15:00:13Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "7ad9005f5099",
+      "title": "Daily Search Forum Recap: December 28, 2026",
+      "url": "https://www.seroundtable.com/recap-12-28-2026-42866.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "category": "SEO",
+      "published": "2026-12-28T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "4572c8c4d9b5",
+      "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
+      "source": "Search Engine Journal",
+      "summary": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-28T13:00:34Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "57ffeb20b419",
+      "title": "Google Algorithm Updates 2026 Infographic",
+      "url": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html",
+      "source": "Search Engine Roundtable",
+      "summary": "In 2026, Google rolled out 10 confirmed search ranking updates - four core updates, 5 spam updates, and a Discover core update. In comparison, last year we only had four confirmed updates; before that, seven in 2024, nine in 2023, and ten in 2022 and 2021.",
+      "category": "Algorithms",
+      "published": "2026-12-28T12:51:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "73afd6ac0a81",
+      "title": "How to get your brand into LLM training data with digital PR",
+      "url": "https://www.semrush.com/blog/get-your-brand-into-llm-training-data/",
+      "source": "Semrush Blog",
+      "summary": "Learn how to get your brand into LLM training data with digital PR, including robots.txt data from 22 publications and ChatGPT and Claude tests.",
+      "category": "GEO",
+      "published": "2026-12-28T12:43:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "f0316bc7ad07",
+      "title": "Google: Tools Are A Great Way To Get Ahead Of The Affiliate-Content-Problem",
+      "url": "https://www.seroundtable.com/tools-affiliate-content-problem-42856.html",
+      "source": "Search Engine Roundtable",
+      "summary": "John Mueller from Google said that building and offering tools that people find useful and want to share is a \"great way to get ahead of the affiliate-content-problem.\" He said this on Reddit, as I noted this Friday, but I wanted to pull this quote out as its own story.",
+      "category": "SEO",
+      "published": "2026-12-28T12:41:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "a63e749668fe",
+      "title": "How to get cited in Gemini: 5 actionable steps",
+      "url": "https://www.semrush.com/blog/how-to-get-cited-in-gemini/",
+      "source": "Semrush Blog",
+      "summary": "Get cited in Gemini by making your site accessible to Google and publishing original content for relevant prompts. Follow these steps.",
+      "category": "GEO",
+      "published": "2026-12-28T12:34:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "6a92ffab1f19",
+      "title": "Google Ads Goat Slips Unicode Into Ad Headline",
+      "url": "https://www.seroundtable.com/google-ads-unicode-42857.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has disallowed unicode, emojis and other special characters from being displayed and used in the headlines and titles of Google Ads. But one PPC goat was able to slide a goat unicode into his ad headline, where it says his firm is The Goats ð\"µ Of Legal PPC.",
+      "category": "SEO",
+      "published": "2026-12-28T12:31:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "3ba429e7fe69",
+      "title": "Holiday ecommerce SEO for AI search: Get on AI's gift list",
+      "url": "https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/",
+      "source": "Semrush Blog",
+      "summary": "Learn holiday ecommerce SEO for AI search in six steps, with data from 10,514 AI answers on which stores ChatGPT, Gemini, and Google recommend.",
+      "category": "GEO",
+      "published": "2026-12-28T12:22:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "20ce5cd00e85",
+      "title": "A Site Loses All Image Traffic, Google Says Focus On Overall Site Quality",
+      "url": "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html",
+      "source": "Search Engine Roundtable",
+      "summary": "A website documented how it, along with others, lost all its Google Image Search traffic on February 24, 2026, and that several months later, the traffic has not returned. Google's John Mueller replied to the post with many recommendations, starting with a recommendation that…",
+      "category": "SEO",
+      "published": "2026-12-28T12:21:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "bebcd93aca90",
+      "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
+      "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google seems to have rolled out autocomplete search suggestions as you type in the AI Overview and AI Mode follow-up search box, the Ask Anything box. This seemed to have started rolling out more widely on Christmas Day, December 25th, which is a weird day for Google to roll out…",
+      "category": "GEO",
+      "published": "2026-12-28T12:11:00Z",
+      "coverage": 1,
+      "impact": 8.0
+    },
+    {
+      "id": "f5c8332afd64",
+      "title": "The 11 best generative engine optimization (GEO) tools of 2027",
+      "url": "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
+      "source": "Semrush Blog",
+      "summary": "Compare the 11 best generative engine optimization (GEO) tools on platform coverage, features, and pricing to find the right one for your team.",
+      "category": "GEO",
+      "published": "2026-12-28T12:04:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "b5bce03ea267",
+      "title": "Google New Years 2027 Fireworks Are Live",
+      "url": "https://www.seroundtable.com/google-new-years-2027-fireworks-42867.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google has launched its 2027 New Year's fireworks ahead of the New Year. We already saw the New Year's poppers feature, but it has now been replaced with fireworks when you search for [New Year's] related queries.",
+      "category": "SEO",
+      "published": "2026-12-28T11:02:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "391fc5c1d794",
+      "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+      "source": "Search Engine Journal",
+      "summary": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent. The post Google’s New Topic Discovery Algorithm For Classifying Shopping Queries appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-28T10:17:44Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "d3beff332c69",
+      "title": "6 examples of AEO tactics that work",
+      "url": "https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work",
+      "source": "Growth Memo",
+      "summary": "AI cites the brands that mention their competitors, show their prices, and explain their product.",
+      "category": "GEO",
+      "published": "2026-12-28T10:02:31Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "544f95775fbc",
+      "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+      "source": "Search Engine Journal",
+      "summary": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Confirms Claude Desktop Spying Was A Test appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-28T09:59:49Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "35fd0a980b20",
+      "title": "The 15 pieces you read most in 2026 | VOL. 324",
+      "url": "https://foundationinc.co/lab/vol-324/",
+      "source": "Ross Simmonds (Foundation)",
+      "summary": "Welcome to the last What Matters This Week of 2026 🎉. Well, that’s another year in the books. Instead of our usual format, this one looks back at the most-read content from the Foundation Lab in 2026. If you’ve been with us long enough, you won’t be surprised by the most common…",
+      "category": "SEO",
+      "published": "2026-12-28T09:00:09Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
     {
       "id": "245b613b59ef",
       "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
@@ -1577,17 +1786,6 @@
       "published": "2026-12-25T20:00:00Z",
       "coverage": 1,
       "impact": 2.0
-    },
-    {
-      "id": "05a6dfb693b4",
-      "title": "Daily Search Forum Recap: December 25, 2026",
-      "url": "https://www.seroundtable.com/recap-12-25-2026-42858.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google said the Search Console MCP will be taken down. John Mueller, 19 years in a row...",
-      "category": "SEO",
-      "published": "2026-12-25T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "0633bac9736b",
@@ -4096,204 +4294,6 @@
       "published": "2026-12-11T21:08:29Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "74c5dc1f80d6",
-      "title": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
-      "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
-      "source": "Search Engine Journal",
-      "summary": "Fifty-two U.K. publishers recorded 972 million visits in November. Regional news sites fell 7.4%, digital publishers rose 8.2%, and Google's core update rolled out mid-month. The post Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026 appeared…",
-      "category": "Algorithms",
-      "published": "2026-12-11T20:00:51Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "a6b2589468b3",
-      "title": "Track a Subdomain or Subfolder: SEO Data for Just One Section of Your Site",
-      "url": "https://neilpatel.com/blog/track-subdomain-subfolder-seo/",
-      "source": "Neil Patel",
-      "summary": "Key Takeaways Open an SEO report for a company website and the blog is a small slice of what you see. The product pages are in there. So are the support docs, the pricing page, the careers section, and a legal page nobody has touched in years. If you own the blog, almost none of…",
-      "category": "SEO",
-      "published": "2026-12-11T20:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "a0beaac744c1",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "category": "GEO",
-      "published": "2026-12-11T19:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "4193abdbd1a6",
-      "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
-      "source": "Search Engine Journal",
-      "summary": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check. The post YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-11T18:00:06Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "76f281b25176",
-      "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
-      "source": "Search Engine Journal",
-      "summary": "A two-year comparison of the same websites shows how far organic search visits dropped, how little AI referrals made up and where total traffic landed. The post 45% Of Sites That Lost Search Visits Still Grew Total Traffic appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-11T15:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "817f140228c2",
-      "title": "Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
-      "url": "https://www.seroundtable.com/video-12-11-2026-42735.html",
-      "source": "Search Engine Roundtable",
-      "summary": "This week, we covered the Google December 2026 spam update, which was released on December 8th and ended the next day, December 9th. Google updated its Search Quality Raters Guidelines PDF with minor updates, including multipart queries. Google spoke...",
-      "category": "SEO",
-      "published": "2026-12-11T13:01:00Z",
-      "coverage": 2,
-      "impact": 7.0
-    },
-    {
-      "id": "d57beaf9b981",
-      "title": "Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared via @sejournal, @lorenbaker",
-      "url": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
-      "source": "Search Engine Journal",
-      "summary": "ChatGPT lets businesses claim a profile. Here's what a team can adapt from Google and how to report both sets of numbers side by side. The post Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-11T13:00:51Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "1b59c4492f8f",
-      "title": "Google Pre-Core Update Search Volatility Hits Hard",
-      "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
-      "source": "Search Engine Roundtable",
-      "summary": "The Google December 2026 spam update started on December 8th and completed on December 9th and we are now awaiting the pre-announced Google December 2026 core update. But we are seeing some significant signs that an update just landed and Google has not posted anything about…",
-      "category": "Algorithms",
-      "published": "2026-12-11T12:55:00Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "53ed0280fb1f",
-      "title": "Google AI Overviews External Links Drops To 15% After Reaching 70%",
-      "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
-      "source": "Search Engine Roundtable",
-      "summary": "In September, we reported that Google AI Overviews were showing far more external links in AI-generated responses in Google Search. Well, that seemed to be short-lived because I asked the folks at Peec AI to rerun the data, and it fell back down to the previous rate.",
-      "category": "GEO",
-      "published": "2026-12-11T12:51:00Z",
-      "coverage": 1,
-      "impact": 7.0
-    },
-    {
-      "id": "a4a354616086",
-      "title": "Google AI Mode Where To Learn More Cards",
-      "url": "https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is placing new carousel cards at the bottom of the AI Mode results titled \"Where to learn more.\" These cards link to various publisher websites and you can scroll through them to see more.",
-      "category": "GEO",
-      "published": "2026-12-11T12:41:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "fc42b4fc702b",
-      "title": "ChatGPT Business Hub Open To More With New Verification Methods",
-      "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html",
-      "source": "Search Engine Roundtable",
-      "summary": "OpenAI seems to be expanding access to the ChatGPT Business Hub by allowing more business categories to join. Plus, OpenAI is making it easier to verify your business through more verification methods.",
-      "category": "GEO",
-      "published": "2026-12-11T12:31:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "84f02a291246",
-      "title": "ChatGPT Business Hub Insights Gets Custom Date Range Selector",
-      "url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
-      "source": "Search Engine Roundtable",
-      "summary": "OpenAI has added a custom date range picker to the new ChatGPT Business Hub insights section. This custom date range selector was not there when this first launched and now it lets you pick a start and end date to see your ChatGPT insights data.",
-      "category": "GEO",
-      "published": "2026-12-11T12:21:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "a40355c4f086",
-      "title": "Google Ads: Smart Bidding Continuously Learns In The Background",
-      "url": "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google Ads updated its Performance Max help document with several changes, including a new statement: \"Smart Bidding continuously learns in the background.\" Google also updated the learning period section, performance evaluation, budget changes, bidding and targeting changes…",
-      "category": "SEO",
-      "published": "2026-12-11T12:11:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "80f9186dfc6a",
-      "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
-      "source": "Search Engine Journal",
-      "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-11T08:00:31Z",
-      "coverage": 1,
-      "impact": 8.0
-    },
-    {
-      "id": "352b6729a12a",
-      "title": "How to Analyze Behavioral Data for Search — Whiteboard Friday",
-      "url": "https://moz.com/blog/behavioral-data-for-search-whiteboard-friday",
-      "source": "Moz Blog",
-      "summary": "Learn how to analyze behavioral data to improve your search performance. Discover the three levels of diagnostic tools — from basic GSC data to advanced neuromarketing metrics — and how to use them to optimize the entire search journey.",
-      "category": "SEO",
-      "published": "2026-12-11T08:00:00Z",
-      "coverage": 1,
-      "impact": 2.0
-    },
-    {
-      "id": "027ce5eb2db1",
-      "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
-      "source": "Search Engine Journal",
-      "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base. The post SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-11T06:30:40Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "f6de6a21cfb0",
-      "title": "Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
-      "source": "Search Engine Journal",
-      "summary": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-11T05:05:47Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "e9e709dd7903",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "category": "SEO",
-      "published": "2026-12-11T00:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
