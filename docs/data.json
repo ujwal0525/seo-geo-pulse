@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:47:40Z",
+  "updated": "2026-12-29T12:03:42Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -7,6 +7,7 @@
     "Dan Petrovic (DEJAN)",
     "Glenn Gabe (GSQi)",
     "Google (Search)",
+    "Google Search Central",
     "Growth Memo",
     "Marie Haynes",
     "Moz Blog",
@@ -1546,6 +1547,39 @@
   ],
   "items": [
     {
+      "id": "f84b3ed26792",
+      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
+      "source": "Search Engine Journal",
+      "summary": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2026-12-29T11:30:16Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "eb5dcf841e2c",
+      "title": "How To Set Up Profound AI Fast (and Automate Your Checks and Fixes)",
+      "url": "https://foundationinc.co/lab/profound-ai-setup/",
+      "source": "Ross Simmonds (Foundation)",
+      "summary": "Your board asked about AI visibility, so you bought Profound. Now, the dashboard gets opened once a quarter, and there’s a folder in there of half-built agents nobody runs. It doesn’t have to work that way. Set up right, Profound can tell you every month which topics you can win…",
+      "category": "SEO",
+      "published": "2026-12-29T06:56:19Z",
+      "coverage": 1,
+      "impact": 1.0
+    },
+    {
+      "id": "3e6d7c5d8d0a",
+      "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+      "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+      "source": "Google Search Central",
+      "summary": "Happy end of the year, everyone! 2026 is almost wrapped up! (Seriously, where did the year go?!)",
+      "category": "SEO",
+      "published": "2026-12-29T00:00:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
       "id": "8319e2d20972",
       "title": "LinkedIn Company Page Rankings Hit In Google Search",
       "url": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
@@ -1602,10 +1636,10 @@
     },
     {
       "id": "4572c8c4d9b5",
-      "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
+      "title": "I Fact-Checked 6 Think With Google Articles – PPC Pros Can Trust The Road Map, Not The ROAS via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
       "source": "Search Engine Journal",
-      "summary": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust appeared first on Search Engine Journal .",
+      "summary": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – PPC Pros Can Trust The Road Map, Not The ROAS appeared first on Search Engine Journal .",
       "category": "SEO",
       "published": "2026-12-28T13:00:34Z",
       "coverage": 1,
@@ -4261,39 +4295,6 @@
       "published": "2026-12-14T00:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "22bf77e21dd1",
-      "title": "DEJAN APP in 2026: from a free AI rank tracker to an enterprise-class AI visibility and optimization suite",
-      "url": "https://dejan.ai/blog/dejan-app-2026/",
-      "source": "Dan Petrovic (DEJAN)",
-      "summary": "In January we had a free AI rank tracker, an in-house Search Console tool and a page of demos. In December we have an enterprise-class AI visibility and optimization suite that writes the edit for a page, tests it before it ships and measures it after. DEJAN APP's first year in…",
-      "category": "SEO",
-      "published": "2026-12-13T15:46:49Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "80b4904533ed",
-      "title": "Google Drops Its Seasonal Holidays Doodle",
-      "url": "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has removed the Seasonal Holidays Doodle it posted for 2026 earlier this month. It is gone for some reason. Normally, this Seasonal Holidays Doodle lasts for the whole month of December, but for some reason Google pulled it down.",
-      "category": "SEO",
-      "published": "2026-12-13T13:17:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "9e45da0c5b36",
-      "title": "Introducing Horizon, an open benchmark for AI agent memory",
-      "url": "https://wordlift.io/blog/en/horizon-benchmark/",
-      "source": "Andrea Volpini (WordLift)",
-      "summary": "We are releasing Horizon, a small open benchmark that follows an AI assistant through eleven weeks of the same job. The same model answers in three ways: keyword search with no memory, a knowledge graph with a general lookup, and the same graph with a read designed for the…",
-      "category": "SEO",
-      "published": "2026-12-13T11:36:33Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
