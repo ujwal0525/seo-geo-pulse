@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:40:21Z",
+  "updated": "2026-12-29T02:47:40Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -40,6 +40,16 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "2828cf748319"
+    },
+    {
+      "date": "2026-12-28",
+      "family": "engine",
+      "platform": "Google",
+      "title": "LinkedIn Company Page Rankings Hit In Google Search",
+      "url": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
+      "source": "Search Engine Roundtable",
+      "curated": false,
+      "id": "6233d2afd951"
     },
     {
       "date": "2026-12-24",
@@ -260,6 +270,16 @@
       "source": "Search Engine Roundtable",
       "curated": false,
       "id": "f940da93a1fb"
+    },
+    {
+      "date": "2026-12-15",
+      "family": "engine",
+      "platform": "Google",
+      "title": "Google completes December 2026 spam update",
+      "url": "https://www.semrush.com/blog/google-spam-update-december-2026/",
+      "source": "Semrush Blog",
+      "curated": false,
+      "id": "b687d4a24341"
     },
     {
       "date": "2026-12-12",
@@ -800,26 +820,6 @@
       "source": "OpenAI",
       "curated": false,
       "id": "6d6c46ef532a"
-    },
-    {
-      "date": "2026-11-13",
-      "family": "model",
-      "platform": "OpenAI",
-      "title": "Search News Buzz Video Recap: Google November Core Update Is Here, ChatGPT Business Hub Gives Us Clicks, Yahoo Pivot Search & Google Ads Invalid Traffic",
-      "url": "https://www.seroundtable.com/video-11-13-2026-42523.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "19e33d61828d"
-    },
-    {
-      "date": "2026-11-13",
-      "family": "engine",
-      "platform": "Google",
-      "title": "Google AI Overviews AI-Generated Images Have Returned For Some",
-      "url": "https://www.seroundtable.com/google-ai-overviews-ai-generated-images-back-42532.html",
-      "source": "Search Engine Roundtable",
-      "curated": false,
-      "id": "63d394a21ee4"
     }
   ],
   "competitors": [
@@ -1546,6 +1546,17 @@
   ],
   "items": [
     {
+      "id": "8319e2d20972",
+      "title": "LinkedIn Company Page Rankings Hit In Google Search",
+      "url": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Recent Google updates, including the November 2026 core update, the December 2026 core update, and the December 2026 spam update, seem to have taken a toll on LinkedIn's ranking in Google Search. Reports say that LinkedIn company pages took the biggest hit.",
+      "category": "Algorithms",
+      "published": "2026-12-28T23:50:00Z",
+      "coverage": 1,
+      "impact": 7.0
+    },
+    {
       "id": "decf66cca969",
       "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
@@ -1734,10 +1745,10 @@
     },
     {
       "id": "544f95775fbc",
-      "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+      "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
       "source": "Search Engine Journal",
-      "summary": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Confirms Claude Desktop Spying Was A Test appeared first on Search Engine Journal .",
+      "summary": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Faces Backlash After Confirming Claude Desktop Spying appeared first on Search Engine Journal .",
       "category": "GEO",
       "published": "2026-12-28T09:59:49Z",
       "coverage": 1,
@@ -3693,9 +3704,9 @@
     {
       "id": "87149d3404f2",
       "title": "4 Ways SEO and AI Data Can Strengthen Your Paid Search Strategy",
-      "url": "https://www.seerinteractive.com/insights/seo-ai-paid-search",
+      "url": "https://seerinteractive.com/insights/seo-ai-paid-search",
       "source": "Seer Interactive",
-      "summary": "The short version: Most paid search plans are built from paid data alone. When we put organic rank and Google's AI Overviews next to the spend, the plan gets stronger in four ways:",
+      "summary": "The short version: Most paid search plans are built from paid data alone. When we put organic rank and Google's AI Overviews next to the spend, the plan gets stronger in four ways: The post 4 Ways SEO and AI Data Can Strengthen Your Paid Search Strategy appeared first on Seer…",
       "category": "GEO",
       "published": "2026-12-15T17:44:38Z",
       "coverage": 1,
@@ -3821,6 +3832,17 @@
       "published": "2026-12-15T12:05:38Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "dce135d49421",
+      "title": "Google completes December 2026 spam update",
+      "url": "https://www.semrush.com/blog/google-spam-update-december-2026/",
+      "source": "Semrush Blog",
+      "summary": "Check whether the December 2026 spam update moved your rankings before the core update starts.",
+      "category": "Algorithms",
+      "published": "2026-12-15T10:09:00Z",
+      "coverage": 1,
+      "impact": 6.0
     },
     {
       "id": "b998739adf02",
@@ -4272,28 +4294,6 @@
       "published": "2026-12-13T11:36:33Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "81510e314c4d",
-      "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
-      "source": "Search Engine Journal",
-      "summary": "A spam update finished fast, year-end figures show longer queries, and new slides cover Discover's AI slop signals. The post Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse appeared first on Search Engine Journal .",
-      "category": "Algorithms",
-      "published": "2026-12-12T13:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "13280a928471",
-      "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
-      "url": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
-      "source": "Search Engine Journal",
-      "summary": "Google expands Universal Commerce Protocol (UCP) checkout to YouTube Ads. Learn about campaign eligibility, ecommerce integrations, and conversion tracking implications for advertisers. The post Google Expands UCP Checkout To YouTube Ads And More Platforms appeared first on…",
-      "category": "SEO",
-      "published": "2026-12-11T21:08:29Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
