@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:50:10Z",
+  "updated": "2026-12-30T21:51:33Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -885,6 +885,18 @@
       "id": "1db51eb51f52"
     },
     {
+      "date": "2026-12-30",
+      "company": "Pika",
+      "front": "GenAI Media",
+      "move": "M&A",
+      "detail": "",
+      "title": "From Shopkeepers to Data Owners: Why Omni’s Pika Insights Acquisition Matters - innovation-village.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWZzeTkyVUFscWtfV1NwVGR4dEs3WFBqRWhxd0N1TGdmS2psa3hjYlh1RmU0REU4OHRnNlZ6eU9wYW5fa2dVYmdNdXFHWndURVp3cDFLLVdqQy1JR0ZydllpS2cxbEh6OHgzS296VWhkSGIwY09BeldHWEdrUjR5TnFKaGktd0NJLW1NOThvLUQ5NXVvdkJ2ZGZXZ1A5dFItODNOeUluejVxQTg?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a62a4946ab82"
+    },
+    {
       "date": "2026-12-29",
       "company": "Ideogram",
       "front": "GenAI Media",
@@ -1531,21 +1543,53 @@
       "source": "Google News",
       "curated": false,
       "id": "dec038101aa5"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 billion",
-      "title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wYThkY1dsZVlyUFRza0NxMXQtbUdqaVFlTG1zRzlGNXpkM2NFX1FxM2R1ZnBmbG1RZGdQMVpwWDdYREZOVFA5OVNmQ3RXY1FHaHNRbE9zOU4tZTNSTmFWX0x1eDRHQlNWVTRhUTgxOFg3dF9LMmE4?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "bf55e52dce0c"
     }
   ],
   "items": [
+    {
+      "id": "ce3465914f3e",
+      "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+      "source": "Search Engine Journal",
+      "summary": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases. The post Google Explains Two Factors That Can Help Boost SEO appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-30T21:09:25Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "f1003bcd308e",
+      "title": "SEO Monitoring: Track Your Rankings and Site Health",
+      "url": "https://neilpatel.com/blog/seo-monitoring/",
+      "source": "Neil Patel",
+      "summary": "Key Takeaways You wouldn’t drive without checking your speedometer or your dashboard lights, right? The same idea applies to SEO. Even with a solid SEO strategy in place and things going well, you still have to regularly check in on performance. Otherwise, you might overlook a…",
+      "category": "SEO",
+      "published": "2026-12-30T20:00:00Z",
+      "coverage": 1,
+      "impact": 2.0
+    },
+    {
+      "id": "ce20d2fc8273",
+      "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+      "source": "Search Engine Journal",
+      "summary": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause. The post Google Ads Expands Account Pauses For Missing Certification appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-30T18:36:23Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "c1deebacd544",
+      "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+      "url": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+      "source": "Search Engine Journal",
+      "summary": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy. The post Catch Google Ads Automation Drift Before It Wastes Your Budget appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-30T18:00:04Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "2001a243fe44",
       "title": "WordPress Vs. Squarespace: 7 Key Differences Compared via @sejournal, @martinibuster",
@@ -4251,50 +4295,6 @@
       "published": "2026-12-14T20:00:00Z",
       "coverage": 1,
       "impact": 1.0
-    },
-    {
-      "id": "88d6bd3dcc29",
-      "title": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
-      "source": "Search Engine Journal",
-      "summary": "Vibe-coding platform sites passed Core Web Vitals far less often than similarly popular sites in Android field data. The post 4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-14T19:06:27Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "250fe17bbcbb",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "category": "GEO",
-      "published": "2026-12-14T18:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "6b47347d51fb",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "category": "SEO",
-      "published": "2026-12-14T18:00:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "a762537b9c98",
-      "title": "Should You Bid on ChatGPT Ads? Our 5-Step Framework for Brands",
-      "url": "https://www.seerinteractive.com/insights/chatgpt-ads-bidding",
-      "source": "Seer Interactive",
-      "summary": "TL;DR We share the Seer framework on how we evaluate whether to bid on ChatGPT ads, and what purpose the ad serves To support our framework, we analyzed 62K ChatGPT answers across 12 industries to understand when and how often the platform names brands DIY it for your brand…",
-      "category": "GEO",
-      "published": "2026-12-14T17:39:30Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
