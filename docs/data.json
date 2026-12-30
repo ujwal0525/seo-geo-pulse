@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:02:25Z",
+  "updated": "2026-12-30T05:15:41Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -825,6 +825,66 @@
   ],
   "competitors": [
     {
+      "date": "2026-12-30",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Higgsfield Partners with Artu to Target South Korea's Creative AI Ecosystem…Seoul Ranks No. 1 Worldwide in Usage",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FMDdHQlFVVnpMTE9YRk9GaE5GenY5elpNZzRyakQxa0hmRVdGdEFzYi1uUEZtVXJsZ25meVVsVm5kZnJhQjAzdFN1N0NYb2ZhTDVfSlBMWHZZbk5qNXUyVVdrd2F2blhDbnUyRGtyNFFGTGVodVE?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "bfe12c39f827"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Higgsfield Partners With Artu to Boost AI Content Production in Korea",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObC0ycmFyVzhoT0FVSlZQZHRFOXdwMW0tWTNkeW41YkpIQWQ5N0lNem9IOXRrbVo3a1NldEQ5dFFVVF9IYWd3dkRJYlhJRnMzWDFrOGFGZTYwWUdvX21aYmNQaW9SU0xRcVpDWDVXQk1xa2N3Nkw5ME44S1dTaWJ5Q3B2Y0hsWVBwRzN1VFA5SzNhNEI5OE44?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "fbbe6febe30c"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Higgsfield, Artoo Form Strategic Partnership to Support AI in K-Content",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdUlfa2puQ241YmlOMVBzQjNMZEV0Z3RBUkR0Vy1pdDFWcUpqTFRfV1BhUV9qQTF2LWJVRmI3Wi1TMHpfWk1INDRiOFN2MUVhNmliWWphMGVVcmJnQnhuT3FxbFVKSFREMGFrUlFpblpUNld5?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a958deb6588d"
+    },
+    {
+      "date": "2026-12-29",
+      "company": "Ideogram",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Ideogram unveils 4.6 Layerize, promising flattened images an editable second act",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1McEN4NlA5RjBWLW1DR3pnbGdueTBDUmt6U2pBWW9tMUlrSWU3bzV3YUJiRHlmNnRDLVQ2V211Qnoydw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "755ae382bcb4"
+    },
+    {
+      "date": "2026-12-29",
+      "company": "Figma",
+      "front": "Creative",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Figma’s Multiplayer Collaboration and Real-Time Interface Design",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWxZN0N3clZzX0dhRHhxV1M5TmdLUnhPS2ZBdDh2U0ZOYlRXVnZNSXpwNDQ0S2phWFFmazJ0cVlLczBxSHFHR2ZSa2Q4bGltYVUxajZpSzNvcVpBc2VfaW1yMWdUSlNZMlZ3UGI2R1FvVkR0c3JqV3dKWVlsU2NZVHcwNC1BWEhHYmVIVjl5VnFFM3hsR2xWZm9NMA?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "a5d0f0e4766f"
+    },
+    {
       "date": "2026-12-28",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1123,18 +1183,6 @@
       "source": "Google News",
       "curated": false,
       "id": "f98ae03a28b1"
-    },
-    {
-      "date": "2026-12-22",
-      "company": "Ideogram",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Ideogram unveils 4.6 Layerize, promising flattened images an editable second act",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1McEN4NlA5RjBWLW1DR3pnbGdueTBDUmt6U2pBWW9tMUlrSWU3bzV3YUJiRHlmNnRDLVQ2V211Qnoydw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "234ec03d03cc"
     },
     {
       "date": "2026-12-22",
@@ -1495,54 +1543,6 @@
       "source": "Google News",
       "curated": false,
       "id": "c3ebd1525533"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "ElevenLabs launches Voice Design v4 to create more realistic voices",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90eXlkR0VqZHFjUmtIdnFGc2lpbnRhRXo3S04wc3p2SzNoZkVhLVFkekVyZWhLYWRKQU9IRnEyVHRPN0I1aWlJSTFNeUFRYjZLYjRBaDNicnk4dThmTlJyRjh3OGsxY25lai1TblR1WDNoTEszUXlj?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "a1ae16d1836f"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "HeyGen",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Parasail launches a paid AI priority lane, Rohan Paul reports",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE94QXhObXRvaFRLV081Wml0enlmQkdYTUN1VWZxc1RYd2w4NGlhajJvMXZWNGxsZ0o3TG02ZlFRMV9nUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "1c789c89ae75"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Stability AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Introducing Stable Audio Signature Models: make an audio model yours",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTEtyS0VEZkZid09KVmZCQng3Nll4NjdBODFiRHJRSDZOaExkLUZmNmpYUGpYMG9hN0lHdlMxUjAzTE9sT1k0ME5jcUxwU2pEZFNHWFFpbHkxSkswOWJDOXZLeXE2eExiMWVFZGNURHVzY1pjc0hNYlRmSnhBVWN1eA?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "67cb25bcdf31"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 Billion",
-      "title": "Higgsfield Reportedly Seeks Funding at a $15 Billion Valuation",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWxxSlZIZzUyMTVlMnMwSHNUYTg2WkJ6UkE5bEc5ejdKdEdncmxQTk9qMkdyN2gweV9PX1JNaGg3cnpTUlJsalo1Qkx6R3Fick5seTU3aFdsUUIxckFENTUtTTFHOVhQcEZKckliNTUtcktqVnMxaVl6M1U0OXFKNmxwODR4MDVxVHpPWUlyeUdrZmFGTXlueW1kUk9JOUZOdE9GVDRzemMyemk4VFMxaUIySXNmYlBzVkhnVll0YW5jUQ?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "6562d9aa90fc"
     }
   ],
   "items": [
