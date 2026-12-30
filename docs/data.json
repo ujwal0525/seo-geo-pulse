@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:15:41Z",
+  "updated": "2026-12-30T15:50:10Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -861,6 +861,30 @@
       "id": "a958deb6588d"
     },
     {
+      "date": "2026-12-30",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "U.S. Video AI Firm Higgsfield Teams Up With Artue to Target South Korean Market",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xcmgzQjRtdTJRaTVqdE5lT083d2xZM29IdzFjZTRWM3l1RF93ZGd0TG4tdnFpdU9BVWJLZjNsRVFXSXdTTVBNSFpHaw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "6b630b4f3d89"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "Higgsfield",
+      "front": "GenAI Media",
+      "move": "Partnership",
+      "detail": "",
+      "title": "Higgsfield partners with Artue to expand generative AI use in South Korea's creative industry",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wMDUwYU91TnFDVWNVNEZOVEdnM3Z4eDdrN051X1hsNlZzbXc5QUkyNV9TbDZEWnBzb1RuOFVpR1dEeFI5ZUZHeUlQUVBHNHVFTk4tMlhEUQ?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1db51eb51f52"
+    },
+    {
       "date": "2026-12-29",
       "company": "Ideogram",
       "front": "GenAI Media",
@@ -1519,33 +1543,108 @@
       "source": "Google News",
       "curated": false,
       "id": "bf55e52dce0c"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Higgsfield",
-      "front": "GenAI Media",
-      "move": "Funding",
-      "detail": "$15 Billion",
-      "title": "Higgsfield $15 Billion Valuation: AI Video Company Funding",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTV2YUdpWWdJN0lUTUdnMVg4VDJrd2w5eF9zQ2luN1lTYklsdkYwVFR1QkZnOXNwVzE5SGtSOUpyTlRwZ2x6RFNiM1haNWdWX185VXhVUnlIMk0wNm5QRENQX19ZZy11YmdhTXBIREpTQUg3NlhTNGdld1AwenBzVGRrX2ZEX2Fj?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "44688f7e2e26"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Black Forest Labs",
-      "front": "GenAI Media",
-      "move": "M&A",
-      "detail": "",
-      "title": "Black Forest Labs Acquires Mimic Robotics in Nine-Figure Deal, Creates Industrial Robotics Division",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVptbGxOTUFwSlVTUjQtTFdzQjM1RTZQUWYza2M5MkdjcmZweGRjdUFaV2hWUnBCWUY4XzVtazFtS2d4SjFPWU1IRE1vcE85NHk3LXhhQm5sMGZOX0piZGJLQjZNb3p4QU04cDBrNEVSS0tINGtpckREU1oza0szSWZzZWFtWmJnS0VkOWR1MXZIUzJhc0xCX0cxZ1JHQ1lGQVJZa1hxc0V6MnlXTm1FU0diRTBfZUxDSXRJdWFUSnVCMmJIcXNLc1RBVUxCYlUwRXc?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "c3ebd1525533"
     }
   ],
   "items": [
+    {
+      "id": "2001a243fe44",
+      "title": "WordPress Vs. Squarespace: 7 Key Differences Compared via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
+      "source": "Search Engine Journal",
+      "summary": "A head-to-head comparison of WordPress and Squarespace shows clear benefits of one over the other, helping you identify which platform best suits your needs. The post WordPress Vs. Squarespace: 7 Key Differences Compared appeared first on Search Engine Journal .",
+      "category": "SEO",
+      "published": "2026-12-30T15:00:19Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "375d871bc9e4",
+      "title": "Daily Search Forum Recap: December 30, 2026",
+      "url": "https://www.seroundtable.com/recap-12-30-2026-42872.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "category": "SEO",
+      "published": "2026-12-30T15:00:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "c6d691b148a4",
+      "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
+      "source": "Search Engine Journal",
+      "summary": "Eight major 2027 forecasts, tested against the evidence. Here are the 10 digital marketing trends worth funding, and how last year's predictions actually held up. The post Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence appeared first on Search…",
+      "category": "SEO",
+      "published": "2026-12-30T13:00:13Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "0a4a46c3ddd0",
+      "title": "Google Ads AI-Qualified Call Leads In The Wild",
+      "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
+      "source": "Search Engine Roundtable",
+      "summary": "In April, we covered a new Google Ads help document named About AI-qualified call leads. But I don't think we've actually seen them in the Google Ads console, until now. Natasha Kaurra posted a screenshot of \"AI-qualified call leads\" in the Google Ads interface.",
+      "category": "SEO",
+      "published": "2026-12-30T12:51:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "b232135ad279",
+      "title": "PSA: Gemini Was Able To Connect To Google Ads For Months",
+      "url": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
+      "source": "Search Engine Roundtable",
+      "summary": "You have been able to connect Gemini to Google Ads since at least October 2026, it is one of the many Gemini apps you can connect to Gemini for more personalized information. Google has had a help document on this in the Gemini help area for months but recently added a similar…",
+      "category": "GEO",
+      "published": "2026-12-30T12:41:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "238eea28ea8e",
+      "title": "Google On Reverting A Site Move A Year Later: It's With Risk",
+      "url": "https://www.seroundtable.com/google-reverting-site-move-42862.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google's John Mueller replied to a Reddit thread over the holiday weekend about a site move and how the site wants to move back to its old domain name after a year. He wanted to know whether it violates Google's policy, and it does not. But John Mueller said it comes with some…",
+      "category": "SEO",
+      "published": "2026-12-30T12:31:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "e021e29a8859",
+      "title": "You Update Your Business Name In ChatGPT Once Every 60 Days",
+      "url": "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
+      "source": "Search Engine Roundtable",
+      "summary": "OpenAI clarified in its help documentation that you can update your business name in the ChatGPT Business Hub once every 60 days. The name change also requires the name to be \"related to the original\" if you want to change it.",
+      "category": "GEO",
+      "published": "2026-12-30T12:21:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "c6bdb134d666",
+      "title": "Google Ads Gains Automated Bidding At Ad Group Level",
+      "url": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google Ads now allows for automated bidding options at the ad group level. The option says \"Automated\" and \"Let Google optimize your bid based on real-time auction dynamics.\"",
+      "category": "SEO",
+      "published": "2026-12-30T12:12:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "aac49df685de",
+      "title": "LaBonne's Markets: How About Them Apples",
+      "url": "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Almost two months ago, the President of LaBonne's Markets, Rob LaBonne, posted on X that he hired an SEO and that SEO got his supermarket's website to rank in the top of the Google search results for the search term [apples]. Well, two months later, it is still in the top of the…",
+      "category": "SEO",
+      "published": "2026-12-30T12:11:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
     {
       "id": "8c7bf381c4e8",
       "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
@@ -1633,17 +1732,6 @@
       "published": "2026-12-29T15:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "3a51842b5aa7",
-      "title": "Daily Search Forum Recap: December 29, 2026",
-      "url": "https://www.seroundtable.com/recap-12-29-2026-42869.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "category": "SEO",
-      "published": "2026-12-29T15:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
     },
     {
       "id": "f0e56f32f105",
@@ -4207,94 +4295,6 @@
       "published": "2026-12-14T17:39:30Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "bfedb93081c5",
-      "title": "How to measure GEO success in 5 steps with Semrush",
-      "url": "https://www.semrush.com/blog/measure-content-change-ai-visibility/",
-      "source": "Semrush Blog",
-      "summary": "Find out if a content update improved your AI visibility. Set a baseline, track page citations and brand mentions, and interpret the results.",
-      "category": "GEO",
-      "published": "2026-12-14T16:40:00Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "5f91a9685671",
-      "title": "Dark Traffic Test: GA4 Gave Claude, Slack & Vimeo No Referral Credit via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/dark-traffic-test-ga4-claude-slack-vimeo/601568/",
-      "source": "Search Engine Journal",
-      "summary": "A controlled test found GA4 showed many sessions as direct or unknown and never credited one AI assistant or several other platforms. The post Dark Traffic Test: GA4 Gave Claude, Slack & Vimeo No Referral Credit appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-14T16:22:32Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "0413f3ec256d",
-      "title": "How to do an enterprise SEO audit with Semrush",
-      "url": "https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/",
-      "source": "Semrush Blog",
-      "summary": "A 10-step enterprise SEO audit with Semrush: choose your crawler, build segments, find template-level issues, prioritize fixes, and monitor them.",
-      "category": "SEO",
-      "published": "2026-12-14T16:15:00Z",
-      "coverage": 1,
-      "impact": 1.0
-    },
-    {
-      "id": "0baaf7ff707d",
-      "title": "Why You Should Build Your Own Knowledge Graph – 6 SEO Benefits Without A Vendor",
-      "url": "https://www.searchenginejournal.com/benefits-of-private-knowledge-graphs-for-seo/597203/",
-      "source": "Search Engine Journal",
-      "summary": "Keep entity hubs current, cut duplicate pages, and update facts across your site with a private knowledge graph you maintain yourself. The post Why You Should Build Your Own Knowledge Graph – 6 SEO Benefits Without A Vendor appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-14T15:00:09Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "68222d13d76c",
-      "title": "Google Takes Another Swing at SerpApi With Amended Scraping Lawsuit",
-      "url": "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google is not giving up on its scraping lawsuit against SerpApi just yet. Google filed a Second Amended Complaint on December 10, 2026, trying once more to prove that SerpApi violated the DMCA by bypassing its SearchGuard anti-scraping protections.",
-      "category": "SEO",
-      "published": "2026-12-14T14:33:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "fb4606236550",
-      "title": "How Small Businesses Can Build An SEO-Ready Website With AI",
-      "url": "https://www.searchenginejournal.com/build-seo-ai-website-bluehost-spa/600658/",
-      "source": "Search Engine Journal",
-      "summary": "Learn how to build a website with AI that customers can find, from writing the brief to the SEO checks to run before launch. The post How Small Businesses Can Build An SEO-Ready Website With AI appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-14T14:30:42Z",
-      "coverage": 1,
-      "impact": 3.0
-    },
-    {
-      "id": "ab3b3297de16",
-      "title": "Google’s AI Overviews cite YouTube in 55.3% of B2B answers. ChatGPT barely does.",
-      "url": "https://foundationinc.co/lab/vol-322/",
-      "source": "Ross Simmonds (Foundation)",
-      "summary": "Welcome back to What Matters This Week. In this edition, we’re sharing new research with AirOps on YouTube in AI search. If your team has written off video because ChatGPT never cites it, this one’s for you. Google’s AI Overviews Cite YouTube in More Than Half of B2B Answers…",
-      "category": "GEO",
-      "published": "2026-12-14T13:12:26Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "0ee00fe4f45a",
-      "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants via @sejournal, @andrealpar",
-      "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
-      "source": "Search Engine Journal",
-      "summary": "AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows. The post The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-14T13:00:14Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
