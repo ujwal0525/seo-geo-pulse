@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:51:33Z",
+  "updated": "2026-12-31T05:18:42Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -945,6 +945,30 @@
       "id": "4cfabb0c340b"
     },
     {
+      "date": "2026-12-28",
+      "company": "Leonardo AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Omnicom Hones Microseries Skills, Launches TikTok Challenge 12/08/2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3JmNTYzQXhKcGp6OGlkZ2JxenpJem1uMll6UEtVTER1VHdSUF81cnJiSVNZQVlRc3Ezd0FoNWVPMVZIdk5ZOHQxZFc2aTVMS1M5SEVhR01idHozNE8zVzVVNjQwZzZXUk43dmxYT2dKN1VvdTNuQjRYSzhQX2o4TEprMGw0blQ0dEpiUnBpQ2RJdU5TbFZMTm5adTF5dXZhTzd2TmZpbVJtRE5hMGZIQTlqUmpRek0?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "ea29b6d9ad8d"
+    },
+    {
+      "date": "2026-12-28",
+      "company": "Luma AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "$70M",
+      "title": "Morocco Launches $70M Startup Venture Building Program to Power Tech Growth",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGlOOEFXTVJtYWVLR2JxN2h5ckZMVngzQXhmMUJ3MXhpY3Q4d25BR1kxLW9tRWtOMnNfQWlrSjdsY2FOLVNkRWd5Tktqcmp4R3BmNEN0YkxTc1g3T0h6dVp1SzUybGI2X2lma0dyWE9VVmY3S183c2YtZ0VVcC1mejcxNGxuc2c4SlpzUjFQaUpBeG5CZlE4dUppZ3ZQbmFGQ0ln?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "9df52c7ec296"
+    },
+    {
       "date": "2026-12-27",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1519,33 +1543,31 @@
       "source": "Google News",
       "curated": false,
       "id": "3fb8beb1c43f"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Stability AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Stability AI Launches Signature Models for Custom Audio Generation",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3Y2eTZPX0Y3TnhOR0kwTTBaR1hwaHlrWFBDVU1mb1ZsQm85QWcwWjJudURNWF95VlRaTEloYTJ4TWNWdG5SX243VVgweDNqdjlqUE45OUZUZXZuM3lSUzJnbkpMdjVkc2Q5eVJBcHNQbVVTNFl1ejU4VkpFZDhXY29iS2IzUXR6RTZaejZoeUlFdw?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "75a3a4e5bb8c"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "Stability AI",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "Stability AI Introduces Signature Models Beta for Custom Audio",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWm1la0otMkpMUHA4N2M1eGo1ZFY3WFFZTXVxN3pzLXg4RXZ5enhZd3VXVjBuQjVSd3dCS1d3alRybFVqekNFQjlOb1BfamVWaHZkYTROTDRDUUE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "dec038101aa5"
     }
   ],
   "items": [
+    {
+      "id": "035984724c51",
+      "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+      "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification.",
+      "category": "SEO",
+      "published": "2026-12-30T22:27:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "9f925af998ca",
+      "title": "Google New Year's Eve 2026 Doodle Is Live",
+      "url": "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
+      "source": "Search Engine Roundtable",
+      "summary": "The Google New Year's Eve 2026 Doodle is now live in regions where it is already December 31st. So if you access Google.com in Australia, you will see it early. You can also check it out on the Google Doodle's page over here.",
+      "category": "SEO",
+      "published": "2026-12-30T22:15:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "ce3465914f3e",
       "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
@@ -2062,17 +2084,6 @@
       "published": "2026-12-28T12:04:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "b5bce03ea267",
-      "title": "Google New Years 2027 Fireworks Are Live",
-      "url": "https://www.seroundtable.com/google-new-years-2027-fireworks-42867.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google has launched its 2027 New Year's fireworks ahead of the New Year. We already saw the New Year's poppers feature, but it has now been replaced with fireworks when you search for [New Year's] related queries.",
-      "category": "SEO",
-      "published": "2026-12-28T11:02:00Z",
-      "coverage": 1,
-      "impact": 5.0
     },
     {
       "id": "391fc5c1d794",
@@ -4284,17 +4295,6 @@
       "published": "2026-12-14T20:00:00Z",
       "coverage": 1,
       "impact": 5.0
-    },
-    {
-      "id": "f620e9cb3b04",
-      "title": "How to Get Your Videos on TikTok’s For You Page (FYP)",
-      "url": "https://neilpatel.com/blog/tiktok-fyp-2/",
-      "source": "Neil Patel",
-      "summary": "Alt text: An NP-branded graphic saying ” How to Get Your Videos on TikTok’s For You Page (FYP)” Key Takeaways With nearly 2 billion monthly users worldwide, TikTok has become one of the most popular social media apps. And as its popularity grows, so does the question of how to…",
-      "category": "SEO",
-      "published": "2026-12-14T20:00:00Z",
-      "coverage": 1,
-      "impact": 1.0
     }
   ]
 }
