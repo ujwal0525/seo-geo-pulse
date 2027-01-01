@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:14:43Z",
+  "updated": "2027-01-01T12:15:08Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1547,15 +1547,26 @@
   ],
   "items": [
     {
-      "id": "f552c9ae179c",
-      "title": "Google New Year's Day 2027 Doodle",
-      "url": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
+      "id": "fb45ad6e5e54",
+      "title": "Google's John Mueller Working On New Year's Day 2027, Again",
+      "url": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
       "source": "Search Engine Roundtable",
-      "summary": "Here is the New Year's Day 2027 Google Doodle that will go live on Google.com when the calendar flips over from 2026 to 2027. We already covered the Google New Year's Eve 2026 Doodle and here is the New Year's Day 2027 Google Doodle.",
+      "summary": "John Mueller, the Google Search Relations team lead, is once again responding to SEOs and webmasters on New Year's. He does this pretty much every year, like he also does on Christmas, to see if any of the industry needs help during the holidays.",
       "category": "SEO",
-      "published": "2026-12-31T19:02:00Z",
+      "published": "2027-01-01T11:35:00Z",
       "coverage": 1,
       "impact": 4.0
+    },
+    {
+      "id": "d0fd429fa53e",
+      "title": "Why Coding Agents Write Exhausting Prose",
+      "url": "https://dejan.ai/blog/why-coding-agents-write-exhausting-prose/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Language models were built to condense walls of text into salient points. Post-training and RLHF turned coding agents into caveat hoarders that waste human time.",
+      "category": "SEO",
+      "published": "2026-12-31T23:15:29Z",
+      "coverage": 1,
+      "impact": 3.0
     },
     {
       "id": "8655f958f7dd",
@@ -1653,6 +1664,17 @@
       "summary": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification.",
       "category": "SEO",
       "published": "2026-12-30T22:27:00Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
+    {
+      "id": "9f925af998ca",
+      "title": "Google New Year's Eve 2026 Doodle Is Live",
+      "url": "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
+      "source": "Search Engine Roundtable",
+      "summary": "The Google New Year's Eve 2026 Doodle is now live in regions where it is already December 31st. So if you access Google.com in Australia, you will see it early. You can also check it out on the Google Doodle's page over here.",
+      "category": "SEO",
+      "published": "2026-12-30T22:15:00Z",
       "coverage": 1,
       "impact": 5.0
     },
@@ -4273,28 +4295,6 @@
       "published": "2026-12-15T08:00:00Z",
       "coverage": 1,
       "impact": 6.0
-    },
-    {
-      "id": "6276ecf02783",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "category": "SEO",
-      "published": "2026-12-15T06:00:00Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "3f69724c0202",
-      "title": "Google Job Search Spam & Fraud",
-      "url": "https://www.seroundtable.com/google-job-search-spam-42762.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google's Job Search feature is reportedly being spammed by fraudsters who use subdomains to trick Google into thinking the jobs are from real companies. Then, when Google indexes the jobs, which they do fast via the Google Indexing API, it sends the user to sweepstakes offers or…",
-      "category": "SEO",
-      "published": "2026-12-15T01:50:00Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
