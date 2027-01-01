@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:15:08Z",
+  "updated": "2027-01-01T21:59:59Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -825,6 +825,18 @@
   ],
   "competitors": [
     {
+      "date": "2027-01-01",
+      "company": "Luma AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "Speridlabs releases Mundus Dev 3D world model",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdktIbkdreUh6NjB2S0RQVkNRWlhzM28yWENxN2w2RF9wN19UMVY4SGRWR28tWmw4S3hoamJlZVVpeXVNMXgzUXZ1YmMweV9Gd1lvcm9vaGR5MERCZ21jNm9KTmN6YzFrXzJiSTY0emRWSC10Rkwzd3VzaUE3di1SWFE5Zw?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "1f952bc64b1f"
+    },
+    {
       "date": "2026-12-30",
       "company": "Higgsfield",
       "front": "GenAI Media",
@@ -1531,21 +1543,42 @@
       "source": "Google News",
       "curated": false,
       "id": "0d9d692cc833"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "ElevenLabs launches ElevenCreative MCP for ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjFfNmZmVVhHVXJHY2pSVVI2TWdrWjlGdE1hNkpDS3dVaEstY3kxVFZjX2VRbmZkY2NUMnlFVmppTFBNUUUyVm9HUnlZTjlxSmVRYlJEVHZTdUpTTm1qNzA5UkI0YlFuWTZfRUxyYmptWXlUSS1lRjZydzBFSUVvOEF2Z3ktMzlyOUE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "5a37bd872c59"
     }
   ],
   "items": [
+    {
+      "id": "489fb5b57863",
+      "title": "OpenAI Retires Custom GPTs. How Marketers Should React",
+      "url": "https://neilpatel.com/blog/custom-gpt-migration/",
+      "source": "Neil Patel",
+      "summary": "Key Takeaways What ChatGPT Plugins Mean for the Custom GPTs Your Team Built If your team built a custom GPT, someone had to migrate it to a plugin before December 11. If nobody did, it went dark that day. OpenAI retired custom GPTs and replaced them with plugins, a format that…",
+      "category": "GEO",
+      "published": "2027-01-01T20:00:00Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
+    {
+      "id": "188a32a0c151",
+      "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+      "url": "https://www.seroundtable.com/video-01-01-2027-42882.html",
+      "source": "Search Engine Roundtable",
+      "summary": "In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting...",
+      "category": "GEO",
+      "published": "2027-01-01T13:01:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "6fd5575ac76b",
+      "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+      "source": "Search Engine Journal",
+      "summary": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026. The post 5 SEO Highlights & 5 Lowlights To Remember From 2026 appeared first on Search Engine Journal .",
+      "category": "GEO",
+      "published": "2027-01-01T13:00:24Z",
+      "coverage": 1,
+      "impact": 5.0
+    },
     {
       "id": "fb45ad6e5e54",
       "title": "Google's John Mueller Working On New Year's Day 2027, Again",
@@ -4262,39 +4295,6 @@
       "published": "2026-12-15T12:11:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "f885fb27ca6b",
-      "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
-      "source": "Search Engine Journal",
-      "summary": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance. The post Google Updates Rater Guidelines With New Multi-Part Query Framework appeared first on Search Engine Journal .",
-      "category": "SEO",
-      "published": "2026-12-15T12:05:38Z",
-      "coverage": 1,
-      "impact": 4.0
-    },
-    {
-      "id": "dce135d49421",
-      "title": "Google completes December 2026 spam update",
-      "url": "https://www.semrush.com/blog/google-spam-update-december-2026/",
-      "source": "Semrush Blog",
-      "summary": "Check whether the December 2026 spam update moved your rankings before the core update starts.",
-      "category": "Algorithms",
-      "published": "2026-12-15T10:09:00Z",
-      "coverage": 1,
-      "impact": 6.0
-    },
-    {
-      "id": "b998739adf02",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "category": "GEO",
-      "published": "2026-12-15T08:00:00Z",
-      "coverage": 1,
-      "impact": 6.0
     }
   ]
 }
