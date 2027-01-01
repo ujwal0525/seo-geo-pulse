@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:02:13Z",
+  "updated": "2027-01-01T01:14:43Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1257,6 +1257,18 @@
       "id": "7515342320c2"
     },
     {
+      "date": "2026-12-22",
+      "company": "Stability AI",
+      "front": "GenAI Media",
+      "move": "Launch",
+      "detail": "",
+      "title": "AI tool that creates animation based on words released",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EeEU0VDY2aU9UMEF2TzVUVDNBTXViRk9aS2l6OTRhUkJFOVZKSmFOZDhDODZzckRITDhHNG9OT3FvWjZ5RnB4ZlZmV291T1NXZlN2WHR5RmJ5LVYwaU5LRUIzZ1gydXFCNmQyemptakhmNnM?oc=5",
+      "source": "Google News",
+      "curated": false,
+      "id": "95a787baaad7"
+    },
+    {
       "date": "2026-12-21",
       "company": "Freepik",
       "front": "GenAI Media",
@@ -1531,21 +1543,31 @@
       "source": "Google News",
       "curated": false,
       "id": "5a37bd872c59"
-    },
-    {
-      "date": "2026-12-17",
-      "company": "ElevenLabs",
-      "front": "GenAI Media",
-      "move": "Launch",
-      "detail": "",
-      "title": "ElevenLabs launches ElevenCreative MCP to bring voices, music and sound into ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvanRFYkJhMUJ2M3VUQzFHeUlPUzhQZDZycGNpQjQycGJsR1kwZkpSdWVJeDZWY1RXNVU2UzlvOVBCUDFCcEV3b0FmLWt6b05JSnl4bV91c2lTVXRSRnBxMWRpMFlmVjV5NkIzYTJxeFlDOS1CMGpmS0NSRkhBUEE?oc=5",
-      "source": "Google News",
-      "curated": false,
-      "id": "c1d1ef12f0eb"
     }
   ],
   "items": [
+    {
+      "id": "f552c9ae179c",
+      "title": "Google New Year's Day 2027 Doodle",
+      "url": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
+      "source": "Search Engine Roundtable",
+      "summary": "Here is the New Year's Day 2027 Google Doodle that will go live on Google.com when the calendar flips over from 2026 to 2027. We already covered the Google New Year's Eve 2026 Doodle and here is the New Year's Day 2027 Google Doodle.",
+      "category": "SEO",
+      "published": "2026-12-31T19:02:00Z",
+      "coverage": 1,
+      "impact": 4.0
+    },
+    {
+      "id": "8655f958f7dd",
+      "title": "My Three Predictions for 2027: Memory, AI Colleagues and the Future of Commerce",
+      "url": "https://wordlift.io/blog/en/predictions-for-2027/",
+      "source": "Andrea Volpini (WordLift)",
+      "summary": "I believe 2027 will be the year of memory. Brands will compete to be remembered, AI colleagues will appear on organizational charts, and AI agents will complete 5% of US e-commerce orders. The post My Three Predictions for 2027: Memory, AI Colleagues and the Future of Commerce…",
+      "category": "SEO",
+      "published": "2026-12-31T16:41:39Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
     {
       "id": "e8343ff0a77c",
       "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson",
@@ -1631,17 +1653,6 @@
       "summary": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification.",
       "category": "SEO",
       "published": "2026-12-30T22:27:00Z",
-      "coverage": 1,
-      "impact": 5.0
-    },
-    {
-      "id": "9f925af998ca",
-      "title": "Google New Year's Eve 2026 Doodle Is Live",
-      "url": "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
-      "source": "Search Engine Roundtable",
-      "summary": "The Google New Year's Eve 2026 Doodle is now live in regions where it is already December 31st. So if you access Google.com in Australia, you will see it early. You can also check it out on the Google Doodle's page over here.",
-      "category": "SEO",
-      "published": "2026-12-30T22:15:00Z",
       "coverage": 1,
       "impact": 5.0
     },
@@ -4284,17 +4295,6 @@
       "published": "2026-12-15T01:50:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "f0a678a51941",
-      "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
-      "source": "Search Engine Journal",
-      "summary": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell. The post AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says appeared first on Search Engine Journal .",
-      "category": "GEO",
-      "published": "2026-12-15T00:24:26Z",
-      "coverage": 1,
-      "impact": 5.0
     }
   ]
 }
