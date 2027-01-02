@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:59:59Z",
+  "updated": "2027-01-02T05:05:27Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1546,6 +1546,17 @@
     }
   ],
   "items": [
+    {
+      "id": "3548f96bb306",
+      "title": "Silent Model Degradation Needs Regulation: Evidence Across OpenAI, Anthropic, and Google",
+      "url": "https://dejan.ai/blog/silent-model-degradation-needs-regulation/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "Developers call it a nerfed model: post-launch performance drops behind unchanged API names. Here is the documented record across OpenAI, Anthropic, and Google, plus four regulatory requirements to end silent downgrades.",
+      "category": "SEO",
+      "published": "2027-01-02T01:00:44Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
     {
       "id": "489fb5b57863",
       "title": "OpenAI Retires Custom GPTs. How Marketers Should React",
@@ -4284,17 +4295,6 @@
       "published": "2026-12-15T12:21:00Z",
       "coverage": 1,
       "impact": 3.0
-    },
-    {
-      "id": "d9ff631023aa",
-      "title": "Google Updates Several Publisher Center Help Docs",
-      "url": "https://www.seroundtable.com/google-updates-several-publisher-center-docs-42759.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Google posted updates to several of the Google Publisher Center help documents yesterday with some being pretty big updates.",
-      "category": "SEO",
-      "published": "2026-12-15T12:11:00Z",
-      "coverage": 1,
-      "impact": 4.0
     }
   ]
 }
