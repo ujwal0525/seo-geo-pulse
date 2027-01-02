@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:05:27Z",
+  "updated": "2027-01-02T15:09:23Z",
   "count": 250,
   "sources": [
     "Ahrefs Blog",
@@ -1546,6 +1546,17 @@
     }
   ],
   "items": [
+    {
+      "id": "917d0ea4a529",
+      "title": "How a Zero-Authority Copy Took Over Our Attribution in Gemini's Training Data",
+      "url": "https://dejan.ai/blog/zero-authority-copy-gemini-training-data-attribution/",
+      "source": "Dan Petrovic (DEJAN)",
+      "summary": "When duplicate copies of a page exist, how does Gemini assign URL credit inside its training data? Testing our archive turned up retired domains, quoted excerpts, and a zero-link clone I built years ago to test content theft.",
+      "category": "SEO",
+      "published": "2027-01-02T05:40:02Z",
+      "coverage": 1,
+      "impact": 3.0
+    },
     {
       "id": "3548f96bb306",
       "title": "Silent Model Degradation Needs Regulation: Evidence Across OpenAI, Anthropic, and Google",
@@ -4284,17 +4295,6 @@
       "published": "2026-12-15T12:31:00Z",
       "coverage": 1,
       "impact": 4.0
-    },
-    {
-      "id": "6af6462df02c",
-      "title": "Bing Search Tests Sponsored Ads With Images Above, Below & Right Of Ads",
-      "url": "https://www.seroundtable.com/bing-sponsored-ads-images-above-below-right-42747.html",
-      "source": "Search Engine Roundtable",
-      "summary": "Microsoft is testing placing images on the Bing Search sponsored ads at the bottom of the ad, at the top of the ad and on the right of the ad. The right is not new but the others may be new or maybe not, I am not 100% sure.",
-      "category": "SEO",
-      "published": "2026-12-15T12:21:00Z",
-      "coverage": 1,
-      "impact": 3.0
     }
   ]
 }
